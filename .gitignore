@@ -8,3 +8,7 @@ __pycache__/
 *.py[cod]
 .Rhistory
 Rplots.pdf
+
+# Local inputs for the traditional Visium tutorial
+/tutorial/Visium/lib/
+/tutorial/Visium/package_versions.txt

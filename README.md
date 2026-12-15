@@ -5,7 +5,7 @@ SAM-T integrates **Atomic Force Microscopy (AFM)** with **Spatial Transcriptomic
 
 ## Repository Structure
 
-- **`tutorial/Visium/`**: Tutorial and data preparation for traditional Visium.
+- **`tutorial/Visium/`**: Tutorial and data preparation for traditional Visium. The tutorial requires input files in `tutorial/Visium/lib/`, supplied separately.
 - **`tutorial/Visium_HD/`**: Tutorial for applying SAM-T to Visium HD and AFM data.
 - **`human/`**: Scripts for analyzing human NSCLC tissue processed through SAM-T (reproduction scripts)
 - **`murine/`**: Scripts for analyzing murine NSCLC tissue processed through SAM-T (reproduction scripts)
