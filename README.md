@@ -5,7 +5,8 @@ SAM-T integrates **Atomic Force Microscopy (AFM)** with **Spatial Transcriptomic
 
 ## Repository Structure
 
-- **`tutorial/`**: Contains a step-by-step tutorial and walkthrough of the SAM-T workflow with traditional Visium, including enviornment requirements, data preparation, and analysis. All information regarding run-time, system information, and preprocessing is provided here
+- **`tutorial/Visium/`**: Tutorial and data preparation for traditional Visium.
+- **`tutorial/Visium_HD/`**: Tutorial for applying SAM-T to Visium HD and AFM data.
 - **`human/`**: Scripts for analyzing human NSCLC tissue processed through SAM-T (reproduction scripts)
 - **`murine/`**: Scripts for analyzing murine NSCLC tissue processed through SAM-T (reproduction scripts)
 - **`benchmarks/`**: Additional benchmark testing for SAM-T (reproduction scripts)
@@ -22,7 +23,7 @@ Required Inputs are
 - A stitched AFM brightfield image and a fitted-modulus TSV. The TSV must contain `x_BFaligned [px]`, `y_BFaligned [px]` and `Young's Modulus [Pa]`, with coordinates in the brightfield image frame.
 - A labeled single-cell reference (`reference.h5`) if using optional FastReseg. HieraType generates cell labels; an existing typed-cell table can be supplied instead.
 
-Open the notebook from the `tutorial/Visium_HD` folder where we show this workflow being applied to one NSCLC brain metastasis sample. Review the crop, image orientation, AFM filtering, cell-quality thresholds and footprint distance in its first code cell for your sample, and inspect the registration overlays.
+Open the notebook from the `tutorial/Visium_HD` folder to follow the workflow on an NSCLC brain metastasis sample. Review the crop, image orientation, AFM filtering, cell-quality thresholds and footprint distance in its first code cell for your sample, and inspect the registration overlays.
 
 The Python notebook requires Jupyter, OpenCV, pystackreg, GeoPandas, h5py, pyarrow, pandas, NumPy, SciPy, Matplotlib and seaborn. HieraType runs through Rscript and needs R with Seurat, SeuratObject, Matrix and HieraType. Optional FastReseg requires R with FastReseg, scPearsonPCA, HieraType and their dependencies
 
