@@ -1,0 +1,4974 @@
+signature	gene
+Mechanosensitive Reference Signature	TP53
+Mechanosensitive Reference Signature	MAPK1
+Mechanosensitive Reference Signature	YAP1
+Mechanosensitive Reference Signature	ITGB1
+Mechanosensitive Reference Signature	LMNA
+Mechanosensitive Reference Signature	PTK2
+Mechanosensitive Reference Signature	HSPB1
+Mechanosensitive Reference Signature	PKD1
+Mechanosensitive Reference Signature	JAG1
+Mechanosensitive Reference Signature	PIEZO1
+Mechanosensitive Reference Signature	TRPM7
+Mechanosensitive Reference Signature	CDH5
+Mechanosensitive Reference Signature	PKD2
+Mechanosensitive Reference Signature	BCAR1
+Mechanosensitive Reference Signature	VCL
+Mechanosensitive Reference Signature	NOTCH4
+Mechanosensitive Reference Signature	FLNC
+Mechanosensitive Reference Signature	CTNNA1
+Mechanosensitive Reference Signature	ADAM15
+Mechanosensitive Reference Signature	PLS3
+Mechanosensitive Reference Signature	MGAT5
+Mechanosensitive Reference Signature	LDB3
+Mechanosensitive Reference Signature	ANKRD2
+Mechanosensitive Reference Signature	TMIGD2
+Mechanosensitive Reference Signature	TGFB1
+Mechanosensitive Reference Signature	TNF
+Mechanosensitive Reference Signature	NOS3
+Mechanosensitive Reference Signature	MTOR
+Mechanosensitive Reference Signature	SIRT1
+Mechanosensitive Reference Signature	CCND1
+Mechanosensitive Reference Signature	HMGB1
+Mechanosensitive Reference Signature	NOTCH1
+Mechanosensitive Reference Signature	MAPK14
+Mechanosensitive Reference Signature	MAPK3
+Mechanosensitive Reference Signature	AGTR1
+Mechanosensitive Reference Signature	EDN1
+Mechanosensitive Reference Signature	CCN2
+Mechanosensitive Reference Signature	GJA1
+Mechanosensitive Reference Signature	TNFRSF11B
+Mechanosensitive Reference Signature	COL1A1
+Mechanosensitive Reference Signature	FN1
+Mechanosensitive Reference Signature	FGF2
+Mechanosensitive Reference Signature	BMP2
+Mechanosensitive Reference Signature	RUNX2
+Mechanosensitive Reference Signature	CHI3L1
+Mechanosensitive Reference Signature	TNFSF11
+Mechanosensitive Reference Signature	NAMPT
+Mechanosensitive Reference Signature	GNAS
+Mechanosensitive Reference Signature	SOX9
+Mechanosensitive Reference Signature	PGF
+Mechanosensitive Reference Signature	ROCK1
+Mechanosensitive Reference Signature	ITGA5
+Mechanosensitive Reference Signature	MUC5AC
+Mechanosensitive Reference Signature	GFAP
+Mechanosensitive Reference Signature	CTSB
+Mechanosensitive Reference Signature	TRAF2
+Mechanosensitive Reference Signature	FURIN
+Mechanosensitive Reference Signature	MAP1LC3A
+Mechanosensitive Reference Signature	SRSF1
+Mechanosensitive Reference Signature	TRPA1
+Mechanosensitive Reference Signature	CYP24A1
+Mechanosensitive Reference Signature	MUC5B
+Mechanosensitive Reference Signature	CTSL
+Mechanosensitive Reference Signature	SFRP1
+Mechanosensitive Reference Signature	ACTA2
+Mechanosensitive Reference Signature	KRT5
+Mechanosensitive Reference Signature	COL4A1
+Mechanosensitive Reference Signature	DYSF
+Mechanosensitive Reference Signature	SMAD1
+Mechanosensitive Reference Signature	KMT2D
+Mechanosensitive Reference Signature	DES
+Mechanosensitive Reference Signature	KRT14
+Mechanosensitive Reference Signature	MYLK
+Mechanosensitive Reference Signature	DSG1
+Mechanosensitive Reference Signature	MIR378A
+Mechanosensitive Reference Signature	CAV3
+Mechanosensitive Reference Signature	TMSB4X
+Mechanosensitive Reference Signature	DSG3
+Mechanosensitive Reference Signature	KRIT1
+Mechanosensitive Reference Signature	CMA1
+Mechanosensitive Reference Signature	MIR152
+Mechanosensitive Reference Signature	ADORA2B
+Mechanosensitive Reference Signature	ANGPTL2
+Mechanosensitive Reference Signature	COL4A2
+Mechanosensitive Reference Signature	SMARCE1
+Mechanosensitive Reference Signature	BMP1
+Mechanosensitive Reference Signature	DSC2
+Mechanosensitive Reference Signature	SP7
+Mechanosensitive Reference Signature	MAPK8IP1
+Mechanosensitive Reference Signature	ZIC1
+Mechanosensitive Reference Signature	XYLT1
+Mechanosensitive Reference Signature	SYNM
+Mechanosensitive Reference Signature	EHD2
+Mechanosensitive Reference Signature	MIR432
+Mechanosensitive Reference Signature	GPRC5B
+Mechanosensitive Reference Signature	SMPX
+Mechanosensitive Reference Signature	ITGB1BP2
+Mechanosensitive Reference Signature	PALMD
+Mechanosensitive Reference Signature	NEWENTRY
+Mechanosensitive Reference Signature	MIR3198-2
+Mechanosensitive Reference Signature	MIR3198-1
+Mechanosensitive Reference Signature	EGFR
+Mechanosensitive Reference Signature	AKT1
+Mechanosensitive Reference Signature	CDH1
+Mechanosensitive Reference Signature	PTGS2
+Mechanosensitive Reference Signature	NFE2L2
+Mechanosensitive Reference Signature	CAV1
+Mechanosensitive Reference Signature	SRC
+Mechanosensitive Reference Signature	ITGB3
+Mechanosensitive Reference Signature	VWF
+Mechanosensitive Reference Signature	RHOA
+Mechanosensitive Reference Signature	VHL
+Mechanosensitive Reference Signature	MAPK8
+Mechanosensitive Reference Signature	PRKCA
+Mechanosensitive Reference Signature	TWIST1
+Mechanosensitive Reference Signature	MMP14
+Mechanosensitive Reference Signature	THBS1
+Mechanosensitive Reference Signature	ITGB2
+Mechanosensitive Reference Signature	PRKAA1
+Mechanosensitive Reference Signature	WNT5A
+Mechanosensitive Reference Signature	ITGA2B
+Mechanosensitive Reference Signature	PAK1
+Mechanosensitive Reference Signature	SELE
+Mechanosensitive Reference Signature	FLNA
+Mechanosensitive Reference Signature	OLR1
+Mechanosensitive Reference Signature	TRPV4
+Mechanosensitive Reference Signature	SOST
+Mechanosensitive Reference Signature	ITGA2
+Mechanosensitive Reference Signature	DNM1L
+Mechanosensitive Reference Signature	WWTR1
+Mechanosensitive Reference Signature	PECAM1
+Mechanosensitive Reference Signature	GP1BA
+Mechanosensitive Reference Signature	PXN
+Mechanosensitive Reference Signature	TREM1
+Mechanosensitive Reference Signature	CD47
+Mechanosensitive Reference Signature	CXCL1
+Mechanosensitive Reference Signature	FSCN1
+Mechanosensitive Reference Signature	LOX
+Mechanosensitive Reference Signature	BAG3
+Mechanosensitive Reference Signature	KCNMA1
+Mechanosensitive Reference Signature	TACR1
+Mechanosensitive Reference Signature	WNT1
+Mechanosensitive Reference Signature	CGAS
+Mechanosensitive Reference Signature	TAC1
+Mechanosensitive Reference Signature	ULK1
+Mechanosensitive Reference Signature	NFATC2
+Mechanosensitive Reference Signature	KCNN4
+Mechanosensitive Reference Signature	TRPC1
+Mechanosensitive Reference Signature	KLF2
+Mechanosensitive Reference Signature	SDC4
+Mechanosensitive Reference Signature	ACTN1
+Mechanosensitive Reference Signature	PANX1
+Mechanosensitive Reference Signature	MRTFA
+Mechanosensitive Reference Signature	PPP1R12A
+Mechanosensitive Reference Signature	WWC1
+Mechanosensitive Reference Signature	YES1
+Mechanosensitive Reference Signature	ASIC1
+Mechanosensitive Reference Signature	PKHD1
+Mechanosensitive Reference Signature	KCNK2
+Mechanosensitive Reference Signature	SLAMF1
+Mechanosensitive Reference Signature	PDCD10
+Mechanosensitive Reference Signature	RRM2B
+Mechanosensitive Reference Signature	MYL2
+Mechanosensitive Reference Signature	ITGB7
+Mechanosensitive Reference Signature	ARHGEF2
+Mechanosensitive Reference Signature	PDLIM7
+Mechanosensitive Reference Signature	DMP1
+Mechanosensitive Reference Signature	TMC1
+Mechanosensitive Reference Signature	G3BP2
+Mechanosensitive Reference Signature	PDLIM5
+Mechanosensitive Reference Signature	RAP2A
+Mechanosensitive Reference Signature	GPSM2
+Mechanosensitive Reference Signature	ASIC2
+Mechanosensitive Reference Signature	ARHGAP24
+Mechanosensitive Reference Signature	CLRN1
+Mechanosensitive Reference Signature	ULK2
+Mechanosensitive Reference Signature	CIB2
+Mechanosensitive Reference Signature	SYNE3
+Mechanosensitive Reference Signature	JCAD
+Mechanosensitive Reference Signature	TMC2
+Mechanosensitive Reference Signature	CRACD
+Mechanosensitive Reference Signature	CRYBG3
+Mechanosensitive Reference Signature	ARHGEF40
+Mechanosensitive Reference Signature	UNC50
+Mechanosensitive Reference Signature	CIB3
+CH Apical Junction	ACTA1
+CH Apical Junction	ACTB
+CH Apical Junction	ACTC1
+CH Apical Junction	ACTG1
+CH Apical Junction	ACTG2
+CH Apical Junction	ACTN1
+CH Apical Junction	ACTN2
+CH Apical Junction	ACTN3
+CH Apical Junction	ACTN4
+CH Apical Junction	ADAM15
+CH Apical Junction	ADAM23
+CH Apical Junction	ADAM9
+CH Apical Junction	ADAMTS5
+CH Apical Junction	ADRA1B
+CH Apical Junction	AKT2
+CH Apical Junction	AKT3
+CH Apical Junction	ALOX15B
+CH Apical Junction	AMH
+CH Apical Junction	AMIGO1
+CH Apical Junction	AMIGO2
+CH Apical Junction	ARHGEF6
+CH Apical Junction	ARPC2
+CH Apical Junction	ATP1A3
+CH Apical Junction	B4GALT1
+CH Apical Junction	BAIAP2
+CH Apical Junction	BMP1
+CH Apical Junction	CADM2
+CH Apical Junction	CADM3
+CH Apical Junction	CALB2
+CH Apical Junction	CAP1
+CH Apical Junction	CD209
+CH Apical Junction	CD274
+CH Apical Junction	CD276
+CH Apical Junction	CD34
+CH Apical Junction	CD86
+CH Apical Junction	CD99
+CH Apical Junction	CDH1
+CH Apical Junction	CDH11
+CH Apical Junction	CDH15
+CH Apical Junction	CDH3
+CH Apical Junction	CDH4
+CH Apical Junction	CDH6
+CH Apical Junction	CDH8
+CH Apical Junction	CDK8
+CH Apical Junction	CDSN
+CH Apical Junction	CERCAM
+CH Apical Junction	CLDN11
+CH Apical Junction	CLDN14
+CH Apical Junction	CLDN15
+CH Apical Junction	CLDN18
+CH Apical Junction	CLDN19
+CH Apical Junction	CLDN4
+CH Apical Junction	CLDN5
+CH Apical Junction	CLDN6
+CH Apical Junction	CLDN7
+CH Apical Junction	CLDN8
+CH Apical Junction	CLDN9
+CH Apical Junction	CNN2
+CH Apical Junction	CNTN1
+CH Apical Junction	COL16A1
+CH Apical Junction	COL17A1
+CH Apical Junction	COL9A1
+CH Apical Junction	CRAT
+CH Apical Junction	CRB3
+CH Apical Junction	CTNNA1
+CH Apical Junction	CTNND1
+CH Apical Junction	CX3CL1
+CH Apical Junction	DHX16
+CH Apical Junction	DLG1
+CH Apical Junction	DMP1
+CH Apical Junction	DSC1
+CH Apical Junction	DSC3
+CH Apical Junction	EGFR
+CH Apical Junction	EPB41L2
+CH Apical Junction	EVL
+CH Apical Junction	EXOC4
+CH Apical Junction	FBN1
+CH Apical Junction	FLNC
+CH Apical Junction	FSCN1
+CH Apical Junction	FYB1
+CH Apical Junction	GAMT
+CH Apical Junction	GNAI1
+CH Apical Junction	GNAI2
+CH Apical Junction	GRB7
+CH Apical Junction	GTF2F1
+CH Apical Junction	HADH
+CH Apical Junction	HRAS
+CH Apical Junction	ICAM1
+CH Apical Junction	ICAM2
+CH Apical Junction	ICAM4
+CH Apical Junction	ICAM5
+CH Apical Junction	IKBKG
+CH Apical Junction	INPPL1
+CH Apical Junction	INSIG1
+CH Apical Junction	IRS1
+CH Apical Junction	ITGA10
+CH Apical Junction	ITGA2
+CH Apical Junction	ITGA3
+CH Apical Junction	ITGA9
+CH Apical Junction	ITGB1
+CH Apical Junction	ITGB4
+CH Apical Junction	JAM3
+CH Apical Junction	JUP
+CH Apical Junction	KCNH2
+CH Apical Junction	KRT31
+CH Apical Junction	LAMA3
+CH Apical Junction	LAMB3
+CH Apical Junction	LAMC2
+CH Apical Junction	LAYN
+CH Apical Junction	LDLRAP1
+CH Apical Junction	LIMA1
+CH Apical Junction	MADCAM1
+CH Apical Junction	MAP3K20
+CH Apical Junction	MAP4K2
+CH Apical Junction	MAPK11
+CH Apical Junction	MAPK13
+CH Apical Junction	MAPK14
+CH Apical Junction	MDK
+CH Apical Junction	MMP2
+CH Apical Junction	MMP9
+CH Apical Junction	MPZL1
+CH Apical Junction	MPZL2
+CH Apical Junction	MSN
+CH Apical Junction	MVD
+CH Apical Junction	MYH10
+CH Apical Junction	MYH9
+CH Apical Junction	MYL12B
+CH Apical Junction	MYL9
+CH Apical Junction	NECTIN1
+CH Apical Junction	NECTIN2
+CH Apical Junction	NECTIN3
+CH Apical Junction	NECTIN4
+CH Apical Junction	NEGR1
+CH Apical Junction	NEXN
+CH Apical Junction	NF1
+CH Apical Junction	NF2
+CH Apical Junction	NFASC
+CH Apical Junction	NLGN2
+CH Apical Junction	NLGN3
+CH Apical Junction	NRAP
+CH Apical Junction	NRTN
+CH Apical Junction	NRXN2
+CH Apical Junction	PALS1
+CH Apical Junction	PARD6G
+CH Apical Junction	PARVA
+CH Apical Junction	PBX2
+CH Apical Junction	PCDH1
+CH Apical Junction	PDZD3
+CH Apical Junction	PECAM1
+CH Apical Junction	PFN1
+CH Apical Junction	PIK3CB
+CH Apical Junction	PIK3R3
+CH Apical Junction	PKD1
+CH Apical Junction	PLCG1
+CH Apical Junction	PPP2R2C
+CH Apical Junction	PTEN
+CH Apical Junction	PTK2
+CH Apical Junction	PTPRC
+CH Apical Junction	RAC2
+CH Apical Junction	RASA1
+CH Apical Junction	RHOF
+CH Apical Junction	RRAS
+CH Apical Junction	RSU1
+CH Apical Junction	SDC3
+CH Apical Junction	SGCE
+CH Apical Junction	SHC1
+CH Apical Junction	SHROOM2
+CH Apical Junction	SIRPA
+CH Apical Junction	SKAP2
+CH Apical Junction	SLC30A3
+CH Apical Junction	SLIT2
+CH Apical Junction	SORBS3
+CH Apical Junction	SPEG
+CH Apical Junction	SRC
+CH Apical Junction	STX4
+CH Apical Junction	SYK
+CH Apical Junction	SYMPK
+CH Apical Junction	TAOK2
+CH Apical Junction	TGFBI
+CH Apical Junction	THBS3
+CH Apical Junction	THY1
+CH Apical Junction	TIAL1
+CH Apical Junction	TJP1
+CH Apical Junction	TMEM8B
+CH Apical Junction	TNFRSF11B
+CH Apical Junction	TRAF1
+CH Apical Junction	TRO
+CH Apical Junction	TSC1
+CH Apical Junction	TSPAN4
+CH Apical Junction	TUBG1
+CH Apical Junction	VASP
+CH Apical Junction	VAV2
+CH Apical Junction	VCAM1
+CH Apical Junction	VCAN
+CH Apical Junction	VCL
+CH Apical Junction	VWF
+CH Apical Junction	WASL
+CH Apical Junction	WNK4
+CH Apical Junction	YWHAH
+CH Apical Junction	ZYX
+GO Integrin Mediated Signaling	ABL1
+GO Integrin Mediated Signaling	ADAM10
+GO Integrin Mediated Signaling	ADAM11
+GO Integrin Mediated Signaling	ADAM15
+GO Integrin Mediated Signaling	ADAM9
+GO Integrin Mediated Signaling	ADAMTS1
+GO Integrin Mediated Signaling	ADAMTS13
+GO Integrin Mediated Signaling	ANGPTL3
+GO Integrin Mediated Signaling	APOA1
+GO Integrin Mediated Signaling	BCAR1
+GO Integrin Mediated Signaling	BST1
+GO Integrin Mediated Signaling	CCM2
+GO Integrin Mediated Signaling	CCN2
+GO Integrin Mediated Signaling	CD177
+GO Integrin Mediated Signaling	CD40LG
+GO Integrin Mediated Signaling	CD47
+GO Integrin Mediated Signaling	CD63
+GO Integrin Mediated Signaling	CDC42
+GO Integrin Mediated Signaling	CDH17
+GO Integrin Mediated Signaling	CEACAM1
+GO Integrin Mediated Signaling	COL16A1
+GO Integrin Mediated Signaling	COL3A1
+GO Integrin Mediated Signaling	CTNNA1
+GO Integrin Mediated Signaling	CUL3
+GO Integrin Mediated Signaling	DAB2
+GO Integrin Mediated Signaling	DMTN
+GO Integrin Mediated Signaling	DOCK1
+GO Integrin Mediated Signaling	DST
+GO Integrin Mediated Signaling	EMP2
+GO Integrin Mediated Signaling	ERBIN
+GO Integrin Mediated Signaling	FBLN1
+GO Integrin Mediated Signaling	FERMT1
+GO Integrin Mediated Signaling	FERMT2
+GO Integrin Mediated Signaling	FERMT3
+GO Integrin Mediated Signaling	FGR
+GO Integrin Mediated Signaling	FLNA
+GO Integrin Mediated Signaling	FN1
+GO Integrin Mediated Signaling	FUT8
+GO Integrin Mediated Signaling	FYB1
+GO Integrin Mediated Signaling	FYB2
+GO Integrin Mediated Signaling	HCK
+GO Integrin Mediated Signaling	ILK
+GO Integrin Mediated Signaling	ISG15
+GO Integrin Mediated Signaling	ITGA1
+GO Integrin Mediated Signaling	ITGA10
+GO Integrin Mediated Signaling	ITGA11
+GO Integrin Mediated Signaling	ITGA2
+GO Integrin Mediated Signaling	ITGA2B
+GO Integrin Mediated Signaling	ITGA3
+GO Integrin Mediated Signaling	ITGA4
+GO Integrin Mediated Signaling	ITGA5
+GO Integrin Mediated Signaling	ITGA6
+GO Integrin Mediated Signaling	ITGA7
+GO Integrin Mediated Signaling	ITGA8
+GO Integrin Mediated Signaling	ITGA9
+GO Integrin Mediated Signaling	ITGAD
+GO Integrin Mediated Signaling	ITGAE
+GO Integrin Mediated Signaling	ITGAL
+GO Integrin Mediated Signaling	ITGAM
+GO Integrin Mediated Signaling	ITGAV
+GO Integrin Mediated Signaling	ITGAX
+GO Integrin Mediated Signaling	ITGB1
+GO Integrin Mediated Signaling	ITGB1BP1
+GO Integrin Mediated Signaling	ITGB2
+GO Integrin Mediated Signaling	ITGB3
+GO Integrin Mediated Signaling	ITGB4
+GO Integrin Mediated Signaling	ITGB5
+GO Integrin Mediated Signaling	ITGB6
+GO Integrin Mediated Signaling	ITGB7
+GO Integrin Mediated Signaling	ITGB8
+GO Integrin Mediated Signaling	ITGBL1
+GO Integrin Mediated Signaling	LAMA3
+GO Integrin Mediated Signaling	LAMA5
+GO Integrin Mediated Signaling	LAT
+GO Integrin Mediated Signaling	LIMS1
+GO Integrin Mediated Signaling	LIMS2
+GO Integrin Mediated Signaling	LOXL3
+GO Integrin Mediated Signaling	MADCAM1
+GO Integrin Mediated Signaling	MIR92B
+GO Integrin Mediated Signaling	MPIG6B
+GO Integrin Mediated Signaling	MYH9
+GO Integrin Mediated Signaling	NEDD9
+GO Integrin Mediated Signaling	NME2
+GO Integrin Mediated Signaling	NRP1
+GO Integrin Mediated Signaling	PHACTR4
+GO Integrin Mediated Signaling	PLEK
+GO Integrin Mediated Signaling	PLPP3
+GO Integrin Mediated Signaling	PRAM1
+GO Integrin Mediated Signaling	PRKD1
+GO Integrin Mediated Signaling	PTK2
+GO Integrin Mediated Signaling	PTK2B
+GO Integrin Mediated Signaling	PTN
+GO Integrin Mediated Signaling	PTPN11
+GO Integrin Mediated Signaling	PTPRA
+GO Integrin Mediated Signaling	RCC2
+GO Integrin Mediated Signaling	SEMA7A
+GO Integrin Mediated Signaling	SLC2A10
+GO Integrin Mediated Signaling	SRC
+GO Integrin Mediated Signaling	SYK
+GO Integrin Mediated Signaling	TEC
+GO Integrin Mediated Signaling	THY1
+GO Integrin Mediated Signaling	TIMP1
+GO Integrin Mediated Signaling	TLN1
+GO Integrin Mediated Signaling	TSPAN32
+GO Integrin Mediated Signaling	TXK
+GO Integrin Mediated Signaling	VAV1
+GO Integrin Mediated Signaling	VAV3
+GO Integrin Mediated Signaling	ZNF304
+GO Integrin Mediated Signaling	ZYX
+GO Cell Matrix Adhesion	ABI3BP
+GO Cell Matrix Adhesion	ABL1
+GO Cell Matrix Adhesion	ACER2
+GO Cell Matrix Adhesion	ACTG1
+GO Cell Matrix Adhesion	ACTN1
+GO Cell Matrix Adhesion	ACTN2
+GO Cell Matrix Adhesion	ACTN3
+GO Cell Matrix Adhesion	ACTN4
+GO Cell Matrix Adhesion	ACVRL1
+GO Cell Matrix Adhesion	ADAM15
+GO Cell Matrix Adhesion	ADAM9
+GO Cell Matrix Adhesion	ADAMTS12
+GO Cell Matrix Adhesion	ADAMTS13
+GO Cell Matrix Adhesion	ADAMTS9
+GO Cell Matrix Adhesion	AGR2
+GO Cell Matrix Adhesion	AJAP1
+GO Cell Matrix Adhesion	AJUBA
+GO Cell Matrix Adhesion	AKIP1
+GO Cell Matrix Adhesion	ALOX15
+GO Cell Matrix Adhesion	ANGPT1
+GO Cell Matrix Adhesion	ANGPT2
+GO Cell Matrix Adhesion	ANGPTL3
+GO Cell Matrix Adhesion	ANTXR1
+GO Cell Matrix Adhesion	AP1AR
+GO Cell Matrix Adhesion	APOA1
+GO Cell Matrix Adhesion	APOD
+GO Cell Matrix Adhesion	ARHGAP6
+GO Cell Matrix Adhesion	ARHGEF7
+GO Cell Matrix Adhesion	ARL2
+GO Cell Matrix Adhesion	ARPC2
+GO Cell Matrix Adhesion	ATP1B2
+GO Cell Matrix Adhesion	ATRN
+GO Cell Matrix Adhesion	ATRNL1
+GO Cell Matrix Adhesion	ATXN3
+GO Cell Matrix Adhesion	AXL
+GO Cell Matrix Adhesion	BCAM
+GO Cell Matrix Adhesion	BCAS3
+GO Cell Matrix Adhesion	BCL2
+GO Cell Matrix Adhesion	BCL2L11
+GO Cell Matrix Adhesion	BCL6
+GO Cell Matrix Adhesion	BCR
+GO Cell Matrix Adhesion	BST1
+GO Cell Matrix Adhesion	BVES
+GO Cell Matrix Adhesion	C1QBP
+GO Cell Matrix Adhesion	CALR
+GO Cell Matrix Adhesion	CAMSAP3
+GO Cell Matrix Adhesion	CARMIL1
+GO Cell Matrix Adhesion	CASK
+GO Cell Matrix Adhesion	CASS4
+GO Cell Matrix Adhesion	CCDC80
+GO Cell Matrix Adhesion	CCL21
+GO Cell Matrix Adhesion	CCL25
+GO Cell Matrix Adhesion	CCL28
+GO Cell Matrix Adhesion	CCN1
+GO Cell Matrix Adhesion	CCN2
+GO Cell Matrix Adhesion	CCR7
+GO Cell Matrix Adhesion	CD34
+GO Cell Matrix Adhesion	CD36
+GO Cell Matrix Adhesion	CD3E
+GO Cell Matrix Adhesion	CD44
+GO Cell Matrix Adhesion	CD63
+GO Cell Matrix Adhesion	CD96
+GO Cell Matrix Adhesion	CDC42
+GO Cell Matrix Adhesion	CDH13
+GO Cell Matrix Adhesion	CDK5
+GO Cell Matrix Adhesion	CDK6
+GO Cell Matrix Adhesion	CDKN2A
+GO Cell Matrix Adhesion	CEACAM6
+GO Cell Matrix Adhesion	CIB1
+GO Cell Matrix Adhesion	CLASP1
+GO Cell Matrix Adhesion	CLASP2
+GO Cell Matrix Adhesion	COL13A1
+GO Cell Matrix Adhesion	COL16A1
+GO Cell Matrix Adhesion	COL17A1
+GO Cell Matrix Adhesion	COL1A1
+GO Cell Matrix Adhesion	COL26A1
+GO Cell Matrix Adhesion	COL3A1
+GO Cell Matrix Adhesion	COL5A3
+GO Cell Matrix Adhesion	COL8A1
+GO Cell Matrix Adhesion	CORO1A
+GO Cell Matrix Adhesion	CORO1C
+GO Cell Matrix Adhesion	CORO2B
+GO Cell Matrix Adhesion	CRK
+GO Cell Matrix Adhesion	CRKL
+GO Cell Matrix Adhesion	CSF1
+GO Cell Matrix Adhesion	CSPG5
+GO Cell Matrix Adhesion	CTNNB1
+GO Cell Matrix Adhesion	CTTN
+GO Cell Matrix Adhesion	CX3CL1
+GO Cell Matrix Adhesion	DAB2
+GO Cell Matrix Adhesion	DAG1
+GO Cell Matrix Adhesion	DAPK3
+GO Cell Matrix Adhesion	DDR1
+GO Cell Matrix Adhesion	DEFB118
+GO Cell Matrix Adhesion	DISC1
+GO Cell Matrix Adhesion	DLC1
+GO Cell Matrix Adhesion	DMP1
+GO Cell Matrix Adhesion	DMTN
+GO Cell Matrix Adhesion	DNM2
+GO Cell Matrix Adhesion	DOCK1
+GO Cell Matrix Adhesion	DOCK5
+GO Cell Matrix Adhesion	DUSP22
+GO Cell Matrix Adhesion	DUSP3
+GO Cell Matrix Adhesion	ECM2
+GO Cell Matrix Adhesion	EDA
+GO Cell Matrix Adhesion	EDIL3
+GO Cell Matrix Adhesion	EFEMP2
+GO Cell Matrix Adhesion	EFNA1
+GO Cell Matrix Adhesion	EFNA5
+GO Cell Matrix Adhesion	EGFL6
+GO Cell Matrix Adhesion	EGFLAM
+GO Cell Matrix Adhesion	EMILIN1
+GO Cell Matrix Adhesion	EMP2
+GO Cell Matrix Adhesion	EPB41L5
+GO Cell Matrix Adhesion	EPDR1
+GO Cell Matrix Adhesion	EPHA1
+GO Cell Matrix Adhesion	EPHA3
+GO Cell Matrix Adhesion	EPHB1
+GO Cell Matrix Adhesion	EPHB3
+GO Cell Matrix Adhesion	FAM107A
+GO Cell Matrix Adhesion	FAT2
+GO Cell Matrix Adhesion	FBLN1
+GO Cell Matrix Adhesion	FBLN2
+GO Cell Matrix Adhesion	FBLN5
+GO Cell Matrix Adhesion	FER
+GO Cell Matrix Adhesion	FERMT1
+GO Cell Matrix Adhesion	FERMT2
+GO Cell Matrix Adhesion	FERMT3
+GO Cell Matrix Adhesion	FGA
+GO Cell Matrix Adhesion	FGB
+GO Cell Matrix Adhesion	FGG
+GO Cell Matrix Adhesion	FLNA
+GO Cell Matrix Adhesion	FMN1
+GO Cell Matrix Adhesion	FN1
+GO Cell Matrix Adhesion	FOXF1
+GO Cell Matrix Adhesion	FREM1
+GO Cell Matrix Adhesion	FUT1
+GO Cell Matrix Adhesion	FZD4
+GO Cell Matrix Adhesion	FZD7
+GO Cell Matrix Adhesion	GAS6
+GO Cell Matrix Adhesion	GBP1
+GO Cell Matrix Adhesion	GCNT2
+GO Cell Matrix Adhesion	GFUS
+GO Cell Matrix Adhesion	GPM6B
+GO Cell Matrix Adhesion	GREM1
+GO Cell Matrix Adhesion	GSK3B
+GO Cell Matrix Adhesion	HAS2
+GO Cell Matrix Adhesion	HOXA7
+GO Cell Matrix Adhesion	HOXD3
+GO Cell Matrix Adhesion	HPSE
+GO Cell Matrix Adhesion	HRG
+GO Cell Matrix Adhesion	HSD17B12
+GO Cell Matrix Adhesion	ID1
+GO Cell Matrix Adhesion	ILK
+GO Cell Matrix Adhesion	ITGA1
+GO Cell Matrix Adhesion	ITGA10
+GO Cell Matrix Adhesion	ITGA11
+GO Cell Matrix Adhesion	ITGA2
+GO Cell Matrix Adhesion	ITGA2B
+GO Cell Matrix Adhesion	ITGA3
+GO Cell Matrix Adhesion	ITGA4
+GO Cell Matrix Adhesion	ITGA5
+GO Cell Matrix Adhesion	ITGA6
+GO Cell Matrix Adhesion	ITGA7
+GO Cell Matrix Adhesion	ITGA8
+GO Cell Matrix Adhesion	ITGA9
+GO Cell Matrix Adhesion	ITGAD
+GO Cell Matrix Adhesion	ITGAE
+GO Cell Matrix Adhesion	ITGAL
+GO Cell Matrix Adhesion	ITGAM
+GO Cell Matrix Adhesion	ITGAV
+GO Cell Matrix Adhesion	ITGAX
+GO Cell Matrix Adhesion	ITGB1
+GO Cell Matrix Adhesion	ITGB1BP1
+GO Cell Matrix Adhesion	ITGB2
+GO Cell Matrix Adhesion	ITGB3
+GO Cell Matrix Adhesion	ITGB4
+GO Cell Matrix Adhesion	ITGB5
+GO Cell Matrix Adhesion	ITGB6
+GO Cell Matrix Adhesion	ITGB7
+GO Cell Matrix Adhesion	ITGB8
+GO Cell Matrix Adhesion	ITGBL1
+GO Cell Matrix Adhesion	JAG1
+GO Cell Matrix Adhesion	JAK2
+GO Cell Matrix Adhesion	JAM3
+GO Cell Matrix Adhesion	JUP
+GO Cell Matrix Adhesion	KANK1
+GO Cell Matrix Adhesion	KDR
+GO Cell Matrix Adhesion	KIF14
+GO Cell Matrix Adhesion	L1CAM
+GO Cell Matrix Adhesion	LAMA5
+GO Cell Matrix Adhesion	LAMB1
+GO Cell Matrix Adhesion	LAMB2
+GO Cell Matrix Adhesion	LAMB3
+GO Cell Matrix Adhesion	LAMB4
+GO Cell Matrix Adhesion	LAMC1
+GO Cell Matrix Adhesion	LAMC3
+GO Cell Matrix Adhesion	LDB1
+GO Cell Matrix Adhesion	LIMCH1
+GO Cell Matrix Adhesion	LIMS1
+GO Cell Matrix Adhesion	LIMS2
+GO Cell Matrix Adhesion	LPXN
+GO Cell Matrix Adhesion	LYPD3
+GO Cell Matrix Adhesion	LYVE1
+GO Cell Matrix Adhesion	MACF1
+GO Cell Matrix Adhesion	MADCAM1
+GO Cell Matrix Adhesion	MAP4K4
+GO Cell Matrix Adhesion	MDK
+GO Cell Matrix Adhesion	MEGF9
+GO Cell Matrix Adhesion	MELTF
+GO Cell Matrix Adhesion	MEN1
+GO Cell Matrix Adhesion	MERTK
+GO Cell Matrix Adhesion	MICALL2
+GO Cell Matrix Adhesion	MINK1
+GO Cell Matrix Adhesion	MIR183
+GO Cell Matrix Adhesion	MIR192
+GO Cell Matrix Adhesion	MIR29C
+GO Cell Matrix Adhesion	MIR503
+GO Cell Matrix Adhesion	MIR92A1
+GO Cell Matrix Adhesion	MIR939
+GO Cell Matrix Adhesion	MKLN1
+GO Cell Matrix Adhesion	MMP12
+GO Cell Matrix Adhesion	MMP14
+GO Cell Matrix Adhesion	MSLN
+GO Cell Matrix Adhesion	MSLNL
+GO Cell Matrix Adhesion	MUC4
+GO Cell Matrix Adhesion	MYADM
+GO Cell Matrix Adhesion	MYF5
+GO Cell Matrix Adhesion	MYO1G
+GO Cell Matrix Adhesion	MYOC
+GO Cell Matrix Adhesion	NDNF
+GO Cell Matrix Adhesion	NEDD9
+GO Cell Matrix Adhesion	NEXMIF
+GO Cell Matrix Adhesion	NF1
+GO Cell Matrix Adhesion	NF2
+GO Cell Matrix Adhesion	NID1
+GO Cell Matrix Adhesion	NID2
+GO Cell Matrix Adhesion	NOTCH1
+GO Cell Matrix Adhesion	NPNT
+GO Cell Matrix Adhesion	NPY
+GO Cell Matrix Adhesion	NRP1
+GO Cell Matrix Adhesion	NTN4
+GO Cell Matrix Adhesion	NTNG1
+GO Cell Matrix Adhesion	NTNG2
+GO Cell Matrix Adhesion	OLFM4
+GO Cell Matrix Adhesion	ONECUT1
+GO Cell Matrix Adhesion	ONECUT2
+GO Cell Matrix Adhesion	OTOA
+GO Cell Matrix Adhesion	P4HB
+GO Cell Matrix Adhesion	PARVA
+GO Cell Matrix Adhesion	PARVB
+GO Cell Matrix Adhesion	PARVG
+GO Cell Matrix Adhesion	PDGFB
+GO Cell Matrix Adhesion	PDPN
+GO Cell Matrix Adhesion	PEAK1
+GO Cell Matrix Adhesion	PHLDB2
+GO Cell Matrix Adhesion	PIK3CB
+GO Cell Matrix Adhesion	PIK3R1
+GO Cell Matrix Adhesion	PIP5K1A
+GO Cell Matrix Adhesion	PKD1
+GO Cell Matrix Adhesion	PKHD1
+GO Cell Matrix Adhesion	PLAU
+GO Cell Matrix Adhesion	PLEKHA2
+GO Cell Matrix Adhesion	PLET1
+GO Cell Matrix Adhesion	PLG
+GO Cell Matrix Adhesion	POLDIP2
+GO Cell Matrix Adhesion	PPARD
+GO Cell Matrix Adhesion	PPFIA1
+GO Cell Matrix Adhesion	PPFIA2
+GO Cell Matrix Adhesion	PPM1F
+GO Cell Matrix Adhesion	PREX1
+GO Cell Matrix Adhesion	PRKCE
+GO Cell Matrix Adhesion	PRKCZ
+GO Cell Matrix Adhesion	PRKX
+GO Cell Matrix Adhesion	PTEN
+GO Cell Matrix Adhesion	PTK2
+GO Cell Matrix Adhesion	PTK2B
+GO Cell Matrix Adhesion	PTPRA
+GO Cell Matrix Adhesion	PTPRJ
+GO Cell Matrix Adhesion	PTPRK
+GO Cell Matrix Adhesion	PTPRO
+GO Cell Matrix Adhesion	PXN
+GO Cell Matrix Adhesion	RAB1A
+GO Cell Matrix Adhesion	RAC1
+GO Cell Matrix Adhesion	RAC2
+GO Cell Matrix Adhesion	RAC3
+GO Cell Matrix Adhesion	RADIL
+GO Cell Matrix Adhesion	RASA1
+GO Cell Matrix Adhesion	RCC2
+GO Cell Matrix Adhesion	RELL2
+GO Cell Matrix Adhesion	RHOA
+GO Cell Matrix Adhesion	RHOD
+GO Cell Matrix Adhesion	RIN2
+GO Cell Matrix Adhesion	ROCK1
+GO Cell Matrix Adhesion	ROCK2
+GO Cell Matrix Adhesion	RRAS
+GO Cell Matrix Adhesion	RREB1
+GO Cell Matrix Adhesion	RSU1
+GO Cell Matrix Adhesion	S100A10
+GO Cell Matrix Adhesion	SDC4
+GO Cell Matrix Adhesion	SEMA3E
+GO Cell Matrix Adhesion	SERPINE1
+GO Cell Matrix Adhesion	SFRP1
+GO Cell Matrix Adhesion	SGCE
+GO Cell Matrix Adhesion	SIGLEC1
+GO Cell Matrix Adhesion	SKAP1
+GO Cell Matrix Adhesion	SLC9A1
+GO Cell Matrix Adhesion	SLK
+GO Cell Matrix Adhesion	SMAD3
+GO Cell Matrix Adhesion	SMAD6
+GO Cell Matrix Adhesion	SNED1
+GO Cell Matrix Adhesion	SORBS1
+GO Cell Matrix Adhesion	SORBS3
+GO Cell Matrix Adhesion	SPOCK1
+GO Cell Matrix Adhesion	SPOCK2
+GO Cell Matrix Adhesion	SPRY4
+GO Cell Matrix Adhesion	SRC
+GO Cell Matrix Adhesion	SRCIN1
+GO Cell Matrix Adhesion	SRF
+GO Cell Matrix Adhesion	SRGAP2
+GO Cell Matrix Adhesion	ST6GAL1
+GO Cell Matrix Adhesion	STK4
+GO Cell Matrix Adhesion	STRC
+GO Cell Matrix Adhesion	STRCP1
+GO Cell Matrix Adhesion	TACSTD2
+GO Cell Matrix Adhesion	TAOK2
+GO Cell Matrix Adhesion	TBCD
+GO Cell Matrix Adhesion	TECTA
+GO Cell Matrix Adhesion	TEK
+GO Cell Matrix Adhesion	TESK1
+GO Cell Matrix Adhesion	TESK2
+GO Cell Matrix Adhesion	THBS1
+GO Cell Matrix Adhesion	THBS3
+GO Cell Matrix Adhesion	THSD1
+GO Cell Matrix Adhesion	THY1
+GO Cell Matrix Adhesion	TIAM1
+GO Cell Matrix Adhesion	TIMM10B
+GO Cell Matrix Adhesion	TMEFF2
+GO Cell Matrix Adhesion	TMEM8B
+GO Cell Matrix Adhesion	TNN
+GO Cell Matrix Adhesion	TNXB
+GO Cell Matrix Adhesion	TRIOBP
+GO Cell Matrix Adhesion	TRIP6
+GO Cell Matrix Adhesion	TRPM7
+GO Cell Matrix Adhesion	TSC1
+GO Cell Matrix Adhesion	TTYH1
+GO Cell Matrix Adhesion	TYRO3
+GO Cell Matrix Adhesion	UNC13D
+GO Cell Matrix Adhesion	USH2A
+GO Cell Matrix Adhesion	UTRN
+GO Cell Matrix Adhesion	VAMP3
+GO Cell Matrix Adhesion	VCAM1
+GO Cell Matrix Adhesion	VCL
+GO Cell Matrix Adhesion	VEGFA
+GO Cell Matrix Adhesion	VIT
+GO Cell Matrix Adhesion	VTN
+GO Cell Matrix Adhesion	VWA2
+GO Cell Matrix Adhesion	VWC2
+GO Cell Matrix Adhesion	VWF
+GO Cell Matrix Adhesion	WASHC2C
+GO Cell Matrix Adhesion	WDPCP
+GO Cell Matrix Adhesion	WHAMM
+GO Cell Matrix Adhesion	WNT1
+GO Cell Matrix Adhesion	WNT4
+GO Cell Matrix Adhesion	ZYX
+CH Angiogenesis	APOH
+CH Angiogenesis	APP
+CH Angiogenesis	CCND2
+CH Angiogenesis	COL3A1
+CH Angiogenesis	COL5A2
+CH Angiogenesis	CXCL6
+CH Angiogenesis	FGFR1
+CH Angiogenesis	FSTL1
+CH Angiogenesis	ITGAV
+CH Angiogenesis	JAG1
+CH Angiogenesis	JAG2
+CH Angiogenesis	KCNJ8
+CH Angiogenesis	LPL
+CH Angiogenesis	LRPAP1
+CH Angiogenesis	LUM
+CH Angiogenesis	MSX1
+CH Angiogenesis	NRP1
+CH Angiogenesis	OLR1
+CH Angiogenesis	PDGFA
+CH Angiogenesis	PF4
+CH Angiogenesis	PGLYRP1
+CH Angiogenesis	POSTN
+CH Angiogenesis	PRG2
+CH Angiogenesis	PTK2
+CH Angiogenesis	S100A4
+CH Angiogenesis	SERPINA5
+CH Angiogenesis	SLCO2A1
+CH Angiogenesis	SPP1
+CH Angiogenesis	STC1
+CH Angiogenesis	THBD
+CH Angiogenesis	TIMP1
+CH Angiogenesis	TNFRSF21
+CH Angiogenesis	VAV2
+CH Angiogenesis	VCAN
+CH Angiogenesis	VEGFA
+CH Angiogenesis	VTN
+CH Coagulation	A2M
+CH Coagulation	ACOX2
+CH Coagulation	ADAM9
+CH Coagulation	ANG
+CH Coagulation	ANXA1
+CH Coagulation	APOA1
+CH Coagulation	APOC1
+CH Coagulation	APOC2
+CH Coagulation	APOC3
+CH Coagulation	ARF4
+CH Coagulation	BMP1
+CH Coagulation	C1QA
+CH Coagulation	C1R
+CH Coagulation	C1S
+CH Coagulation	C2
+CH Coagulation	C3
+CH Coagulation	C8A
+CH Coagulation	C8B
+CH Coagulation	C8G
+CH Coagulation	C9
+CH Coagulation	CAPN2
+CH Coagulation	CAPN5
+CH Coagulation	CASP9
+CH Coagulation	CD9
+CH Coagulation	CFB
+CH Coagulation	CFD
+CH Coagulation	CFH
+CH Coagulation	CFI
+CH Coagulation	CLU
+CH Coagulation	COMP
+CH Coagulation	CPB2
+CH Coagulation	CPN1
+CH Coagulation	CPQ
+CH Coagulation	CRIP2
+CH Coagulation	CSRP1
+CH Coagulation	CTSB
+CH Coagulation	CTSE
+CH Coagulation	CTSH
+CH Coagulation	CTSK
+CH Coagulation	CTSO
+CH Coagulation	CTSV
+CH Coagulation	DCT
+CH Coagulation	DPP4
+CH Coagulation	DUSP14
+CH Coagulation	DUSP6
+CH Coagulation	F10
+CH Coagulation	F11
+CH Coagulation	F12
+CH Coagulation	F13B
+CH Coagulation	F2
+CH Coagulation	F2RL2
+CH Coagulation	F3
+CH Coagulation	F8
+CH Coagulation	F9
+CH Coagulation	FBN1
+CH Coagulation	FGA
+CH Coagulation	FGG
+CH Coagulation	FN1
+CH Coagulation	FURIN
+CH Coagulation	FYN
+CH Coagulation	GDA
+CH Coagulation	GNB2
+CH Coagulation	GNG12
+CH Coagulation	GP1BA
+CH Coagulation	GP9
+CH Coagulation	GSN
+CH Coagulation	HMGCS2
+CH Coagulation	HNF4A
+CH Coagulation	HPN
+CH Coagulation	HRG
+CH Coagulation	HTRA1
+CH Coagulation	ISCU
+CH Coagulation	ITGA2
+CH Coagulation	ITGB3
+CH Coagulation	ITIH1
+CH Coagulation	KLF7
+CH Coagulation	KLK8
+CH Coagulation	KLKB1
+CH Coagulation	LAMP2
+CH Coagulation	LEFTY2
+CH Coagulation	LGMN
+CH Coagulation	LRP1
+CH Coagulation	LTA4H
+CH Coagulation	MAFF
+CH Coagulation	MASP2
+CH Coagulation	MBL2
+CH Coagulation	MEP1A
+CH Coagulation	MMP1
+CH Coagulation	MMP10
+CH Coagulation	MMP11
+CH Coagulation	MMP14
+CH Coagulation	MMP15
+CH Coagulation	MMP2
+CH Coagulation	MMP3
+CH Coagulation	MMP7
+CH Coagulation	MMP8
+CH Coagulation	MMP9
+CH Coagulation	MSRB2
+CH Coagulation	MST1
+CH Coagulation	OLR1
+CH Coagulation	P2RY1
+CH Coagulation	PDGFB
+CH Coagulation	PECAM1
+CH Coagulation	PEF1
+CH Coagulation	PF4
+CH Coagulation	PLAT
+CH Coagulation	PLAU
+CH Coagulation	PLEK
+CH Coagulation	PLG
+CH Coagulation	PREP
+CH Coagulation	PROC
+CH Coagulation	PROS1
+CH Coagulation	PROZ
+CH Coagulation	PRSS23
+CH Coagulation	RABIF
+CH Coagulation	RAC1
+CH Coagulation	RAPGEF3
+CH Coagulation	RGN
+CH Coagulation	S100A1
+CH Coagulation	S100A13
+CH Coagulation	SERPINA1
+CH Coagulation	SERPINB2
+CH Coagulation	SERPINC1
+CH Coagulation	SERPINE1
+CH Coagulation	SERPING1
+CH Coagulation	SH2B2
+CH Coagulation	SIRT2
+CH Coagulation	SPARC
+CH Coagulation	TF
+CH Coagulation	TFPI2
+CH Coagulation	THBD
+CH Coagulation	THBS1
+CH Coagulation	TIMP1
+CH Coagulation	TIMP3
+CH Coagulation	TMPRSS6
+CH Coagulation	USP11
+CH Coagulation	VWF
+CH Coagulation	WDR1
+GO + Angiogenesis	ABL1
+GO + Angiogenesis	ACE
+GO + Angiogenesis	ACVR2B
+GO + Angiogenesis	ACVRL1
+GO + Angiogenesis	ADAM17
+GO + Angiogenesis	ADAMTS9
+GO + Angiogenesis	ADGRA2
+GO + Angiogenesis	ADIPOR2
+GO + Angiogenesis	ADTRP
+GO + Angiogenesis	AGTR1
+GO + Angiogenesis	AGTR2
+GO + Angiogenesis	AKT1
+GO + Angiogenesis	AKT3
+GO + Angiogenesis	ALOX5
+GO + Angiogenesis	AMOT
+GO + Angiogenesis	ANGPT1
+GO + Angiogenesis	ANGPT2
+GO + Angiogenesis	ANGPT4
+GO + Angiogenesis	ANXA1
+GO + Angiogenesis	APELA
+GO + Angiogenesis	APLNR
+GO + Angiogenesis	APOA1
+GO + Angiogenesis	APOE
+GO + Angiogenesis	ATP2B4
+GO + Angiogenesis	ATP5F1A
+GO + Angiogenesis	ATP5F1B
+GO + Angiogenesis	B4GALT1
+GO + Angiogenesis	BMP4
+GO + Angiogenesis	BMPER
+GO + Angiogenesis	BMPR2
+GO + Angiogenesis	CARD10
+GO + Angiogenesis	CCBE1
+GO + Angiogenesis	CD34
+GO + Angiogenesis	CD40
+GO + Angiogenesis	CDC42
+GO + Angiogenesis	CDH13
+GO + Angiogenesis	CDH5
+GO + Angiogenesis	CEACAM1
+GO + Angiogenesis	CEMIP2
+GO + Angiogenesis	CIB1
+GO + Angiogenesis	CLEC14A
+GO + Angiogenesis	CREB3L1
+GO + Angiogenesis	CSNK2B
+GO + Angiogenesis	CX3CL1
+GO + Angiogenesis	CXCR4
+GO + Angiogenesis	DAG1
+GO + Angiogenesis	DLL1
+GO + Angiogenesis	DLL4
+GO + Angiogenesis	E2F2
+GO + Angiogenesis	E2F7
+GO + Angiogenesis	E2F8
+GO + Angiogenesis	EFNA1
+GO + Angiogenesis	EFNB2
+GO + Angiogenesis	EGR3
+GO + Angiogenesis	EMP2
+GO + Angiogenesis	ENG
+GO + Angiogenesis	EPHA2
+GO + Angiogenesis	EPHB4
+GO + Angiogenesis	EPN1
+GO + Angiogenesis	EPN2
+GO + Angiogenesis	ESM1
+GO + Angiogenesis	ETS1
+GO + Angiogenesis	FBXW7
+GO + Angiogenesis	FGF1
+GO + Angiogenesis	FGF16
+GO + Angiogenesis	FGF18
+GO + Angiogenesis	FGF2
+GO + Angiogenesis	FGFBP1
+GO + Angiogenesis	FGFR1
+GO + Angiogenesis	FLT4
+GO + Angiogenesis	FOXC1
+GO + Angiogenesis	FOXC2
+GO + Angiogenesis	FUT1
+GO + Angiogenesis	GADD45A
+GO + Angiogenesis	GATA2
+GO + Angiogenesis	GDF2
+GO + Angiogenesis	GHRL
+GO + Angiogenesis	GHSR
+GO + Angiogenesis	GLUL
+GO + Angiogenesis	GPLD1
+GO + Angiogenesis	GPR4
+GO + Angiogenesis	GPX1
+GO + Angiogenesis	GREM1
+GO + Angiogenesis	HDAC5
+GO + Angiogenesis	HDAC7
+GO + Angiogenesis	HDAC9
+GO + Angiogenesis	HIF1A
+GO + Angiogenesis	HMGB1
+GO + Angiogenesis	HMOX1
+GO + Angiogenesis	HPSE
+GO + Angiogenesis	HRG
+GO + Angiogenesis	HSPB1
+GO + Angiogenesis	ID1
+GO + Angiogenesis	IL10
+GO + Angiogenesis	IL12A
+GO + Angiogenesis	IL12B
+GO + Angiogenesis	ITGA5
+GO + Angiogenesis	ITGB1
+GO + Angiogenesis	ITGB1BP1
+GO + Angiogenesis	ITGB3
+GO + Angiogenesis	JAK1
+GO + Angiogenesis	JCAD
+GO + Angiogenesis	JMJD6
+GO + Angiogenesis	JMJD8
+GO + Angiogenesis	JUP
+GO + Angiogenesis	KDR
+GO + Angiogenesis	KLF2
+GO + Angiogenesis	KLF4
+GO + Angiogenesis	LEF1
+GO + Angiogenesis	LOXL2
+GO + Angiogenesis	MAP2K3
+GO + Angiogenesis	MAP2K5
+GO + Angiogenesis	MAP3K3
+GO + Angiogenesis	MAPK14
+GO + Angiogenesis	MCAM
+GO + Angiogenesis	MECP2
+GO + Angiogenesis	MEF2C
+GO + Angiogenesis	MEOX2
+GO + Angiogenesis	MIA3
+GO + Angiogenesis	MIR1-1
+GO + Angiogenesis	MIR101-1
+GO + Angiogenesis	MIR10A
+GO + Angiogenesis	MIR10B
+GO + Angiogenesis	MIR1224
+GO + Angiogenesis	MIR125A
+GO + Angiogenesis	MIR126
+GO + Angiogenesis	MIR129-1
+GO + Angiogenesis	MIR1298
+GO + Angiogenesis	MIR132
+GO + Angiogenesis	MIR133B
+GO + Angiogenesis	MIR135B
+GO + Angiogenesis	MIR137
+GO + Angiogenesis	MIR138-1
+GO + Angiogenesis	MIR143
+GO + Angiogenesis	MIR146A
+GO + Angiogenesis	MIR149
+GO + Angiogenesis	MIR150
+GO + Angiogenesis	MIR152
+GO + Angiogenesis	MIR15A
+GO + Angiogenesis	MIR15B
+GO + Angiogenesis	MIR16-1
+GO + Angiogenesis	MIR17
+GO + Angiogenesis	MIR188
+GO + Angiogenesis	MIR18A
+GO + Angiogenesis	MIR193A
+GO + Angiogenesis	MIR196A1
+GO + Angiogenesis	MIR199A1
+GO + Angiogenesis	MIR19A
+GO + Angiogenesis	MIR19B1
+GO + Angiogenesis	MIR200A
+GO + Angiogenesis	MIR200B
+GO + Angiogenesis	MIR200C
+GO + Angiogenesis	MIR204
+GO + Angiogenesis	MIR206
+GO + Angiogenesis	MIR20A
+GO + Angiogenesis	MIR21
+GO + Angiogenesis	MIR210
+GO + Angiogenesis	MIR212
+GO + Angiogenesis	MIR22
+GO + Angiogenesis	MIR221
+GO + Angiogenesis	MIR222
+GO + Angiogenesis	MIR2355
+GO + Angiogenesis	MIR23A
+GO + Angiogenesis	MIR24-1
+GO + Angiogenesis	MIR26A1
+GO + Angiogenesis	MIR27A
+GO + Angiogenesis	MIR27B
+GO + Angiogenesis	MIR296
+GO + Angiogenesis	MIR29C
+GO + Angiogenesis	MIR30A
+GO + Angiogenesis	MIR30B
+GO + Angiogenesis	MIR30C1
+GO + Angiogenesis	MIR30E
+GO + Angiogenesis	MIR31
+GO + Angiogenesis	MIR320A
+GO + Angiogenesis	MIR329-1
+GO + Angiogenesis	MIR342
+GO + Angiogenesis	MIR34A
+GO + Angiogenesis	MIR34B
+GO + Angiogenesis	MIR34C
+GO + Angiogenesis	MIR361
+GO + Angiogenesis	MIR375
+GO + Angiogenesis	MIR377
+GO + Angiogenesis	MIR410
+GO + Angiogenesis	MIR424
+GO + Angiogenesis	MIR451A
+GO + Angiogenesis	MIR483
+GO + Angiogenesis	MIR487B
+GO + Angiogenesis	MIR492
+GO + Angiogenesis	MIR494
+GO + Angiogenesis	MIR495
+GO + Angiogenesis	MIR497
+GO + Angiogenesis	MIR499A
+GO + Angiogenesis	MIR503
+GO + Angiogenesis	MIR505
+GO + Angiogenesis	MIR640
+GO + Angiogenesis	MIR9-1
+GO + Angiogenesis	MIR92A1
+GO + Angiogenesis	MIR939
+GO + Angiogenesis	MIRLET7B
+GO + Angiogenesis	MIRLET7F1
+GO + Angiogenesis	MMRN2
+GO + Angiogenesis	MYH9
+GO + Angiogenesis	NAXE
+GO + Angiogenesis	NDNF
+GO + Angiogenesis	NF1
+GO + Angiogenesis	NFE2L2
+GO + Angiogenesis	NGFR
+GO + Angiogenesis	NOS3
+GO + Angiogenesis	NOTCH1
+GO + Angiogenesis	NR2E1
+GO + Angiogenesis	NR4A1
+GO + Angiogenesis	NRARP
+GO + Angiogenesis	NRP1
+GO + Angiogenesis	NUS1
+GO + Angiogenesis	OTULIN
+GO + Angiogenesis	P2RX4
+GO + Angiogenesis	PARVA
+GO + Angiogenesis	PDCD10
+GO + Angiogenesis	PDGFB
+GO + Angiogenesis	PDGFRB
+GO + Angiogenesis	PDPK1
+GO + Angiogenesis	PDPN
+GO + Angiogenesis	PGF
+GO + Angiogenesis	PIK3C2A
+GO + Angiogenesis	PIK3CB
+GO + Angiogenesis	PIK3R3
+GO + Angiogenesis	PKM
+GO + Angiogenesis	PLCG1
+GO + Angiogenesis	PLK2
+GO + Angiogenesis	PPARG
+GO + Angiogenesis	PPP1R16B
+GO + Angiogenesis	PPP3CB
+GO + Angiogenesis	PRCP
+GO + Angiogenesis	PRKCA
+GO + Angiogenesis	PRKD1
+GO + Angiogenesis	PRKD2
+GO + Angiogenesis	PROX1
+GO + Angiogenesis	PTGS2
+GO + Angiogenesis	PTK2B
+GO + Angiogenesis	PTPN14
+GO + Angiogenesis	RAMP2
+GO + Angiogenesis	RECK
+GO + Angiogenesis	RGCC
+GO + Angiogenesis	RHOA
+GO + Angiogenesis	RHOJ
+GO + Angiogenesis	RNF213
+GO + Angiogenesis	ROBO1
+GO + Angiogenesis	RSPO3
+GO + Angiogenesis	S100A1
+GO + Angiogenesis	SCARB1
+GO + Angiogenesis	SEMA3E
+GO + Angiogenesis	SEMA5A
+GO + Angiogenesis	SEMA6A
+GO + Angiogenesis	SERPINE1
+GO + Angiogenesis	SH3BP1
+GO + Angiogenesis	SIRT1
+GO + Angiogenesis	SLC12A2
+GO + Angiogenesis	SLC39A12
+GO + Angiogenesis	SLIT2
+GO + Angiogenesis	SMAD1
+GO + Angiogenesis	SMOC2
+GO + Angiogenesis	SOX18
+GO + Angiogenesis	SP1
+GO + Angiogenesis	SPRED1
+GO + Angiogenesis	SRF
+GO + Angiogenesis	SRPX2
+GO + Angiogenesis	STARD13
+GO + Angiogenesis	STAT5A
+GO + Angiogenesis	SYNJ2BP
+GO + Angiogenesis	TAFA5
+GO + Angiogenesis	TBXA2R
+GO + Angiogenesis	TDGF1
+GO + Angiogenesis	TEK
+GO + Angiogenesis	TGFB1
+GO + Angiogenesis	TGFBR1
+GO + Angiogenesis	THBS1
+GO + Angiogenesis	TIE1
+GO + Angiogenesis	TJP1
+GO + Angiogenesis	TMSB4X
+GO + Angiogenesis	TNF
+GO + Angiogenesis	TNFAIP3
+GO + Angiogenesis	TNN
+GO + Angiogenesis	VASH1
+GO + Angiogenesis	VEGFA
+GO + Angiogenesis	VEGFB
+GO + Angiogenesis	VEGFC
+GO + Angiogenesis	VEGFD
+GO + Angiogenesis	VSTM4
+GO + Angiogenesis	XBP1
+GO + Angiogenesis	YJEFN3
+GO + BV Endothelial Cell Migration	AAMP
+GO + BV Endothelial Cell Migration	ABL1
+GO + BV Endothelial Cell Migration	ACVRL1
+GO + BV Endothelial Cell Migration	ADAM17
+GO + BV Endothelial Cell Migration	ADAMTS9
+GO + BV Endothelial Cell Migration	ADGRA2
+GO + BV Endothelial Cell Migration	ADGRB1
+GO + BV Endothelial Cell Migration	ADTRP
+GO + BV Endothelial Cell Migration	AGT
+GO + BV Endothelial Cell Migration	AGTR2
+GO + BV Endothelial Cell Migration	AKT1
+GO + BV Endothelial Cell Migration	AKT3
+GO + BV Endothelial Cell Migration	AMOT
+GO + BV Endothelial Cell Migration	ANGPT1
+GO + BV Endothelial Cell Migration	ANGPT2
+GO + BV Endothelial Cell Migration	ANGPT4
+GO + BV Endothelial Cell Migration	ANXA1
+GO + BV Endothelial Cell Migration	ANXA3
+GO + BV Endothelial Cell Migration	APOA1
+GO + BV Endothelial Cell Migration	APOE
+GO + BV Endothelial Cell Migration	APOH
+GO + BV Endothelial Cell Migration	ATOH8
+GO + BV Endothelial Cell Migration	ATP2B4
+GO + BV Endothelial Cell Migration	ATP5F1A
+GO + BV Endothelial Cell Migration	ATP5F1B
+GO + BV Endothelial Cell Migration	BCAR1
+GO + BV Endothelial Cell Migration	BCAS3
+GO + BV Endothelial Cell Migration	BMP10
+GO + BV Endothelial Cell Migration	BMP4
+GO + BV Endothelial Cell Migration	BMPER
+GO + BV Endothelial Cell Migration	BMPR2
+GO + BV Endothelial Cell Migration	CALR
+GO + BV Endothelial Cell Migration	CARD10
+GO + BV Endothelial Cell Migration	CCBE1
+GO + BV Endothelial Cell Migration	CCN3
+GO + BV Endothelial Cell Migration	CD40
+GO + BV Endothelial Cell Migration	CDH13
+GO + BV Endothelial Cell Migration	CDH5
+GO + BV Endothelial Cell Migration	CEACAM1
+GO + BV Endothelial Cell Migration	CIB1
+GO + BV Endothelial Cell Migration	CLEC14A
+GO + BV Endothelial Cell Migration	CORO1B
+GO + BV Endothelial Cell Migration	CSNK2B
+GO + BV Endothelial Cell Migration	CXCL13
+GO + BV Endothelial Cell Migration	CYP1B1
+GO + BV Endothelial Cell Migration	DAB2IP
+GO + BV Endothelial Cell Migration	DCN
+GO + BV Endothelial Cell Migration	DLL4
+GO + BV Endothelial Cell Migration	DNAJA4
+GO + BV Endothelial Cell Migration	DPP4
+GO + BV Endothelial Cell Migration	EDN1
+GO + BV Endothelial Cell Migration	EDN2
+GO + BV Endothelial Cell Migration	EFNA1
+GO + BV Endothelial Cell Migration	EFNB2
+GO + BV Endothelial Cell Migration	EGF
+GO + BV Endothelial Cell Migration	EGR3
+GO + BV Endothelial Cell Migration	EMC10
+GO + BV Endothelial Cell Migration	EMP2
+GO + BV Endothelial Cell Migration	EPHA2
+GO + BV Endothelial Cell Migration	EPHB4
+GO + BV Endothelial Cell Migration	ETS1
+GO + BV Endothelial Cell Migration	FAP
+GO + BV Endothelial Cell Migration	FBXW7
+GO + BV Endothelial Cell Migration	FGF1
+GO + BV Endothelial Cell Migration	FGF16
+GO + BV Endothelial Cell Migration	FGF18
+GO + BV Endothelial Cell Migration	FGF2
+GO + BV Endothelial Cell Migration	FGF4
+GO + BV Endothelial Cell Migration	FGFBP1
+GO + BV Endothelial Cell Migration	FGFR1
+GO + BV Endothelial Cell Migration	FLT4
+GO + BV Endothelial Cell Migration	FOXC2
+GO + BV Endothelial Cell Migration	FOXP1
+GO + BV Endothelial Cell Migration	FSTL1
+GO + BV Endothelial Cell Migration	FUT1
+GO + BV Endothelial Cell Migration	GADD45A
+GO + BV Endothelial Cell Migration	GATA2
+GO + BV Endothelial Cell Migration	GATA3
+GO + BV Endothelial Cell Migration	GDF2
+GO + BV Endothelial Cell Migration	GFUS
+GO + BV Endothelial Cell Migration	GIPC1
+GO + BV Endothelial Cell Migration	GLUL
+GO + BV Endothelial Cell Migration	GPI
+GO + BV Endothelial Cell Migration	GPLD1
+GO + BV Endothelial Cell Migration	GPX1
+GO + BV Endothelial Cell Migration	GREM1
+GO + BV Endothelial Cell Migration	GRN
+GO + BV Endothelial Cell Migration	HDAC5
+GO + BV Endothelial Cell Migration	HDAC7
+GO + BV Endothelial Cell Migration	HDAC9
+GO + BV Endothelial Cell Migration	HIF1A
+GO + BV Endothelial Cell Migration	HMGB1
+GO + BV Endothelial Cell Migration	HMOX1
+GO + BV Endothelial Cell Migration	HRG
+GO + BV Endothelial Cell Migration	HSPB1
+GO + BV Endothelial Cell Migration	ID1
+GO + BV Endothelial Cell Migration	ITGB1
+GO + BV Endothelial Cell Migration	ITGB1BP1
+GO + BV Endothelial Cell Migration	ITGB3
+GO + BV Endothelial Cell Migration	JCAD
+GO + BV Endothelial Cell Migration	JUP
+GO + BV Endothelial Cell Migration	KDR
+GO + BV Endothelial Cell Migration	KLF4
+GO + BV Endothelial Cell Migration	KRIT1
+GO + BV Endothelial Cell Migration	LGALS12
+GO + BV Endothelial Cell Migration	LGALS8
+GO + BV Endothelial Cell Migration	LGMN
+GO + BV Endothelial Cell Migration	LOXL2
+GO + BV Endothelial Cell Migration	LPXN
+GO + BV Endothelial Cell Migration	MAP2K3
+GO + BV Endothelial Cell Migration	MAP2K5
+GO + BV Endothelial Cell Migration	MAP3K3
+GO + BV Endothelial Cell Migration	MAPK14
+GO + BV Endothelial Cell Migration	MECP2
+GO + BV Endothelial Cell Migration	MEF2C
+GO + BV Endothelial Cell Migration	MEOX2
+GO + BV Endothelial Cell Migration	MET
+GO + BV Endothelial Cell Migration	MIA3
+GO + BV Endothelial Cell Migration	MIR101-1
+GO + BV Endothelial Cell Migration	MIR10A
+GO + BV Endothelial Cell Migration	MIR10B
+GO + BV Endothelial Cell Migration	MIR126
+GO + BV Endothelial Cell Migration	MIR129-1
+GO + BV Endothelial Cell Migration	MIR132
+GO + BV Endothelial Cell Migration	MIR133B
+GO + BV Endothelial Cell Migration	MIR135B
+GO + BV Endothelial Cell Migration	MIR137
+GO + BV Endothelial Cell Migration	MIR143
+GO + BV Endothelial Cell Migration	MIR146A
+GO + BV Endothelial Cell Migration	MIR149
+GO + BV Endothelial Cell Migration	MIR150
+GO + BV Endothelial Cell Migration	MIR152
+GO + BV Endothelial Cell Migration	MIR15A
+GO + BV Endothelial Cell Migration	MIR15B
+GO + BV Endothelial Cell Migration	MIR16-1
+GO + BV Endothelial Cell Migration	MIR188
+GO + BV Endothelial Cell Migration	MIR1908
+GO + BV Endothelial Cell Migration	MIR193A
+GO + BV Endothelial Cell Migration	MIR196A1
+GO + BV Endothelial Cell Migration	MIR199A1
+GO + BV Endothelial Cell Migration	MIR19B1
+GO + BV Endothelial Cell Migration	MIR200A
+GO + BV Endothelial Cell Migration	MIR200B
+GO + BV Endothelial Cell Migration	MIR200C
+GO + BV Endothelial Cell Migration	MIR204
+GO + BV Endothelial Cell Migration	MIR206
+GO + BV Endothelial Cell Migration	MIR20A
+GO + BV Endothelial Cell Migration	MIR21
+GO + BV Endothelial Cell Migration	MIR210
+GO + BV Endothelial Cell Migration	MIR212
+GO + BV Endothelial Cell Migration	MIR22
+GO + BV Endothelial Cell Migration	MIR221
+GO + BV Endothelial Cell Migration	MIR2355
+GO + BV Endothelial Cell Migration	MIR23A
+GO + BV Endothelial Cell Migration	MIR24-1
+GO + BV Endothelial Cell Migration	MIR26A1
+GO + BV Endothelial Cell Migration	MIR27A
+GO + BV Endothelial Cell Migration	MIR27B
+GO + BV Endothelial Cell Migration	MIR296
+GO + BV Endothelial Cell Migration	MIR29A
+GO + BV Endothelial Cell Migration	MIR29C
+GO + BV Endothelial Cell Migration	MIR30A
+GO + BV Endothelial Cell Migration	MIR31
+GO + BV Endothelial Cell Migration	MIR320A
+GO + BV Endothelial Cell Migration	MIR329-1
+GO + BV Endothelial Cell Migration	MIR342
+GO + BV Endothelial Cell Migration	MIR361
+GO + BV Endothelial Cell Migration	MIR410
+GO + BV Endothelial Cell Migration	MIR424
+GO + BV Endothelial Cell Migration	MIR483
+GO + BV Endothelial Cell Migration	MIR487B
+GO + BV Endothelial Cell Migration	MIR492
+GO + BV Endothelial Cell Migration	MIR494
+GO + BV Endothelial Cell Migration	MIR495
+GO + BV Endothelial Cell Migration	MIR497
+GO + BV Endothelial Cell Migration	MIR499A
+GO + BV Endothelial Cell Migration	MIR503
+GO + BV Endothelial Cell Migration	MIR505
+GO + BV Endothelial Cell Migration	MIR640
+GO + BV Endothelial Cell Migration	MIR92A1
+GO + BV Endothelial Cell Migration	MIR939
+GO + BV Endothelial Cell Migration	MIRLET7F1
+GO + BV Endothelial Cell Migration	MMRN2
+GO + BV Endothelial Cell Migration	MYH9
+GO + BV Endothelial Cell Migration	NF1
+GO + BV Endothelial Cell Migration	NFE2L2
+GO + BV Endothelial Cell Migration	NOS3
+GO + BV Endothelial Cell Migration	NOTCH1
+GO + BV Endothelial Cell Migration	NR2E1
+GO + BV Endothelial Cell Migration	NR2F2
+GO + BV Endothelial Cell Migration	NR4A1
+GO + BV Endothelial Cell Migration	NRP1
+GO + BV Endothelial Cell Migration	NRP2
+GO + BV Endothelial Cell Migration	NUS1
+GO + BV Endothelial Cell Migration	P2RX4
+GO + BV Endothelial Cell Migration	PATZ1
+GO + BV Endothelial Cell Migration	PAXIP1
+GO + BV Endothelial Cell Migration	PDCD10
+GO + BV Endothelial Cell Migration	PDCD6
+GO + BV Endothelial Cell Migration	PDGFB
+GO + BV Endothelial Cell Migration	PDPK1
+GO + BV Endothelial Cell Migration	PIK3C2A
+GO + BV Endothelial Cell Migration	PIK3CA
+GO + BV Endothelial Cell Migration	PIK3CB
+GO + BV Endothelial Cell Migration	PIK3CD
+GO + BV Endothelial Cell Migration	PIK3CG
+GO + BV Endothelial Cell Migration	PIK3R3
+GO + BV Endothelial Cell Migration	PLCG1
+GO + BV Endothelial Cell Migration	PLEKHG5
+GO + BV Endothelial Cell Migration	PLK2
+GO + BV Endothelial Cell Migration	PLPP3
+GO + BV Endothelial Cell Migration	PLXND1
+GO + BV Endothelial Cell Migration	PPARG
+GO + BV Endothelial Cell Migration	PRCP
+GO + BV Endothelial Cell Migration	PRKCA
+GO + BV Endothelial Cell Migration	PRKD1
+GO + BV Endothelial Cell Migration	PRKD2
+GO + BV Endothelial Cell Migration	PRKX
+GO + BV Endothelial Cell Migration	PROX1
+GO + BV Endothelial Cell Migration	PRSS3
+GO + BV Endothelial Cell Migration	PRSS3P2
+GO + BV Endothelial Cell Migration	PTEN
+GO + BV Endothelial Cell Migration	PTGS2
+GO + BV Endothelial Cell Migration	PTK2
+GO + BV Endothelial Cell Migration	PTK2B
+GO + BV Endothelial Cell Migration	PTN
+GO + BV Endothelial Cell Migration	PTP4A3
+GO + BV Endothelial Cell Migration	PTPRM
+GO + BV Endothelial Cell Migration	PXN
+GO + BV Endothelial Cell Migration	RAB13
+GO + BV Endothelial Cell Migration	RAC1
+GO + BV Endothelial Cell Migration	RGCC
+GO + BV Endothelial Cell Migration	RHOA
+GO + BV Endothelial Cell Migration	RHOB
+GO + BV Endothelial Cell Migration	RHOJ
+GO + BV Endothelial Cell Migration	RIN2
+GO + BV Endothelial Cell Migration	ROBO1
+GO + BV Endothelial Cell Migration	ROCK2
+GO + BV Endothelial Cell Migration	RRAS
+GO + BV Endothelial Cell Migration	S100A2
+GO + BV Endothelial Cell Migration	S100P
+GO + BV Endothelial Cell Migration	SASH1
+GO + BV Endothelial Cell Migration	SCARB1
+GO + BV Endothelial Cell Migration	SCG2
+GO + BV Endothelial Cell Migration	SEMA4A
+GO + BV Endothelial Cell Migration	SEMA5A
+GO + BV Endothelial Cell Migration	SERPINF1
+GO + BV Endothelial Cell Migration	SH3BP1
+GO + BV Endothelial Cell Migration	SIRT1
+GO + BV Endothelial Cell Migration	SLIT2
+GO + BV Endothelial Cell Migration	SMOC2
+GO + BV Endothelial Cell Migration	SOX18
+GO + BV Endothelial Cell Migration	SP1
+GO + BV Endothelial Cell Migration	SP100
+GO + BV Endothelial Cell Migration	SPARC
+GO + BV Endothelial Cell Migration	SPRED1
+GO + BV Endothelial Cell Migration	SRF
+GO + BV Endothelial Cell Migration	SRPX2
+GO + BV Endothelial Cell Migration	STARD13
+GO + BV Endothelial Cell Migration	STAT1
+GO + BV Endothelial Cell Migration	STAT5A
+GO + BV Endothelial Cell Migration	STC1
+GO + BV Endothelial Cell Migration	SVBP
+GO + BV Endothelial Cell Migration	SYNJ2BP
+GO + BV Endothelial Cell Migration	TBXA2R
+GO + BV Endothelial Cell Migration	TDGF1
+GO + BV Endothelial Cell Migration	TEK
+GO + BV Endothelial Cell Migration	TGFB1
+GO + BV Endothelial Cell Migration	TGFBR1
+GO + BV Endothelial Cell Migration	THBS1
+GO + BV Endothelial Cell Migration	TMSB4X
+GO + BV Endothelial Cell Migration	TNF
+GO + BV Endothelial Cell Migration	TNFSF12
+GO + BV Endothelial Cell Migration	VASH1
+GO + BV Endothelial Cell Migration	VEGFA
+GO + BV Endothelial Cell Migration	VEGFC
+GO + BV Endothelial Cell Migration	VSTM4
+GO + BV Endothelial Cell Migration	WNT5A
+GO + BV Endothelial Cell Migration	WNT7A
+GO + BV Endothelial Cell Migration	ZC3H12A
+GO + BV Endothelial Cell Migration	ZNF580
+CH EMT	ABI3BP
+CH EMT	ACTA2
+CH EMT	ADAM12
+CH EMT	ANPEP
+CH EMT	APLP1
+CH EMT	AREG
+CH EMT	BASP1
+CH EMT	BDNF
+CH EMT	BGN
+CH EMT	BMP1
+CH EMT	CADM1
+CH EMT	CALD1
+CH EMT	CALU
+CH EMT	CAP2
+CH EMT	CAPG
+CH EMT	CCN1
+CH EMT	CCN2
+CH EMT	CD44
+CH EMT	CD59
+CH EMT	CDH11
+CH EMT	CDH2
+CH EMT	CDH6
+CH EMT	COL11A1
+CH EMT	COL12A1
+CH EMT	COL16A1
+CH EMT	COL1A1
+CH EMT	COL1A2
+CH EMT	COL3A1
+CH EMT	COL4A1
+CH EMT	COL4A2
+CH EMT	COL5A1
+CH EMT	COL5A2
+CH EMT	COL5A3
+CH EMT	COL6A2
+CH EMT	COL6A3
+CH EMT	COL7A1
+CH EMT	COL8A2
+CH EMT	COLGALT1
+CH EMT	COMP
+CH EMT	COPA
+CH EMT	CRLF1
+CH EMT	CTHRC1
+CH EMT	CXCL1
+CH EMT	CXCL12
+CH EMT	CXCL6
+CH EMT	CXCL8
+CH EMT	DAB2
+CH EMT	DCN
+CH EMT	DKK1
+CH EMT	DPYSL3
+CH EMT	DST
+CH EMT	ECM1
+CH EMT	ECM2
+CH EMT	EDIL3
+CH EMT	EFEMP2
+CH EMT	ELN
+CH EMT	EMP3
+CH EMT	ENO2
+CH EMT	FAP
+CH EMT	FAS
+CH EMT	FBLN1
+CH EMT	FBLN2
+CH EMT	FBLN5
+CH EMT	FBN1
+CH EMT	FBN2
+CH EMT	FERMT2
+CH EMT	FGF2
+CH EMT	FLNA
+CH EMT	FMOD
+CH EMT	FN1
+CH EMT	FOXC2
+CH EMT	FSTL1
+CH EMT	FSTL3
+CH EMT	FUCA1
+CH EMT	FZD8
+CH EMT	GADD45A
+CH EMT	GADD45B
+CH EMT	GAS1
+CH EMT	GEM
+CH EMT	GJA1
+CH EMT	GLIPR1
+CH EMT	GPC1
+CH EMT	GPX7
+CH EMT	GREM1
+CH EMT	HTRA1
+CH EMT	ID2
+CH EMT	IGFBP2
+CH EMT	IGFBP3
+CH EMT	IGFBP4
+CH EMT	IL15
+CH EMT	IL32
+CH EMT	IL6
+CH EMT	INHBA
+CH EMT	ITGA2
+CH EMT	ITGA5
+CH EMT	ITGAV
+CH EMT	ITGB1
+CH EMT	ITGB3
+CH EMT	ITGB5
+CH EMT	JUN
+CH EMT	LAMA1
+CH EMT	LAMA2
+CH EMT	LAMA3
+CH EMT	LAMC1
+CH EMT	LAMC2
+CH EMT	LGALS1
+CH EMT	LOX
+CH EMT	LOXL1
+CH EMT	LOXL2
+CH EMT	LRP1
+CH EMT	LRRC15
+CH EMT	LUM
+CH EMT	MAGEE1
+CH EMT	MATN2
+CH EMT	MATN3
+CH EMT	MCM7
+CH EMT	MEST
+CH EMT	MFAP5
+CH EMT	MGP
+CH EMT	MMP1
+CH EMT	MMP14
+CH EMT	MMP2
+CH EMT	MMP3
+CH EMT	MSX1
+CH EMT	MXRA5
+CH EMT	MYL9
+CH EMT	MYLK
+CH EMT	NID2
+CH EMT	NNMT
+CH EMT	NOTCH2
+CH EMT	NT5E
+CH EMT	NTM
+CH EMT	OXTR
+CH EMT	P3H1
+CH EMT	PCOLCE
+CH EMT	PCOLCE2
+CH EMT	PDGFRB
+CH EMT	PDLIM4
+CH EMT	PFN2
+CH EMT	PLAUR
+CH EMT	PLOD1
+CH EMT	PLOD2
+CH EMT	PLOD3
+CH EMT	PMEPA1
+CH EMT	PMP22
+CH EMT	POSTN
+CH EMT	PPIB
+CH EMT	PRRX1
+CH EMT	PRSS2
+CH EMT	PTHLH
+CH EMT	PTX3
+CH EMT	PVR
+CH EMT	QSOX1
+CH EMT	RGS4
+CH EMT	RHOB
+CH EMT	SAT1
+CH EMT	SCG2
+CH EMT	SDC1
+CH EMT	SDC4
+CH EMT	SERPINE1
+CH EMT	SERPINE2
+CH EMT	SERPINH1
+CH EMT	SFRP1
+CH EMT	SFRP4
+CH EMT	SGCB
+CH EMT	SGCD
+CH EMT	SGCG
+CH EMT	SLC6A8
+CH EMT	SLIT2
+CH EMT	SLIT3
+CH EMT	SNAI2
+CH EMT	SNTB1
+CH EMT	SPARC
+CH EMT	SPOCK1
+CH EMT	SPP1
+CH EMT	TAGLN
+CH EMT	TFPI2
+CH EMT	TGFB1
+CH EMT	TGFBI
+CH EMT	TGFBR3
+CH EMT	TGM2
+CH EMT	THBS1
+CH EMT	THBS2
+CH EMT	THY1
+CH EMT	TIMP1
+CH EMT	TIMP3
+CH EMT	TNC
+CH EMT	TNFAIP3
+CH EMT	TNFRSF11B
+CH EMT	TNFRSF12A
+CH EMT	TPM1
+CH EMT	TPM2
+CH EMT	TPM4
+CH EMT	VCAM1
+CH EMT	VCAN
+CH EMT	VEGFA
+CH EMT	VEGFC
+CH EMT	VIM
+CH EMT	WIPF1
+CH EMT	WNT5A
+GO + EMT	ACVR1
+GO + EMT	ACVRL1
+GO + EMT	ADAM15
+GO + EMT	ADIPOR1
+GO + EMT	AKNA
+GO + EMT	ALX1
+GO + EMT	AMELX
+GO + EMT	AXIN2
+GO + EMT	BAMBI
+GO + EMT	BCL9L
+GO + EMT	BMP2
+GO + EMT	BMP4
+GO + EMT	BMP5
+GO + EMT	BMP7
+GO + EMT	CLASP1
+GO + EMT	CLASP2
+GO + EMT	COL1A1
+GO + EMT	CRB2
+GO + EMT	CTNNB1
+GO + EMT	CUL7
+GO + EMT	DAB2
+GO + EMT	DAB2IP
+GO + EMT	DACT3
+GO + EMT	DAG1
+GO + EMT	DDX17
+GO + EMT	DDX5
+GO + EMT	DLG5
+GO + EMT	EDN1
+GO + EMT	EDNRA
+GO + EMT	EFNA1
+GO + EMT	ELL3
+GO + EMT	ENG
+GO + EMT	EOMES
+GO + EMT	EPB41L5
+GO + EMT	EPHA3
+GO + EMT	EPHA4
+GO + EMT	EZH2
+GO + EMT	FAM83D
+GO + EMT	FERMT2
+GO + EMT	FGF8
+GO + EMT	FGFR1
+GO + EMT	FGFR2
+GO + EMT	FLNA
+GO + EMT	FOXA1
+GO + EMT	FOXA2
+GO + EMT	FOXC1
+GO + EMT	FOXF2
+GO + EMT	FUZ
+GO + EMT	GATA3
+GO + EMT	GCNT2
+GO + EMT	GLIPR2
+GO + EMT	GREM1
+GO + EMT	GSC
+GO + EMT	GSK3B
+GO + EMT	HAS2
+GO + EMT	HDAC2
+GO + EMT	HEY1
+GO + EMT	HEY2
+GO + EMT	HEYL
+GO + EMT	HGF
+GO + EMT	HIF1A
+GO + EMT	HMGA2
+GO + EMT	HNRNPAB
+GO + EMT	HPN
+GO + EMT	IL17RD
+GO + EMT	IL1B
+GO + EMT	IL6
+GO + EMT	ISL1
+GO + EMT	JAG1
+GO + EMT	KBTBD8
+GO + EMT	KLHL12
+GO + EMT	LDLRAD4
+GO + EMT	LEF1
+GO + EMT	LIMS1
+GO + EMT	LOXL2
+GO + EMT	LOXL3
+GO + EMT	LRP6
+GO + EMT	MAD2L2
+GO + EMT	MARK1
+GO + EMT	MCRIP1
+GO + EMT	MDK
+GO + EMT	MIR144
+GO + EMT	MIR149
+GO + EMT	MIR21
+GO + EMT	MIR221
+GO + EMT	MIR222
+GO + EMT	MIR29B1
+GO + EMT	MIR519D
+GO + EMT	MIR573
+GO + EMT	MIR590
+GO + EMT	MSX1
+GO + EMT	MSX2
+GO + EMT	MTOR
+GO + EMT	NKX2-1
+GO + EMT	NOG
+GO + EMT	NOLC1
+GO + EMT	NOTCH1
+GO + EMT	NOTCH4
+GO + EMT	OLFM1
+GO + EMT	OVOL2
+GO + EMT	PDCD4
+GO + EMT	PDCD6
+GO + EMT	PDPN
+GO + EMT	PEF1
+GO + EMT	PHLDB1
+GO + EMT	PHLDB2
+GO + EMT	POFUT2
+GO + EMT	POLR1B
+GO + EMT	PPP2CA
+GO + EMT	PTEN
+GO + EMT	RBPJ
+GO + EMT	RFLNB
+GO + EMT	RGCC
+GO + EMT	ROCK1
+GO + EMT	ROCK2
+GO + EMT	RTN4
+GO + EMT	S100A4
+GO + EMT	SDCBP
+GO + EMT	SDHAF2
+GO + EMT	SERPINB3
+GO + EMT	SFRP1
+GO + EMT	SFRP2
+GO + EMT	SMAD2
+GO + EMT	SMAD3
+GO + EMT	SMAD4
+GO + EMT	SMAD7
+GO + EMT	SNAI1
+GO + EMT	SNAI2
+GO + EMT	SOX9
+GO + EMT	SPRED1
+GO + EMT	SPRED2
+GO + EMT	SPRED3
+GO + EMT	SPRY1
+GO + EMT	SPRY2
+GO + EMT	TASOR
+GO + EMT	TBX20
+GO + EMT	TBX3
+GO + EMT	TBX5
+GO + EMT	TCF7L2
+GO + EMT	TCOF1
+GO + EMT	TGFB1
+GO + EMT	TGFB1I1
+GO + EMT	TGFB2
+GO + EMT	TGFB3
+GO + EMT	TGFBR1
+GO + EMT	TGFBR2
+GO + EMT	TGFBR3
+GO + EMT	TGFBR3L
+GO + EMT	TIAM1
+GO + EMT	TMEM100
+GO + EMT	TRIM28
+GO + EMT	TRIM62
+GO + EMT	TWIST1
+GO + EMT	USF3
+GO + EMT	VASN
+GO + EMT	WNT11
+GO + EMT	WNT16
+GO + EMT	WNT2
+GO + EMT	WNT4
+GO + EMT	WNT5A
+GO + EMT	WNT8A
+GO + EMT	WWTR1
+GO + EMT	ZNF703
+GO + EMT	ZNF750
+GO + Cell Motility	ACTR3
+GO + Cell Motility	ADCY3
+GO + Cell Motility	AKAP4
+GO + Cell Motility	APOB
+GO + Cell Motility	ARMC12
+GO + Cell Motility	ARMC2
+GO + Cell Motility	ARPC2
+GO + Cell Motility	ARPC3
+GO + Cell Motility	ASH1L
+GO + Cell Motility	ATP1A4
+GO + Cell Motility	ATP2B4
+GO + Cell Motility	BBS2
+GO + Cell Motility	BBS4
+GO + Cell Motility	BMERB1
+GO + Cell Motility	CABS1
+GO + Cell Motility	CACNA1I
+GO + Cell Motility	CATSPER1
+GO + Cell Motility	CATSPER2
+GO + Cell Motility	CATSPER3
+GO + Cell Motility	CATSPER4
+GO + Cell Motility	CATSPERD
+GO + Cell Motility	CATSPERZ
+GO + Cell Motility	CCDC39
+GO + Cell Motility	CCDC40
+GO + Cell Motility	CCDC65
+GO + Cell Motility	CCNYL1
+GO + Cell Motility	CCR6
+GO + Cell Motility	CCSAP
+GO + Cell Motility	CELF3
+GO + Cell Motility	CEP131
+GO + Cell Motility	CFAP157
+GO + Cell Motility	CFAP20
+GO + Cell Motility	CFAP206
+GO + Cell Motility	CFAP251
+GO + Cell Motility	CFAP43
+GO + Cell Motility	CFAP44
+GO + Cell Motility	CFAP45
+GO + Cell Motility	CFAP46
+GO + Cell Motility	CFAP47
+GO + Cell Motility	CFAP52
+GO + Cell Motility	CFAP54
+GO + Cell Motility	CFAP58
+GO + Cell Motility	CFAP65
+GO + Cell Motility	CFAP69
+GO + Cell Motility	CFAP97D1
+GO + Cell Motility	DAB2IP
+GO + Cell Motility	DDX4
+GO + Cell Motility	DEFB1
+GO + Cell Motility	DNAAF11
+GO + Cell Motility	DNAAF2
+GO + Cell Motility	DNAAF6
+GO + Cell Motility	DNAH1
+GO + Cell Motility	DNAH11
+GO + Cell Motility	DNAH14
+GO + Cell Motility	DNAH17
+GO + Cell Motility	DNAH2
+GO + Cell Motility	DNAH3
+GO + Cell Motility	DNAH5
+GO + Cell Motility	DNAH6
+GO + Cell Motility	DNAH7
+GO + Cell Motility	DNAH8
+GO + Cell Motility	DNAI1
+GO + Cell Motility	DNAI3
+GO + Cell Motility	DPCD
+GO + Cell Motility	DRC1
+GO + Cell Motility	DRC7
+GO + Cell Motility	DZIP1
+GO + Cell Motility	EFCAB1
+GO + Cell Motility	EFCAB9
+GO + Cell Motility	EFHC1
+GO + Cell Motility	EFHC2
+GO + Cell Motility	ENAH
+GO + Cell Motility	ENKUR
+GO + Cell Motility	ENO4
+GO + Cell Motility	EPPIN
+GO + Cell Motility	EPS8
+GO + Cell Motility	FSIP2
+GO + Cell Motility	GAPDHS
+GO + Cell Motility	GAS2L2
+GO + Cell Motility	GAS8
+GO + Cell Motility	GK2
+GO + Cell Motility	HOATZ
+GO + Cell Motility	ING2
+GO + Cell Motility	INPP5B
+GO + Cell Motility	INTS13
+GO + Cell Motility	IQCF1
+GO + Cell Motility	IQCG
+GO + Cell Motility	JMY
+GO + Cell Motility	KIF9
+GO + Cell Motility	KLC3
+GO + Cell Motility	LDHC
+GO + Cell Motility	MAFIP
+GO + Cell Motility	MEIG1
+GO + Cell Motility	MKKS
+GO + Cell Motility	MNS1
+GO + Cell Motility	NCKAP1L
+GO + Cell Motility	NEURL1
+GO + Cell Motility	NME8
+GO + Cell Motility	NPHP4
+GO + Cell Motility	P2RY12
+GO + Cell Motility	PGAM4
+GO + Cell Motility	PGK2
+GO + Cell Motility	PLA2G3
+GO + Cell Motility	PLTP
+GO + Cell Motility	PRDM14
+GO + Cell Motility	PRM3
+GO + Cell Motility	PRSS55
+GO + Cell Motility	QRICH2
+GO + Cell Motility	RFX3
+GO + Cell Motility	RGN
+GO + Cell Motility	RNASE10
+GO + Cell Motility	ROPN1
+GO + Cell Motility	ROPN1B
+GO + Cell Motility	ROPN1L
+GO + Cell Motility	RSPH4A
+GO + Cell Motility	RSPH6A
+GO + Cell Motility	RSPH9
+GO + Cell Motility	SEMG1
+GO + Cell Motility	SEMG2
+GO + Cell Motility	SEPTIN4
+GO + Cell Motility	SLC22A14
+GO + Cell Motility	SLC22A16
+GO + Cell Motility	SLC26A8
+GO + Cell Motility	SLC9B1
+GO + Cell Motility	SLC9B2
+GO + Cell Motility	SLC9C1
+GO + Cell Motility	SLIRP
+GO + Cell Motility	SMCP
+GO + Cell Motility	SORD
+GO + Cell Motility	SPAG16
+GO + Cell Motility	SPAG6
+GO + Cell Motility	SPEF2
+GO + Cell Motility	SPEM1
+GO + Cell Motility	SRGAP2
+GO + Cell Motility	SRGAP2C
+GO + Cell Motility	SUN1
+GO + Cell Motility	SYNE2
+GO + Cell Motility	TAC4
+GO + Cell Motility	TACR1
+GO + Cell Motility	TACR2
+GO + Cell Motility	TACR3
+GO + Cell Motility	TBC1D21
+GO + Cell Motility	TCTE1
+GO + Cell Motility	TEKT1
+GO + Cell Motility	TEKT2
+GO + Cell Motility	TEKT3
+GO + Cell Motility	TEKT4
+GO + Cell Motility	TEKT5
+GO + Cell Motility	TEX101
+GO + Cell Motility	TMF1
+GO + Cell Motility	TNP1
+GO + Cell Motility	TPGS1
+GO + Cell Motility	TPPP2
+GO + Cell Motility	TSSK4
+GO + Cell Motility	TTC12
+GO + Cell Motility	TTC21A
+GO + Cell Motility	TTLL1
+GO + Cell Motility	TTLL3
+GO + Cell Motility	TTLL6
+GO + Cell Motility	TTLL8
+GO + Cell Motility	TTLL9
+GO + Cell Motility	UBE2B
+GO + Cell Motility	VPS13A
+CH TGF-beta Signaling	ACVR1
+CH TGF-beta Signaling	APC
+CH TGF-beta Signaling	ARID4B
+CH TGF-beta Signaling	BCAR3
+CH TGF-beta Signaling	BMP2
+CH TGF-beta Signaling	BMPR1A
+CH TGF-beta Signaling	BMPR2
+CH TGF-beta Signaling	CDH1
+CH TGF-beta Signaling	CDK9
+CH TGF-beta Signaling	CDKN1C
+CH TGF-beta Signaling	CTNNB1
+CH TGF-beta Signaling	ENG
+CH TGF-beta Signaling	FKBP1A
+CH TGF-beta Signaling	FNTA
+CH TGF-beta Signaling	FURIN
+CH TGF-beta Signaling	HDAC1
+CH TGF-beta Signaling	HIPK2
+CH TGF-beta Signaling	ID1
+CH TGF-beta Signaling	ID2
+CH TGF-beta Signaling	ID3
+CH TGF-beta Signaling	IFNGR2
+CH TGF-beta Signaling	JUNB
+CH TGF-beta Signaling	KLF10
+CH TGF-beta Signaling	LEFTY2
+CH TGF-beta Signaling	LTBP2
+CH TGF-beta Signaling	MAP3K7
+CH TGF-beta Signaling	NCOR2
+CH TGF-beta Signaling	NOG
+CH TGF-beta Signaling	PMEPA1
+CH TGF-beta Signaling	PPM1A
+CH TGF-beta Signaling	PPP1CA
+CH TGF-beta Signaling	PPP1R15A
+CH TGF-beta Signaling	RAB31
+CH TGF-beta Signaling	RHOA
+CH TGF-beta Signaling	SERPINE1
+CH TGF-beta Signaling	SKI
+CH TGF-beta Signaling	SKIL
+CH TGF-beta Signaling	SLC20A1
+CH TGF-beta Signaling	SMAD1
+CH TGF-beta Signaling	SMAD3
+CH TGF-beta Signaling	SMAD6
+CH TGF-beta Signaling	SMAD7
+CH TGF-beta Signaling	SMURF1
+CH TGF-beta Signaling	SMURF2
+CH TGF-beta Signaling	SPTBN1
+CH TGF-beta Signaling	TGFB1
+CH TGF-beta Signaling	TGFBR1
+CH TGF-beta Signaling	TGIF1
+CH TGF-beta Signaling	THBS1
+CH TGF-beta Signaling	TJP1
+CH TGF-beta Signaling	TRIM33
+CH TGF-beta Signaling	UBE2D3
+CH TGF-beta Signaling	WWTR1
+CH TGF-beta Signaling	XIAP
+GO + MAPK Cascade	ABCA7
+GO + MAPK Cascade	ABL1
+GO + MAPK Cascade	ACE2
+GO + MAPK Cascade	ACKR3
+GO + MAPK Cascade	ACTA2
+GO + MAPK Cascade	ADAM8
+GO + MAPK Cascade	ADAM9
+GO + MAPK Cascade	ADCYAP1
+GO + MAPK Cascade	ADIPOQ
+GO + MAPK Cascade	ADORA1
+GO + MAPK Cascade	ADORA2B
+GO + MAPK Cascade	ADRA1A
+GO + MAPK Cascade	ADRA1B
+GO + MAPK Cascade	ADRA1D
+GO + MAPK Cascade	ADRA2A
+GO + MAPK Cascade	ADRA2B
+GO + MAPK Cascade	ADRA2C
+GO + MAPK Cascade	ADRB2
+GO + MAPK Cascade	ADRB3
+GO + MAPK Cascade	AGER
+GO + MAPK Cascade	AGT
+GO + MAPK Cascade	AIDA
+GO + MAPK Cascade	AJUBA
+GO + MAPK Cascade	AKAP12
+GO + MAPK Cascade	AKAP13
+GO + MAPK Cascade	ALK
+GO + MAPK Cascade	ALKAL1
+GO + MAPK Cascade	ALKAL2
+GO + MAPK Cascade	ALOX12B
+GO + MAPK Cascade	ALOX15
+GO + MAPK Cascade	AMBP
+GO + MAPK Cascade	ANGPT1
+GO + MAPK Cascade	ANKRD6
+GO + MAPK Cascade	APELA
+GO + MAPK Cascade	APIP
+GO + MAPK Cascade	APOA1
+GO + MAPK Cascade	APOE
+GO + MAPK Cascade	APP
+GO + MAPK Cascade	AR
+GO + MAPK Cascade	ARAF
+GO + MAPK Cascade	ARHGAP8
+GO + MAPK Cascade	ARHGEF5
+GO + MAPK Cascade	ARHGEF6
+GO + MAPK Cascade	ARL6IP5
+GO + MAPK Cascade	ARRB1
+GO + MAPK Cascade	ARRB2
+GO + MAPK Cascade	ASH1L
+GO + MAPK Cascade	ATF2
+GO + MAPK Cascade	ATF3
+GO + MAPK Cascade	ATP6AP2
+GO + MAPK Cascade	AVP
+GO + MAPK Cascade	AVPI1
+GO + MAPK Cascade	AVPR1B
+GO + MAPK Cascade	AXIN1
+GO + MAPK Cascade	BANK1
+GO + MAPK Cascade	BCAR3
+GO + MAPK Cascade	BIRC7
+GO + MAPK Cascade	BMP2
+GO + MAPK Cascade	BMP4
+GO + MAPK Cascade	BMP7
+GO + MAPK Cascade	BMPER
+GO + MAPK Cascade	BRAF
+GO + MAPK Cascade	BRAP
+GO + MAPK Cascade	BTN2A2
+GO + MAPK Cascade	C1QL4
+GO + MAPK Cascade	C1QTNF1
+GO + MAPK Cascade	C3orf33
+GO + MAPK Cascade	C5AR1
+GO + MAPK Cascade	C5AR2
+GO + MAPK Cascade	CALCR
+GO + MAPK Cascade	CAMKK2
+GO + MAPK Cascade	CARD9
+GO + MAPK Cascade	CARTPT
+GO + MAPK Cascade	CASC2
+GO + MAPK Cascade	CASR
+GO + MAPK Cascade	CAV1
+GO + MAPK Cascade	CAV2
+GO + MAPK Cascade	CAV3
+GO + MAPK Cascade	CAVIN3
+GO + MAPK Cascade	CBLC
+GO + MAPK Cascade	CCL1
+GO + MAPK Cascade	CCL11
+GO + MAPK Cascade	CCL13
+GO + MAPK Cascade	CCL14
+GO + MAPK Cascade	CCL15
+GO + MAPK Cascade	CCL16
+GO + MAPK Cascade	CCL17
+GO + MAPK Cascade	CCL18
+GO + MAPK Cascade	CCL19
+GO + MAPK Cascade	CCL2
+GO + MAPK Cascade	CCL20
+GO + MAPK Cascade	CCL21
+GO + MAPK Cascade	CCL22
+GO + MAPK Cascade	CCL23
+GO + MAPK Cascade	CCL24
+GO + MAPK Cascade	CCL25
+GO + MAPK Cascade	CCL26
+GO + MAPK Cascade	CCL3
+GO + MAPK Cascade	CCL3L1
+GO + MAPK Cascade	CCL3L3
+GO + MAPK Cascade	CCL4
+GO + MAPK Cascade	CCL5
+GO + MAPK Cascade	CCL7
+GO + MAPK Cascade	CCL8
+GO + MAPK Cascade	CCM2
+GO + MAPK Cascade	CCN1
+GO + MAPK Cascade	CCN2
+GO + MAPK Cascade	CCR1
+GO + MAPK Cascade	CCR5
+GO + MAPK Cascade	CCR7
+GO + MAPK Cascade	CD24
+GO + MAPK Cascade	CD27
+GO + MAPK Cascade	CD300A
+GO + MAPK Cascade	CD36
+GO + MAPK Cascade	CD4
+GO + MAPK Cascade	CD40
+GO + MAPK Cascade	CD44
+GO + MAPK Cascade	CD74
+GO + MAPK Cascade	CD81
+GO + MAPK Cascade	CDC42
+GO + MAPK Cascade	CDC42EP5
+GO + MAPK Cascade	CDH2
+GO + MAPK Cascade	CDK1
+GO + MAPK Cascade	CDK10
+GO + MAPK Cascade	CDK5RAP3
+GO + MAPK Cascade	CEACAM1
+GO + MAPK Cascade	CFLAR
+GO + MAPK Cascade	CHI3L1
+GO + MAPK Cascade	CHRNA10
+GO + MAPK Cascade	CHRNA7
+GO + MAPK Cascade	CHRNA9
+GO + MAPK Cascade	CIB1
+GO + MAPK Cascade	CLEC7A
+GO + MAPK Cascade	CNKSR3
+GO + MAPK Cascade	COPS5
+GO + MAPK Cascade	CRACR2A
+GO + MAPK Cascade	CRKL
+GO + MAPK Cascade	CRYAB
+GO + MAPK Cascade	CRYBA1
+GO + MAPK Cascade	CSF1R
+GO + MAPK Cascade	CSK
+GO + MAPK Cascade	CSPG4
+GO + MAPK Cascade	CTNNB1
+GO + MAPK Cascade	CTSH
+GO + MAPK Cascade	CX3CL1
+GO + MAPK Cascade	CXCL17
+GO + MAPK Cascade	CYLD
+GO + MAPK Cascade	DAB2
+GO + MAPK Cascade	DAB2IP
+GO + MAPK Cascade	DACT1
+GO + MAPK Cascade	DAG1
+GO + MAPK Cascade	DAXX
+GO + MAPK Cascade	DDT
+GO + MAPK Cascade	DEFB114
+GO + MAPK Cascade	DENND2B
+GO + MAPK Cascade	DHX33
+GO + MAPK Cascade	DIRAS1
+GO + MAPK Cascade	DIRAS2
+GO + MAPK Cascade	DIXDC1
+GO + MAPK Cascade	DKK1
+GO + MAPK Cascade	DLG1
+GO + MAPK Cascade	DNAJA1
+GO + MAPK Cascade	DNAJC27
+GO + MAPK Cascade	DOK4
+GO + MAPK Cascade	DOK5
+GO + MAPK Cascade	DOK6
+GO + MAPK Cascade	DRD2
+GO + MAPK Cascade	DRD4
+GO + MAPK Cascade	DSTYK
+GO + MAPK Cascade	DUSP1
+GO + MAPK Cascade	DUSP10
+GO + MAPK Cascade	DUSP13
+GO + MAPK Cascade	DUSP15
+GO + MAPK Cascade	DUSP16
+GO + MAPK Cascade	DUSP19
+GO + MAPK Cascade	DUSP2
+GO + MAPK Cascade	DUSP22
+GO + MAPK Cascade	DUSP26
+GO + MAPK Cascade	DUSP29
+GO + MAPK Cascade	DUSP3
+GO + MAPK Cascade	DUSP4
+GO + MAPK Cascade	DUSP5
+GO + MAPK Cascade	DUSP6
+GO + MAPK Cascade	DUSP7
+GO + MAPK Cascade	DUSP8
+GO + MAPK Cascade	DUSP9
+GO + MAPK Cascade	DVL2
+GO + MAPK Cascade	DVL3
+GO + MAPK Cascade	EDA2R
+GO + MAPK Cascade	EDAR
+GO + MAPK Cascade	EDN1
+GO + MAPK Cascade	EDN3
+GO + MAPK Cascade	EFNA1
+GO + MAPK Cascade	EGF
+GO + MAPK Cascade	EGFR
+GO + MAPK Cascade	EIF2AK2
+GO + MAPK Cascade	EIF3A
+GO + MAPK Cascade	ELANE
+GO + MAPK Cascade	EMC10
+GO + MAPK Cascade	EMILIN1
+GO + MAPK Cascade	EPGN
+GO + MAPK Cascade	EPHA2
+GO + MAPK Cascade	EPHA4
+GO + MAPK Cascade	EPHA7
+GO + MAPK Cascade	EPHA8
+GO + MAPK Cascade	EPHB1
+GO + MAPK Cascade	EPHB2
+GO + MAPK Cascade	EPO
+GO + MAPK Cascade	ERBB2
+GO + MAPK Cascade	ERBB4
+GO + MAPK Cascade	ERCC6
+GO + MAPK Cascade	ERN1
+GO + MAPK Cascade	ERN2
+GO + MAPK Cascade	ERP29
+GO + MAPK Cascade	ERRFI1
+GO + MAPK Cascade	EZH2
+GO + MAPK Cascade	EZR
+GO + MAPK Cascade	F2R
+GO + MAPK Cascade	F2RL1
+GO + MAPK Cascade	FAM83D
+GO + MAPK Cascade	FAS
+GO + MAPK Cascade	FBLN1
+GO + MAPK Cascade	FBXW7
+GO + MAPK Cascade	FCGR2B
+GO + MAPK Cascade	FCRL3
+GO + MAPK Cascade	FERMT2
+GO + MAPK Cascade	FFAR4
+GO + MAPK Cascade	FGA
+GO + MAPK Cascade	FGB
+GO + MAPK Cascade	FGD2
+GO + MAPK Cascade	FGF1
+GO + MAPK Cascade	FGF10
+GO + MAPK Cascade	FGF13
+GO + MAPK Cascade	FGF18
+GO + MAPK Cascade	FGF19
+GO + MAPK Cascade	FGF2
+GO + MAPK Cascade	FGF20
+GO + MAPK Cascade	FGF21
+GO + MAPK Cascade	FGF23
+GO + MAPK Cascade	FGF4
+GO + MAPK Cascade	FGF8
+GO + MAPK Cascade	FGFR1
+GO + MAPK Cascade	FGFR2
+GO + MAPK Cascade	FGFR3
+GO + MAPK Cascade	FGFR4
+GO + MAPK Cascade	FGG
+GO + MAPK Cascade	FKTN
+GO + MAPK Cascade	FLCN
+GO + MAPK Cascade	FLT1
+GO + MAPK Cascade	FLT3
+GO + MAPK Cascade	FLT4
+GO + MAPK Cascade	FN1
+GO + MAPK Cascade	FOXM1
+GO + MAPK Cascade	FOXO1
+GO + MAPK Cascade	FPR2
+GO + MAPK Cascade	FRS2
+GO + MAPK Cascade	FSHR
+GO + MAPK Cascade	FZD10
+GO + MAPK Cascade	FZD4
+GO + MAPK Cascade	FZD5
+GO + MAPK Cascade	FZD7
+GO + MAPK Cascade	FZD8
+GO + MAPK Cascade	GADD45A
+GO + MAPK Cascade	GADD45B
+GO + MAPK Cascade	GADD45G
+GO + MAPK Cascade	GAREM1
+GO + MAPK Cascade	GAS6
+GO + MAPK Cascade	GATA4
+GO + MAPK Cascade	GBA
+GO + MAPK Cascade	GBP1
+GO + MAPK Cascade	GCG
+GO + MAPK Cascade	GCNT2
+GO + MAPK Cascade	GDF15
+GO + MAPK Cascade	GDF6
+GO + MAPK Cascade	GFRAL
+GO + MAPK Cascade	GH1
+GO + MAPK Cascade	GHR
+GO + MAPK Cascade	GHRL
+GO + MAPK Cascade	GLIPR2
+GO + MAPK Cascade	GNAI2
+GO + MAPK Cascade	GPBAR1
+GO + MAPK Cascade	GPER1
+GO + MAPK Cascade	GPNMB
+GO + MAPK Cascade	GPR183
+GO + MAPK Cascade	GPR37
+GO + MAPK Cascade	GPR37L1
+GO + MAPK Cascade	GPR55
+GO + MAPK Cascade	GPS1
+GO + MAPK Cascade	GPS2
+GO + MAPK Cascade	GRB10
+GO + MAPK Cascade	GRB2
+GO + MAPK Cascade	GREM1
+GO + MAPK Cascade	GRIK2
+GO + MAPK Cascade	GRM1
+GO + MAPK Cascade	GRM4
+GO + MAPK Cascade	GRM5
+GO + MAPK Cascade	GSDME
+GO + MAPK Cascade	GSTP1
+GO + MAPK Cascade	HACD3
+GO + MAPK Cascade	HAND2
+GO + MAPK Cascade	HAVCR2
+GO + MAPK Cascade	HCRTR1
+GO + MAPK Cascade	HDAC3
+GO + MAPK Cascade	HESX1
+GO + MAPK Cascade	HGF
+GO + MAPK Cascade	HIPK2
+GO + MAPK Cascade	HIPK3
+GO + MAPK Cascade	HLA-DRB1
+GO + MAPK Cascade	HMGB1
+GO + MAPK Cascade	HMGCR
+GO + MAPK Cascade	HRAS
+GO + MAPK Cascade	HRH4
+GO + MAPK Cascade	HSF1
+GO + MAPK Cascade	HTR2A
+GO + MAPK Cascade	HTR2B
+GO + MAPK Cascade	HTR2C
+GO + MAPK Cascade	HYAL2
+GO + MAPK Cascade	IAPP
+GO + MAPK Cascade	ICAM1
+GO + MAPK Cascade	IGBP1
+GO + MAPK Cascade	IGF1
+GO + MAPK Cascade	IGF1R
+GO + MAPK Cascade	IGF2
+GO + MAPK Cascade	IGFBP4
+GO + MAPK Cascade	IGFBP6
+GO + MAPK Cascade	IKBKB
+GO + MAPK Cascade	IL11
+GO + MAPK Cascade	IL18
+GO + MAPK Cascade	IL1A
+GO + MAPK Cascade	IL1B
+GO + MAPK Cascade	IL26
+GO + MAPK Cascade	IL31RA
+GO + MAPK Cascade	IL34
+GO + MAPK Cascade	IL6
+GO + MAPK Cascade	INAVA
+GO + MAPK Cascade	INPP5K
+GO + MAPK Cascade	INS
+GO + MAPK Cascade	INSR
+GO + MAPK Cascade	IQGAP1
+GO + MAPK Cascade	IQGAP3
+GO + MAPK Cascade	IRAK1
+GO + MAPK Cascade	IRAK3
+GO + MAPK Cascade	IRAK4
+GO + MAPK Cascade	ITCH
+GO + MAPK Cascade	ITGA1
+GO + MAPK Cascade	ITGAV
+GO + MAPK Cascade	ITGB1BP1
+GO + MAPK Cascade	ITPKB
+GO + MAPK Cascade	JAK2
+GO + MAPK Cascade	JCAD
+GO + MAPK Cascade	JUN
+GO + MAPK Cascade	KARS1
+GO + MAPK Cascade	KDR
+GO + MAPK Cascade	KISS1
+GO + MAPK Cascade	KIT
+GO + MAPK Cascade	KITLG
+GO + MAPK Cascade	KL
+GO + MAPK Cascade	KLB
+GO + MAPK Cascade	KLHDC10
+GO + MAPK Cascade	KLHL31
+GO + MAPK Cascade	KRAS
+GO + MAPK Cascade	KSR1
+GO + MAPK Cascade	LAMTOR1
+GO + MAPK Cascade	LAMTOR2
+GO + MAPK Cascade	LAMTOR3
+GO + MAPK Cascade	LAPTM5
+GO + MAPK Cascade	LAX1
+GO + MAPK Cascade	LBH
+GO + MAPK Cascade	LEMD2
+GO + MAPK Cascade	LEP
+GO + MAPK Cascade	LGALS9
+GO + MAPK Cascade	LIF
+GO + MAPK Cascade	LILRA5
+GO + MAPK Cascade	LILRB4
+GO + MAPK Cascade	LMO3
+GO + MAPK Cascade	LPAR1
+GO + MAPK Cascade	LPAR3
+GO + MAPK Cascade	LRRK2
+GO + MAPK Cascade	LTBR
+GO + MAPK Cascade	LYN
+GO + MAPK Cascade	MADD
+GO + MAPK Cascade	MAGED1
+GO + MAPK Cascade	MAGI3
+GO + MAPK Cascade	MAP2K1
+GO + MAPK Cascade	MAP2K2
+GO + MAPK Cascade	MAP2K3
+GO + MAPK Cascade	MAP2K4
+GO + MAPK Cascade	MAP2K5
+GO + MAPK Cascade	MAP2K6
+GO + MAPK Cascade	MAP2K7
+GO + MAPK Cascade	MAP3K1
+GO + MAPK Cascade	MAP3K10
+GO + MAPK Cascade	MAP3K11
+GO + MAPK Cascade	MAP3K12
+GO + MAPK Cascade	MAP3K13
+GO + MAPK Cascade	MAP3K14
+GO + MAPK Cascade	MAP3K15
+GO + MAPK Cascade	MAP3K2
+GO + MAPK Cascade	MAP3K20
+GO + MAPK Cascade	MAP3K21
+GO + MAPK Cascade	MAP3K3
+GO + MAPK Cascade	MAP3K4
+GO + MAPK Cascade	MAP3K5
+GO + MAPK Cascade	MAP3K6
+GO + MAPK Cascade	MAP3K7
+GO + MAPK Cascade	MAP3K8
+GO + MAPK Cascade	MAP3K9
+GO + MAPK Cascade	MAP4K1
+GO + MAPK Cascade	MAP4K2
+GO + MAPK Cascade	MAP4K3
+GO + MAPK Cascade	MAP4K4
+GO + MAPK Cascade	MAP4K5
+GO + MAPK Cascade	MAPK1
+GO + MAPK Cascade	MAPK10
+GO + MAPK Cascade	MAPK11
+GO + MAPK Cascade	MAPK12
+GO + MAPK Cascade	MAPK13
+GO + MAPK Cascade	MAPK14
+GO + MAPK Cascade	MAPK15
+GO + MAPK Cascade	MAPK3
+GO + MAPK Cascade	MAPK4
+GO + MAPK Cascade	MAPK6
+GO + MAPK Cascade	MAPK7
+GO + MAPK Cascade	MAPK8
+GO + MAPK Cascade	MAPK8IP1
+GO + MAPK Cascade	MAPK8IP2
+GO + MAPK Cascade	MAPK8IP3
+GO + MAPK Cascade	MAPK9
+GO + MAPK Cascade	MAPKAPK2
+GO + MAPK Cascade	MAPKAPK3
+GO + MAPK Cascade	MAPKAPK5
+GO + MAPK Cascade	MARCO
+GO + MAPK Cascade	MARVELD3
+GO + MAPK Cascade	MBIP
+GO + MAPK Cascade	MBP
+GO + MAPK Cascade	MDFIC
+GO + MAPK Cascade	MECOM
+GO + MAPK Cascade	MEF2A
+GO + MAPK Cascade	MEF2C
+GO + MAPK Cascade	MEN1
+GO + MAPK Cascade	MFHAS1
+GO + MAPK Cascade	MID1
+GO + MAPK Cascade	MIF
+GO + MAPK Cascade	MINK1
+GO + MAPK Cascade	MIR126
+GO + MAPK Cascade	MIR133A1
+GO + MAPK Cascade	MIR133B
+GO + MAPK Cascade	MIR145
+GO + MAPK Cascade	MIR181A2
+GO + MAPK Cascade	MIR181B1
+GO + MAPK Cascade	MIR181D
+GO + MAPK Cascade	MIR185
+GO + MAPK Cascade	MIR200C
+GO + MAPK Cascade	MIR20A
+GO + MAPK Cascade	MIR21
+GO + MAPK Cascade	MIR218-1
+GO + MAPK Cascade	MIR221
+GO + MAPK Cascade	MIR222
+GO + MAPK Cascade	MIR23A
+GO + MAPK Cascade	MIR24-1
+GO + MAPK Cascade	MIR26A1
+GO + MAPK Cascade	MIR27A
+GO + MAPK Cascade	MIR27B
+GO + MAPK Cascade	MIR29B1
+GO + MAPK Cascade	MIR424
+GO + MAPK Cascade	MIR503
+GO + MAPK Cascade	MIR519D
+GO + MAPK Cascade	MIR92A1
+GO + MAPK Cascade	MIRLET7B
+GO + MAPK Cascade	MLKL
+GO + MAPK Cascade	MMP8
+GO + MAPK Cascade	MOS
+GO + MAPK Cascade	MST1R
+GO + MAPK Cascade	MT3
+GO + MAPK Cascade	MTURN
+GO + MAPK Cascade	MYC
+GO + MAPK Cascade	MYD88
+GO + MAPK Cascade	MYDGF
+GO + MAPK Cascade	MYOC
+GO + MAPK Cascade	NAIP
+GO + MAPK Cascade	NBR1
+GO + MAPK Cascade	NCF1
+GO + MAPK Cascade	NCOR1
+GO + MAPK Cascade	NDRG2
+GO + MAPK Cascade	NDRG4
+GO + MAPK Cascade	NDST1
+GO + MAPK Cascade	NECAB2
+GO + MAPK Cascade	NEK10
+GO + MAPK Cascade	NELFE
+GO + MAPK Cascade	NENF
+GO + MAPK Cascade	NF1
+GO + MAPK Cascade	NF2
+GO + MAPK Cascade	NFKB1
+GO + MAPK Cascade	NKD1
+GO + MAPK Cascade	NLK
+GO + MAPK Cascade	NLRP12
+GO + MAPK Cascade	NLRP6
+GO + MAPK Cascade	NOD1
+GO + MAPK Cascade	NOD2
+GO + MAPK Cascade	NODAL
+GO + MAPK Cascade	NOTCH1
+GO + MAPK Cascade	NOTCH2
+GO + MAPK Cascade	NOX1
+GO + MAPK Cascade	NOX4
+GO + MAPK Cascade	NPFFR2
+GO + MAPK Cascade	NPHS1
+GO + MAPK Cascade	NPNT
+GO + MAPK Cascade	NPPA
+GO + MAPK Cascade	NPSR1
+GO + MAPK Cascade	NPTN
+GO + MAPK Cascade	NPY
+GO + MAPK Cascade	NPY5R
+GO + MAPK Cascade	NRAS
+GO + MAPK Cascade	NRG1
+GO + MAPK Cascade	NRK
+GO + MAPK Cascade	NRP1
+GO + MAPK Cascade	NRTN
+GO + MAPK Cascade	NTF3
+GO + MAPK Cascade	NTRK1
+GO + MAPK Cascade	NTRK2
+GO + MAPK Cascade	NTRK3
+GO + MAPK Cascade	NUP62
+GO + MAPK Cascade	OPRK1
+GO + MAPK Cascade	OPRM1
+GO + MAPK Cascade	OR2AT4
+GO + MAPK Cascade	OSM
+GO + MAPK Cascade	OXTR
+GO + MAPK Cascade	P2RX7
+GO + MAPK Cascade	P2RY1
+GO + MAPK Cascade	P2RY6
+GO + MAPK Cascade	PABPN1
+GO + MAPK Cascade	PAFAH1B1
+GO + MAPK Cascade	PAGE4
+GO + MAPK Cascade	PAK1
+GO + MAPK Cascade	PAK2
+GO + MAPK Cascade	PAK3
+GO + MAPK Cascade	PAK4
+GO + MAPK Cascade	PAK5
+GO + MAPK Cascade	PAK6
+GO + MAPK Cascade	PAQR3
+GO + MAPK Cascade	PBK
+GO + MAPK Cascade	PDCD10
+GO + MAPK Cascade	PDCD4
+GO + MAPK Cascade	PDE5A
+GO + MAPK Cascade	PDE6G
+GO + MAPK Cascade	PDE6H
+GO + MAPK Cascade	PDE8A
+GO + MAPK Cascade	PDGFA
+GO + MAPK Cascade	PDGFB
+GO + MAPK Cascade	PDGFC
+GO + MAPK Cascade	PDGFD
+GO + MAPK Cascade	PDGFRA
+GO + MAPK Cascade	PDGFRB
+GO + MAPK Cascade	PEA15
+GO + MAPK Cascade	PEBP1
+GO + MAPK Cascade	PELI2
+GO + MAPK Cascade	PER1
+GO + MAPK Cascade	PHB
+GO + MAPK Cascade	PHB2
+GO + MAPK Cascade	PHLPP1
+GO + MAPK Cascade	PIK3CB
+GO + MAPK Cascade	PIK3CG
+GO + MAPK Cascade	PIK3R2
+GO + MAPK Cascade	PIK3R5
+GO + MAPK Cascade	PIK3R6
+GO + MAPK Cascade	PIN1
+GO + MAPK Cascade	PINK1
+GO + MAPK Cascade	PJA2
+GO + MAPK Cascade	PKHD1
+GO + MAPK Cascade	PLA2G1B
+GO + MAPK Cascade	PLA2G2A
+GO + MAPK Cascade	PLA2G5
+GO + MAPK Cascade	PLCB1
+GO + MAPK Cascade	PLCE1
+GO + MAPK Cascade	PLCG2
+GO + MAPK Cascade	PLVAP
+GO + MAPK Cascade	POU4F2
+GO + MAPK Cascade	PPARG
+GO + MAPK Cascade	PPEF2
+GO + MAPK Cascade	PPIA
+GO + MAPK Cascade	PPM1L
+GO + MAPK Cascade	PPP1CB
+GO + MAPK Cascade	PPP1CC
+GO + MAPK Cascade	PPP2R1A
+GO + MAPK Cascade	PPP5C
+GO + MAPK Cascade	PRDM11
+GO + MAPK Cascade	PRDM15
+GO + MAPK Cascade	PRDX1
+GO + MAPK Cascade	PRDX2
+GO + MAPK Cascade	PRKCA
+GO + MAPK Cascade	PRKCD
+GO + MAPK Cascade	PRKCE
+GO + MAPK Cascade	PRKCZ
+GO + MAPK Cascade	PRKD2
+GO + MAPK Cascade	PRKN
+GO + MAPK Cascade	PRMT1
+GO + MAPK Cascade	PRMT5
+GO + MAPK Cascade	PROK1
+GO + MAPK Cascade	PRXL2C
+GO + MAPK Cascade	PSCA
+GO + MAPK Cascade	PSEN1
+GO + MAPK Cascade	PSMD10
+GO + MAPK Cascade	PTEN
+GO + MAPK Cascade	PTGER4
+GO + MAPK Cascade	PTK2B
+GO + MAPK Cascade	PTPN1
+GO + MAPK Cascade	PTPN11
+GO + MAPK Cascade	PTPN2
+GO + MAPK Cascade	PTPN22
+GO + MAPK Cascade	PTPN3
+GO + MAPK Cascade	PTPN6
+GO + MAPK Cascade	PTPN7
+GO + MAPK Cascade	PTPRC
+GO + MAPK Cascade	PTPRJ
+GO + MAPK Cascade	PTPRR
+GO + MAPK Cascade	PYCARD
+GO + MAPK Cascade	QARS1
+GO + MAPK Cascade	RAF1
+GO + MAPK Cascade	RAMP3
+GO + MAPK Cascade	RANBP9
+GO + MAPK Cascade	RAP1A
+GO + MAPK Cascade	RAP1B
+GO + MAPK Cascade	RAP2A
+GO + MAPK Cascade	RAPGEF2
+GO + MAPK Cascade	RASGRP1
+GO + MAPK Cascade	RASGRP3
+GO + MAPK Cascade	RASSF2
+GO + MAPK Cascade	RB1CC1
+GO + MAPK Cascade	RBX1
+GO + MAPK Cascade	RCE1
+GO + MAPK Cascade	RELL1
+GO + MAPK Cascade	RELL2
+GO + MAPK Cascade	REN
+GO + MAPK Cascade	RET
+GO + MAPK Cascade	RGS14
+GO + MAPK Cascade	RGS2
+GO + MAPK Cascade	RHBDD3
+GO + MAPK Cascade	RIPK1
+GO + MAPK Cascade	RIPK2
+GO + MAPK Cascade	RIT2
+GO + MAPK Cascade	RNF149
+GO + MAPK Cascade	RNF41
+GO + MAPK Cascade	ROBO1
+GO + MAPK Cascade	ROCK1
+GO + MAPK Cascade	ROCK2
+GO + MAPK Cascade	ROR1
+GO + MAPK Cascade	ROR2
+GO + MAPK Cascade	ROS1
+GO + MAPK Cascade	RPS3
+GO + MAPK Cascade	RPS6KA6
+GO + MAPK Cascade	RRAS
+GO + MAPK Cascade	RYK
+GO + MAPK Cascade	S100A12
+GO + MAPK Cascade	S100A7
+GO + MAPK Cascade	SASH1
+GO + MAPK Cascade	SBK2
+GO + MAPK Cascade	SCG2
+GO + MAPK Cascade	SCIMP
+GO + MAPK Cascade	SDCBP
+GO + MAPK Cascade	SEMA3A
+GO + MAPK Cascade	SEMA4C
+GO + MAPK Cascade	SEMA6A
+GO + MAPK Cascade	SEMA7A
+GO + MAPK Cascade	SERPINB3
+GO + MAPK Cascade	SERPINF2
+GO + MAPK Cascade	SETX
+GO + MAPK Cascade	SFRP1
+GO + MAPK Cascade	SFRP2
+GO + MAPK Cascade	SH2B3
+GO + MAPK Cascade	SH2D3A
+GO + MAPK Cascade	SH2D3C
+GO + MAPK Cascade	SH3RF1
+GO + MAPK Cascade	SH3RF2
+GO + MAPK Cascade	SH3RF3
+GO + MAPK Cascade	SHANK3
+GO + MAPK Cascade	SHC1
+GO + MAPK Cascade	SHC2
+GO + MAPK Cascade	SIRPA
+GO + MAPK Cascade	SLAMF1
+GO + MAPK Cascade	SLC30A10
+GO + MAPK Cascade	SLC9A3R1
+GO + MAPK Cascade	SMAD1
+GO + MAPK Cascade	SMAD3
+GO + MAPK Cascade	SMAD4
+GO + MAPK Cascade	SMPD1
+GO + MAPK Cascade	SOD1
+GO + MAPK Cascade	SORBS3
+GO + MAPK Cascade	SORL1
+GO + MAPK Cascade	SOX2
+GO + MAPK Cascade	SOX9
+GO + MAPK Cascade	SPAG9
+GO + MAPK Cascade	SPHK1
+GO + MAPK Cascade	SPI1
+GO + MAPK Cascade	SPRED1
+GO + MAPK Cascade	SPRED2
+GO + MAPK Cascade	SPRED3
+GO + MAPK Cascade	SPRY1
+GO + MAPK Cascade	SPRY2
+GO + MAPK Cascade	SPRY3
+GO + MAPK Cascade	SPRY4
+GO + MAPK Cascade	SRC
+GO + MAPK Cascade	SSTR4
+GO + MAPK Cascade	STK25
+GO + MAPK Cascade	STK3
+GO + MAPK Cascade	STK38
+GO + MAPK Cascade	STK39
+GO + MAPK Cascade	STK4
+GO + MAPK Cascade	STK40
+GO + MAPK Cascade	STRADB
+GO + MAPK Cascade	STYX
+GO + MAPK Cascade	STYXL2
+GO + MAPK Cascade	SULT1A3
+GO + MAPK Cascade	SULT1A4
+GO + MAPK Cascade	SYK
+GO + MAPK Cascade	SYNGAP1
+GO + MAPK Cascade	SYNJ2BP
+GO + MAPK Cascade	SYT14P1
+GO + MAPK Cascade	TAB1
+GO + MAPK Cascade	TAOK1
+GO + MAPK Cascade	TAOK2
+GO + MAPK Cascade	TAOK3
+GO + MAPK Cascade	TBC1D10C
+GO + MAPK Cascade	TBX1
+GO + MAPK Cascade	TDGF1
+GO + MAPK Cascade	TEK
+GO + MAPK Cascade	TENM1
+GO + MAPK Cascade	TF
+GO + MAPK Cascade	TGFA
+GO + MAPK Cascade	TGFB1
+GO + MAPK Cascade	TGFB2
+GO + MAPK Cascade	TGFB3
+GO + MAPK Cascade	TGFBR1
+GO + MAPK Cascade	TGFBR3
+GO + MAPK Cascade	THBS1
+GO + MAPK Cascade	THPO
+GO + MAPK Cascade	TIMP3
+GO + MAPK Cascade	TIRAP
+GO + MAPK Cascade	TLR3
+GO + MAPK Cascade	TLR4
+GO + MAPK Cascade	TLR6
+GO + MAPK Cascade	TLR7
+GO + MAPK Cascade	TLR9
+GO + MAPK Cascade	TMEM106A
+GO + MAPK Cascade	TNF
+GO + MAPK Cascade	TNFAIP8L3
+GO + MAPK Cascade	TNFRSF11A
+GO + MAPK Cascade	TNFRSF19
+GO + MAPK Cascade	TNFSF11
+GO + MAPK Cascade	TNIK
+GO + MAPK Cascade	TNIP1
+GO + MAPK Cascade	TP73
+GO + MAPK Cascade	TPBG
+GO + MAPK Cascade	TPD52L1
+GO + MAPK Cascade	TRAF1
+GO + MAPK Cascade	TRAF2
+GO + MAPK Cascade	TRAF3
+GO + MAPK Cascade	TRAF4
+GO + MAPK Cascade	TRAF5
+GO + MAPK Cascade	TRAF6
+GO + MAPK Cascade	TRAF7
+GO + MAPK Cascade	TREM2
+GO + MAPK Cascade	TRIB1
+GO + MAPK Cascade	TRIM5
+GO + MAPK Cascade	TRPV4
+GO + MAPK Cascade	UCHL1
+GO + MAPK Cascade	ULK4
+GO + MAPK Cascade	UNC5CL
+GO + MAPK Cascade	USP17L2
+GO + MAPK Cascade	VEGFA
+GO + MAPK Cascade	VRK2
+GO + MAPK Cascade	VRK3
+GO + MAPK Cascade	WDR54
+GO + MAPK Cascade	WNK2
+GO + MAPK Cascade	WNT16
+GO + MAPK Cascade	WNT4
+GO + MAPK Cascade	WNT5A
+GO + MAPK Cascade	WNT7A
+GO + MAPK Cascade	WNT7B
+GO + MAPK Cascade	WWC1
+GO + MAPK Cascade	XCL1
+GO + MAPK Cascade	XCL2
+GO + MAPK Cascade	XDH
+GO + MAPK Cascade	XIAP
+GO + MAPK Cascade	YWHAE
+GO + MAPK Cascade	YWHAZ
+GO + MAPK Cascade	ZC3H12A
+GO + MAPK Cascade	ZDHHC17
+GO + MAPK Cascade	ZDHHC9
+GO + MAPK Cascade	ZFP36
+GO + MAPK Cascade	ZFP36L1
+GO + MAPK Cascade	ZFP36L2
+GO + MAPK Cascade	ZMYND11
+GO + MAPK Cascade	ZNF622
+GO + MAPK Cascade	ZNF675
+GO + Intracellular Signal Transduction	ABCA1
+GO + Intracellular Signal Transduction	ABCA7
+GO + Intracellular Signal Transduction	ABL1
+GO + Intracellular Signal Transduction	ABL2
+GO + Intracellular Signal Transduction	ABR
+GO + Intracellular Signal Transduction	ABRA
+GO + Intracellular Signal Transduction	ACE2
+GO + Intracellular Signal Transduction	ACKR2
+GO + Intracellular Signal Transduction	ACKR3
+GO + Intracellular Signal Transduction	ACKR4
+GO + Intracellular Signal Transduction	ACTA2
+GO + Intracellular Signal Transduction	ACTN3
+GO + Intracellular Signal Transduction	ACTN4
+GO + Intracellular Signal Transduction	ADA
+GO + Intracellular Signal Transduction	ADAM8
+GO + Intracellular Signal Transduction	ADAM9
+GO + Intracellular Signal Transduction	ADCY1
+GO + Intracellular Signal Transduction	ADCY2
+GO + Intracellular Signal Transduction	ADCYAP1
+GO + Intracellular Signal Transduction	ADCYAP1R1
+GO + Intracellular Signal Transduction	ADGRB2
+GO + Intracellular Signal Transduction	ADGRG1
+GO + Intracellular Signal Transduction	ADGRG3
+GO + Intracellular Signal Transduction	ADGRG6
+GO + Intracellular Signal Transduction	ADGRL1
+GO + Intracellular Signal Transduction	ADGRV1
+GO + Intracellular Signal Transduction	ADIPOQ
+GO + Intracellular Signal Transduction	ADIPOR1
+GO + Intracellular Signal Transduction	ADM
+GO + Intracellular Signal Transduction	ADNP
+GO + Intracellular Signal Transduction	ADORA1
+GO + Intracellular Signal Transduction	ADORA2B
+GO + Intracellular Signal Transduction	ADRA1A
+GO + Intracellular Signal Transduction	ADRA1B
+GO + Intracellular Signal Transduction	ADRA1D
+GO + Intracellular Signal Transduction	ADRA2A
+GO + Intracellular Signal Transduction	ADRA2B
+GO + Intracellular Signal Transduction	ADRA2C
+GO + Intracellular Signal Transduction	ADRB2
+GO + Intracellular Signal Transduction	ADRB3
+GO + Intracellular Signal Transduction	AGER
+GO + Intracellular Signal Transduction	AGO3
+GO + Intracellular Signal Transduction	AGT
+GO + Intracellular Signal Transduction	AGTR1
+GO + Intracellular Signal Transduction	AGTR2
+GO + Intracellular Signal Transduction	AHR
+GO + Intracellular Signal Transduction	AIDA
+GO + Intracellular Signal Transduction	AIP
+GO + Intracellular Signal Transduction	AJUBA
+GO + Intracellular Signal Transduction	AKAP12
+GO + Intracellular Signal Transduction	AKAP13
+GO + Intracellular Signal Transduction	AKAP5
+GO + Intracellular Signal Transduction	AKAP6
+GO + Intracellular Signal Transduction	AKAP7
+GO + Intracellular Signal Transduction	AKIP1
+GO + Intracellular Signal Transduction	AKR1C2
+GO + Intracellular Signal Transduction	AKR1C3
+GO + Intracellular Signal Transduction	AKT1
+GO + Intracellular Signal Transduction	AKT1S1
+GO + Intracellular Signal Transduction	AKT3
+GO + Intracellular Signal Transduction	ALK
+GO + Intracellular Signal Transduction	ALKAL1
+GO + Intracellular Signal Transduction	ALKAL2
+GO + Intracellular Signal Transduction	ALOX12B
+GO + Intracellular Signal Transduction	ALOX15
+GO + Intracellular Signal Transduction	ALPK1
+GO + Intracellular Signal Transduction	ALS2
+GO + Intracellular Signal Transduction	AMBP
+GO + Intracellular Signal Transduction	AMOT
+GO + Intracellular Signal Transduction	ANAPC15
+GO + Intracellular Signal Transduction	ANGPT1
+GO + Intracellular Signal Transduction	ANK2
+GO + Intracellular Signal Transduction	ANKRD1
+GO + Intracellular Signal Transduction	ANKRD17
+GO + Intracellular Signal Transduction	ANKRD54
+GO + Intracellular Signal Transduction	ANKRD6
+GO + Intracellular Signal Transduction	APELA
+GO + Intracellular Signal Transduction	APIP
+GO + Intracellular Signal Transduction	APLNR
+GO + Intracellular Signal Transduction	APOA1
+GO + Intracellular Signal Transduction	APOC3
+GO + Intracellular Signal Transduction	APOE
+GO + Intracellular Signal Transduction	APOL3
+GO + Intracellular Signal Transduction	APP
+GO + Intracellular Signal Transduction	AQP1
+GO + Intracellular Signal Transduction	AR
+GO + Intracellular Signal Transduction	ARAF
+GO + Intracellular Signal Transduction	ARAP1
+GO + Intracellular Signal Transduction	ARF6
+GO + Intracellular Signal Transduction	ARFGAP1
+GO + Intracellular Signal Transduction	ARFGEF1
+GO + Intracellular Signal Transduction	ARFGEF2
+GO + Intracellular Signal Transduction	ARFGEF3
+GO + Intracellular Signal Transduction	ARHGAP1
+GO + Intracellular Signal Transduction	ARHGAP10
+GO + Intracellular Signal Transduction	ARHGAP11A
+GO + Intracellular Signal Transduction	ARHGAP11B
+GO + Intracellular Signal Transduction	ARHGAP12
+GO + Intracellular Signal Transduction	ARHGAP15
+GO + Intracellular Signal Transduction	ARHGAP17
+GO + Intracellular Signal Transduction	ARHGAP18
+GO + Intracellular Signal Transduction	ARHGAP19
+GO + Intracellular Signal Transduction	ARHGAP20
+GO + Intracellular Signal Transduction	ARHGAP21
+GO + Intracellular Signal Transduction	ARHGAP22
+GO + Intracellular Signal Transduction	ARHGAP23
+GO + Intracellular Signal Transduction	ARHGAP24
+GO + Intracellular Signal Transduction	ARHGAP25
+GO + Intracellular Signal Transduction	ARHGAP26
+GO + Intracellular Signal Transduction	ARHGAP27
+GO + Intracellular Signal Transduction	ARHGAP28
+GO + Intracellular Signal Transduction	ARHGAP29
+GO + Intracellular Signal Transduction	ARHGAP30
+GO + Intracellular Signal Transduction	ARHGAP31
+GO + Intracellular Signal Transduction	ARHGAP32
+GO + Intracellular Signal Transduction	ARHGAP35
+GO + Intracellular Signal Transduction	ARHGAP39
+GO + Intracellular Signal Transduction	ARHGAP4
+GO + Intracellular Signal Transduction	ARHGAP40
+GO + Intracellular Signal Transduction	ARHGAP42
+GO + Intracellular Signal Transduction	ARHGAP44
+GO + Intracellular Signal Transduction	ARHGAP45
+GO + Intracellular Signal Transduction	ARHGAP5
+GO + Intracellular Signal Transduction	ARHGAP6
+GO + Intracellular Signal Transduction	ARHGAP8
+GO + Intracellular Signal Transduction	ARHGAP9
+GO + Intracellular Signal Transduction	ARHGDIA
+GO + Intracellular Signal Transduction	ARHGDIB
+GO + Intracellular Signal Transduction	ARHGEF1
+GO + Intracellular Signal Transduction	ARHGEF10
+GO + Intracellular Signal Transduction	ARHGEF10L
+GO + Intracellular Signal Transduction	ARHGEF11
+GO + Intracellular Signal Transduction	ARHGEF12
+GO + Intracellular Signal Transduction	ARHGEF15
+GO + Intracellular Signal Transduction	ARHGEF17
+GO + Intracellular Signal Transduction	ARHGEF18
+GO + Intracellular Signal Transduction	ARHGEF19
+GO + Intracellular Signal Transduction	ARHGEF2
+GO + Intracellular Signal Transduction	ARHGEF25
+GO + Intracellular Signal Transduction	ARHGEF28
+GO + Intracellular Signal Transduction	ARHGEF3
+GO + Intracellular Signal Transduction	ARHGEF4
+GO + Intracellular Signal Transduction	ARHGEF40
+GO + Intracellular Signal Transduction	ARHGEF5
+GO + Intracellular Signal Transduction	ARHGEF9
+GO + Intracellular Signal Transduction	ARL2BP
+GO + Intracellular Signal Transduction	ARL6IP5
+GO + Intracellular Signal Transduction	ARMC10
+GO + Intracellular Signal Transduction	ARNTL
+GO + Intracellular Signal Transduction	ARRB1
+GO + Intracellular Signal Transduction	ARRB2
+GO + Intracellular Signal Transduction	ASH1L
+GO + Intracellular Signal Transduction	ATAD5
+GO + Intracellular Signal Transduction	ATF3
+GO + Intracellular Signal Transduction	ATM
+GO + Intracellular Signal Transduction	ATP1A2
+GO + Intracellular Signal Transduction	ATP1B1
+GO + Intracellular Signal Transduction	ATP2A2
+GO + Intracellular Signal Transduction	ATP2B4
+GO + Intracellular Signal Transduction	ATP2C1
+GO + Intracellular Signal Transduction	ATP6AP2
+GO + Intracellular Signal Transduction	ATR
+GO + Intracellular Signal Transduction	AURKA
+GO + Intracellular Signal Transduction	AURKB
+GO + Intracellular Signal Transduction	AUTS2
+GO + Intracellular Signal Transduction	AVPI1
+GO + Intracellular Signal Transduction	AVPR1A
+GO + Intracellular Signal Transduction	AVPR1B
+GO + Intracellular Signal Transduction	AXIN1
+GO + Intracellular Signal Transduction	AXL
+GO + Intracellular Signal Transduction	AZU1
+GO + Intracellular Signal Transduction	BAD
+GO + Intracellular Signal Transduction	BAG4
+GO + Intracellular Signal Transduction	BAG5
+GO + Intracellular Signal Transduction	BANK1
+GO + Intracellular Signal Transduction	BAX
+GO + Intracellular Signal Transduction	BBC3
+GO + Intracellular Signal Transduction	BCAP31
+GO + Intracellular Signal Transduction	BCAR3
+GO + Intracellular Signal Transduction	BCL10
+GO + Intracellular Signal Transduction	BCL2
+GO + Intracellular Signal Transduction	BCL2L1
+GO + Intracellular Signal Transduction	BCL2L10
+GO + Intracellular Signal Transduction	BCL2L11
+GO + Intracellular Signal Transduction	BCL2L2
+GO + Intracellular Signal Transduction	BCL3
+GO + Intracellular Signal Transduction	BCL6
+GO + Intracellular Signal Transduction	BCLAF1
+GO + Intracellular Signal Transduction	BCR
+GO + Intracellular Signal Transduction	BDKRB2
+GO + Intracellular Signal Transduction	BECN1
+GO + Intracellular Signal Transduction	BHLHA15
+GO + Intracellular Signal Transduction	BID
+GO + Intracellular Signal Transduction	BIRC2
+GO + Intracellular Signal Transduction	BIRC3
+GO + Intracellular Signal Transduction	BIRC7
+GO + Intracellular Signal Transduction	BMP2
+GO + Intracellular Signal Transduction	BMP4
+GO + Intracellular Signal Transduction	BMP7
+GO + Intracellular Signal Transduction	BMPER
+GO + Intracellular Signal Transduction	BMT2
+GO + Intracellular Signal Transduction	BOK
+GO + Intracellular Signal Transduction	BOP1
+GO + Intracellular Signal Transduction	BRAF
+GO + Intracellular Signal Transduction	BRD4
+GO + Intracellular Signal Transduction	BST1
+GO + Intracellular Signal Transduction	BST2
+GO + Intracellular Signal Transduction	BTK
+GO + Intracellular Signal Transduction	BTN2A2
+GO + Intracellular Signal Transduction	BTRC
+GO + Intracellular Signal Transduction	C10orf71
+GO + Intracellular Signal Transduction	C16orf72
+GO + Intracellular Signal Transduction	C18orf32
+GO + Intracellular Signal Transduction	C1QBP
+GO + Intracellular Signal Transduction	C1QL4
+GO + Intracellular Signal Transduction	C1QTNF1
+GO + Intracellular Signal Transduction	C1QTNF12
+GO + Intracellular Signal Transduction	C1QTNF3
+GO + Intracellular Signal Transduction	C1QTNF4
+GO + Intracellular Signal Transduction	C20orf27
+GO + Intracellular Signal Transduction	C3orf33
+GO + Intracellular Signal Transduction	C5AR1
+GO + Intracellular Signal Transduction	C5AR2
+GO + Intracellular Signal Transduction	C9orf72
+GO + Intracellular Signal Transduction	CACNA1C
+GO + Intracellular Signal Transduction	CACTIN
+GO + Intracellular Signal Transduction	CADM4
+GO + Intracellular Signal Transduction	CALCR
+GO + Intracellular Signal Transduction	CALM1
+GO + Intracellular Signal Transduction	CALM2
+GO + Intracellular Signal Transduction	CALM3
+GO + Intracellular Signal Transduction	CALR
+GO + Intracellular Signal Transduction	CAMK2D
+GO + Intracellular Signal Transduction	CAMKK2
+GO + Intracellular Signal Transduction	CAMTA1
+GO + Intracellular Signal Transduction	CANT1
+GO + Intracellular Signal Transduction	CAP1
+GO + Intracellular Signal Transduction	CAP2
+GO + Intracellular Signal Transduction	CAPN3
+GO + Intracellular Signal Transduction	CARD11
+GO + Intracellular Signal Transduction	CARD16
+GO + Intracellular Signal Transduction	CARD19
+GO + Intracellular Signal Transduction	CARD8
+GO + Intracellular Signal Transduction	CARD9
+GO + Intracellular Signal Transduction	CARTPT
+GO + Intracellular Signal Transduction	CASC2
+GO + Intracellular Signal Transduction	CASP1
+GO + Intracellular Signal Transduction	CASP10
+GO + Intracellular Signal Transduction	CASP8
+GO + Intracellular Signal Transduction	CASQ1
+GO + Intracellular Signal Transduction	CASQ2
+GO + Intracellular Signal Transduction	CASR
+GO + Intracellular Signal Transduction	CASS4
+GO + Intracellular Signal Transduction	CASTOR1
+GO + Intracellular Signal Transduction	CASTOR2
+GO + Intracellular Signal Transduction	CASTOR3
+GO + Intracellular Signal Transduction	CAT
+GO + Intracellular Signal Transduction	CAV1
+GO + Intracellular Signal Transduction	CAV2
+GO + Intracellular Signal Transduction	CAV3
+GO + Intracellular Signal Transduction	CAVIN3
+GO + Intracellular Signal Transduction	CAVIN4
+GO + Intracellular Signal Transduction	CBL
+GO + Intracellular Signal Transduction	CBLC
+GO + Intracellular Signal Transduction	CC2D1A
+GO + Intracellular Signal Transduction	CCAR2
+GO + Intracellular Signal Transduction	CCDC125
+GO + Intracellular Signal Transduction	CCDC22
+GO + Intracellular Signal Transduction	CCL1
+GO + Intracellular Signal Transduction	CCL11
+GO + Intracellular Signal Transduction	CCL13
+GO + Intracellular Signal Transduction	CCL14
+GO + Intracellular Signal Transduction	CCL15
+GO + Intracellular Signal Transduction	CCL16
+GO + Intracellular Signal Transduction	CCL17
+GO + Intracellular Signal Transduction	CCL18
+GO + Intracellular Signal Transduction	CCL19
+GO + Intracellular Signal Transduction	CCL2
+GO + Intracellular Signal Transduction	CCL20
+GO + Intracellular Signal Transduction	CCL21
+GO + Intracellular Signal Transduction	CCL22
+GO + Intracellular Signal Transduction	CCL23
+GO + Intracellular Signal Transduction	CCL24
+GO + Intracellular Signal Transduction	CCL25
+GO + Intracellular Signal Transduction	CCL26
+GO + Intracellular Signal Transduction	CCL3
+GO + Intracellular Signal Transduction	CCL3L1
+GO + Intracellular Signal Transduction	CCL3L3
+GO + Intracellular Signal Transduction	CCL4
+GO + Intracellular Signal Transduction	CCL5
+GO + Intracellular Signal Transduction	CCL7
+GO + Intracellular Signal Transduction	CCL8
+GO + Intracellular Signal Transduction	CCN1
+GO + Intracellular Signal Transduction	CCN2
+GO + Intracellular Signal Transduction	CCN3
+GO + Intracellular Signal Transduction	CCNB1
+GO + Intracellular Signal Transduction	CCR1
+GO + Intracellular Signal Transduction	CCR10
+GO + Intracellular Signal Transduction	CCR2
+GO + Intracellular Signal Transduction	CCR3
+GO + Intracellular Signal Transduction	CCR4
+GO + Intracellular Signal Transduction	CCR5
+GO + Intracellular Signal Transduction	CCR6
+GO + Intracellular Signal Transduction	CCR7
+GO + Intracellular Signal Transduction	CCR8
+GO + Intracellular Signal Transduction	CCR9
+GO + Intracellular Signal Transduction	CCRL2
+GO + Intracellular Signal Transduction	CD14
+GO + Intracellular Signal Transduction	CD22
+GO + Intracellular Signal Transduction	CD24
+GO + Intracellular Signal Transduction	CD27
+GO + Intracellular Signal Transduction	CD28
+GO + Intracellular Signal Transduction	CD2AP
+GO + Intracellular Signal Transduction	CD300A
+GO + Intracellular Signal Transduction	CD36
+GO + Intracellular Signal Transduction	CD3E
+GO + Intracellular Signal Transduction	CD4
+GO + Intracellular Signal Transduction	CD40
+GO + Intracellular Signal Transduction	CD44
+GO + Intracellular Signal Transduction	CD74
+GO + Intracellular Signal Transduction	CD81
+GO + Intracellular Signal Transduction	CD86
+GO + Intracellular Signal Transduction	CDC34
+GO + Intracellular Signal Transduction	CDC42
+GO + Intracellular Signal Transduction	CDC42SE1
+GO + Intracellular Signal Transduction	CDC42SE2
+GO + Intracellular Signal Transduction	CDH13
+GO + Intracellular Signal Transduction	CDH2
+GO + Intracellular Signal Transduction	CDK10
+GO + Intracellular Signal Transduction	CDK5
+GO + Intracellular Signal Transduction	CDK5R1
+GO + Intracellular Signal Transduction	CDK5RAP2
+GO + Intracellular Signal Transduction	CDK5RAP3
+GO + Intracellular Signal Transduction	CDKN2D
+GO + Intracellular Signal Transduction	CDT1
+GO + Intracellular Signal Transduction	CEACAM1
+GO + Intracellular Signal Transduction	CENPJ
+GO + Intracellular Signal Transduction	CEP55
+GO + Intracellular Signal Transduction	CFLAR
+GO + Intracellular Signal Transduction	CGAS
+GO + Intracellular Signal Transduction	CGNL1
+GO + Intracellular Signal Transduction	CHD5
+GO + Intracellular Signal Transduction	CHEK1
+GO + Intracellular Signal Transduction	CHEK2
+GO + Intracellular Signal Transduction	CHERP
+GO + Intracellular Signal Transduction	CHI3L1
+GO + Intracellular Signal Transduction	CHN1
+GO + Intracellular Signal Transduction	CHN2
+GO + Intracellular Signal Transduction	CHP1
+GO + Intracellular Signal Transduction	CHP2
+GO + Intracellular Signal Transduction	CHRM3
+GO + Intracellular Signal Transduction	CHRNA10
+GO + Intracellular Signal Transduction	CHRNA7
+GO + Intracellular Signal Transduction	CHRNA9
+GO + Intracellular Signal Transduction	CHUK
+GO + Intracellular Signal Transduction	CIB1
+GO + Intracellular Signal Transduction	CIT
+GO + Intracellular Signal Transduction	CLCF1
+GO + Intracellular Signal Transduction	CLEC12B
+GO + Intracellular Signal Transduction	CLEC16A
+GO + Intracellular Signal Transduction	CLEC4D
+GO + Intracellular Signal Transduction	CLEC6A
+GO + Intracellular Signal Transduction	CLEC7A
+GO + Intracellular Signal Transduction	CLIC2
+GO + Intracellular Signal Transduction	CLU
+GO + Intracellular Signal Transduction	CMKLR1
+GO + Intracellular Signal Transduction	CNKSR3
+GO + Intracellular Signal Transduction	CNOT7
+GO + Intracellular Signal Transduction	CNTF
+GO + Intracellular Signal Transduction	COL3A1
+GO + Intracellular Signal Transduction	COPS3
+GO + Intracellular Signal Transduction	COPS5
+GO + Intracellular Signal Transduction	CPNE1
+GO + Intracellular Signal Transduction	CRACR2A
+GO + Intracellular Signal Transduction	CREB3
+GO + Intracellular Signal Transduction	CREB3L1
+GO + Intracellular Signal Transduction	CRK
+GO + Intracellular Signal Transduction	CRKL
+GO + Intracellular Signal Transduction	CRLF1
+GO + Intracellular Signal Transduction	CRLF2
+GO + Intracellular Signal Transduction	CRLF3
+GO + Intracellular Signal Transduction	CRNN
+GO + Intracellular Signal Transduction	CRY1
+GO + Intracellular Signal Transduction	CRYBA1
+GO + Intracellular Signal Transduction	CSF1
+GO + Intracellular Signal Transduction	CSF1R
+GO + Intracellular Signal Transduction	CSF2
+GO + Intracellular Signal Transduction	CSF2RA
+GO + Intracellular Signal Transduction	CSF2RB
+GO + Intracellular Signal Transduction	CSF3
+GO + Intracellular Signal Transduction	CSH1
+GO + Intracellular Signal Transduction	CSH2
+GO + Intracellular Signal Transduction	CSHL1
+GO + Intracellular Signal Transduction	CSK
+GO + Intracellular Signal Transduction	CSPG4
+GO + Intracellular Signal Transduction	CTF1
+GO + Intracellular Signal Transduction	CTH
+GO + Intracellular Signal Transduction	CTNNB1
+GO + Intracellular Signal Transduction	CTNS
+GO + Intracellular Signal Transduction	CTR9
+GO + Intracellular Signal Transduction	CUL3
+GO + Intracellular Signal Transduction	CUL4A
+GO + Intracellular Signal Transduction	CX3CL1
+GO + Intracellular Signal Transduction	CX3CR1
+GO + Intracellular Signal Transduction	CXCL12
+GO + Intracellular Signal Transduction	CXCL17
+GO + Intracellular Signal Transduction	CXCL8
+GO + Intracellular Signal Transduction	CXCR1
+GO + Intracellular Signal Transduction	CXCR2
+GO + Intracellular Signal Transduction	CXCR3
+GO + Intracellular Signal Transduction	CXCR4
+GO + Intracellular Signal Transduction	CXCR5
+GO + Intracellular Signal Transduction	CXCR6
+GO + Intracellular Signal Transduction	CXXC5
+GO + Intracellular Signal Transduction	CYLD
+GO + Intracellular Signal Transduction	CYP1B1
+GO + Intracellular Signal Transduction	CYRIB
+GO + Intracellular Signal Transduction	CYTH1
+GO + Intracellular Signal Transduction	CYTH2
+GO + Intracellular Signal Transduction	CYTH3
+GO + Intracellular Signal Transduction	CYTH4
+GO + Intracellular Signal Transduction	DAB1
+GO + Intracellular Signal Transduction	DAB2
+GO + Intracellular Signal Transduction	DAB2IP
+GO + Intracellular Signal Transduction	DACT1
+GO + Intracellular Signal Transduction	DAG1
+GO + Intracellular Signal Transduction	DAPK2
+GO + Intracellular Signal Transduction	DCN
+GO + Intracellular Signal Transduction	DDAH1
+GO + Intracellular Signal Transduction	DDAH2
+GO + Intracellular Signal Transduction	DDIAS
+GO + Intracellular Signal Transduction	DDIT3
+GO + Intracellular Signal Transduction	DDIT4
+GO + Intracellular Signal Transduction	DDT
+GO + Intracellular Signal Transduction	DDX1
+GO + Intracellular Signal Transduction	DDX21
+GO + Intracellular Signal Transduction	DDX39B
+GO + Intracellular Signal Transduction	DDX3X
+GO + Intracellular Signal Transduction	DDX5
+GO + Intracellular Signal Transduction	DDX60
+GO + Intracellular Signal Transduction	DEF6
+GO + Intracellular Signal Transduction	DEFB1
+GO + Intracellular Signal Transduction	DEFB114
+GO + Intracellular Signal Transduction	DENND1A
+GO + Intracellular Signal Transduction	DENND2B
+GO + Intracellular Signal Transduction	DENND3
+GO + Intracellular Signal Transduction	DENND4A
+GO + Intracellular Signal Transduction	DENND4B
+GO + Intracellular Signal Transduction	DENND4C
+GO + Intracellular Signal Transduction	DEPDC5
+GO + Intracellular Signal Transduction	DEPTOR
+GO + Intracellular Signal Transduction	DGKD
+GO + Intracellular Signal Transduction	DGKG
+GO + Intracellular Signal Transduction	DGKQ
+GO + Intracellular Signal Transduction	DHX33
+GO + Intracellular Signal Transduction	DHX36
+GO + Intracellular Signal Transduction	DHX58
+GO + Intracellular Signal Transduction	DIPK2A
+GO + Intracellular Signal Transduction	DIRAS1
+GO + Intracellular Signal Transduction	DIRAS2
+GO + Intracellular Signal Transduction	DIXDC1
+GO + Intracellular Signal Transduction	DKK1
+GO + Intracellular Signal Transduction	DLC1
+GO + Intracellular Signal Transduction	DLG1
+GO + Intracellular Signal Transduction	DLG5
+GO + Intracellular Signal Transduction	DMD
+GO + Intracellular Signal Transduction	DMPK
+GO + Intracellular Signal Transduction	DMTN
+GO + Intracellular Signal Transduction	DNAJA1
+GO + Intracellular Signal Transduction	DNAJC27
+GO + Intracellular Signal Transduction	DNM1L
+GO + Intracellular Signal Transduction	DNM2
+GO + Intracellular Signal Transduction	DNMBP
+GO + Intracellular Signal Transduction	DOCK2
+GO + Intracellular Signal Transduction	DOCK3
+GO + Intracellular Signal Transduction	DOCK8
+GO + Intracellular Signal Transduction	DOK4
+GO + Intracellular Signal Transduction	DOK5
+GO + Intracellular Signal Transduction	DOK6
+GO + Intracellular Signal Transduction	DOT1L
+GO + Intracellular Signal Transduction	DRD2
+GO + Intracellular Signal Transduction	DRD3
+GO + Intracellular Signal Transduction	DRD4
+GO + Intracellular Signal Transduction	DSTYK
+GO + Intracellular Signal Transduction	DUSP1
+GO + Intracellular Signal Transduction	DUSP10
+GO + Intracellular Signal Transduction	DUSP13
+GO + Intracellular Signal Transduction	DUSP15
+GO + Intracellular Signal Transduction	DUSP16
+GO + Intracellular Signal Transduction	DUSP19
+GO + Intracellular Signal Transduction	DUSP2
+GO + Intracellular Signal Transduction	DUSP22
+GO + Intracellular Signal Transduction	DUSP26
+GO + Intracellular Signal Transduction	DUSP29
+GO + Intracellular Signal Transduction	DUSP3
+GO + Intracellular Signal Transduction	DUSP4
+GO + Intracellular Signal Transduction	DUSP5
+GO + Intracellular Signal Transduction	DUSP6
+GO + Intracellular Signal Transduction	DUSP7
+GO + Intracellular Signal Transduction	DUSP8
+GO + Intracellular Signal Transduction	DUSP9
+GO + Intracellular Signal Transduction	DVL2
+GO + Intracellular Signal Transduction	DVL3
+GO + Intracellular Signal Transduction	DYNC1LI1
+GO + Intracellular Signal Transduction	DYRK1A
+GO + Intracellular Signal Transduction	DYRK2
+GO + Intracellular Signal Transduction	DYRK3
+GO + Intracellular Signal Transduction	ECM1
+GO + Intracellular Signal Transduction	ECT2
+GO + Intracellular Signal Transduction	EDA
+GO + Intracellular Signal Transduction	EDA2R
+GO + Intracellular Signal Transduction	EDAR
+GO + Intracellular Signal Transduction	EDN1
+GO + Intracellular Signal Transduction	EDN2
+GO + Intracellular Signal Transduction	EDN3
+GO + Intracellular Signal Transduction	EDNRB
+GO + Intracellular Signal Transduction	EEF1D
+GO + Intracellular Signal Transduction	EEF1E1
+GO + Intracellular Signal Transduction	EFHB
+GO + Intracellular Signal Transduction	EFNA1
+GO + Intracellular Signal Transduction	EGF
+GO + Intracellular Signal Transduction	EGFR
+GO + Intracellular Signal Transduction	EIF2AK2
+GO + Intracellular Signal Transduction	EIF2AK3
+GO + Intracellular Signal Transduction	EIF3A
+GO + Intracellular Signal Transduction	EIF5A
+GO + Intracellular Signal Transduction	ELANE
+GO + Intracellular Signal Transduction	ELL3
+GO + Intracellular Signal Transduction	ELP2
+GO + Intracellular Signal Transduction	EMC10
+GO + Intracellular Signal Transduction	EMILIN1
+GO + Intracellular Signal Transduction	ENDOG
+GO + Intracellular Signal Transduction	ENG
+GO + Intracellular Signal Transduction	ENO1
+GO + Intracellular Signal Transduction	ENTPD5
+GO + Intracellular Signal Transduction	EP300
+GO + Intracellular Signal Transduction	EPGN
+GO + Intracellular Signal Transduction	EPHA2
+GO + Intracellular Signal Transduction	EPHA4
+GO + Intracellular Signal Transduction	EPHA5
+GO + Intracellular Signal Transduction	EPHA7
+GO + Intracellular Signal Transduction	EPHA8
+GO + Intracellular Signal Transduction	EPHB1
+GO + Intracellular Signal Transduction	EPHB2
+GO + Intracellular Signal Transduction	EPM2A
+GO + Intracellular Signal Transduction	EPO
+GO + Intracellular Signal Transduction	EPS8
+GO + Intracellular Signal Transduction	EPS8L1
+GO + Intracellular Signal Transduction	EPS8L2
+GO + Intracellular Signal Transduction	EPS8L3
+GO + Intracellular Signal Transduction	ERBB2
+GO + Intracellular Signal Transduction	ERBB3
+GO + Intracellular Signal Transduction	ERBB4
+GO + Intracellular Signal Transduction	ERBIN
+GO + Intracellular Signal Transduction	ERN1
+GO + Intracellular Signal Transduction	ERN2
+GO + Intracellular Signal Transduction	ERP29
+GO + Intracellular Signal Transduction	ERRFI1
+GO + Intracellular Signal Transduction	ESR1
+GO + Intracellular Signal Transduction	ETAA1
+GO + Intracellular Signal Transduction	EZH2
+GO + Intracellular Signal Transduction	EZR
+GO + Intracellular Signal Transduction	F10
+GO + Intracellular Signal Transduction	F11R
+GO + Intracellular Signal Transduction	F2
+GO + Intracellular Signal Transduction	F2R
+GO + Intracellular Signal Transduction	F2RL1
+GO + Intracellular Signal Transduction	F2RL2
+GO + Intracellular Signal Transduction	F2RL3
+GO + Intracellular Signal Transduction	F3
+GO + Intracellular Signal Transduction	F7
+GO + Intracellular Signal Transduction	FADD
+GO + Intracellular Signal Transduction	FAM110C
+GO + Intracellular Signal Transduction	FAM13A
+GO + Intracellular Signal Transduction	FAM13B
+GO + Intracellular Signal Transduction	FAM83D
+GO + Intracellular Signal Transduction	FAS
+GO + Intracellular Signal Transduction	FASLG
+GO + Intracellular Signal Transduction	FBH1
+GO + Intracellular Signal Transduction	FBLN1
+GO + Intracellular Signal Transduction	FBP1
+GO + Intracellular Signal Transduction	FBXL2
+GO + Intracellular Signal Transduction	FBXO4
+GO + Intracellular Signal Transduction	FBXO8
+GO + Intracellular Signal Transduction	FBXO9
+GO + Intracellular Signal Transduction	FBXW7
+GO + Intracellular Signal Transduction	FCGR2B
+GO + Intracellular Signal Transduction	FCRL3
+GO + Intracellular Signal Transduction	FEM1B
+GO + Intracellular Signal Transduction	FER
+GO + Intracellular Signal Transduction	FERMT2
+GO + Intracellular Signal Transduction	FFAR4
+GO + Intracellular Signal Transduction	FGA
+GO + Intracellular Signal Transduction	FGB
+GO + Intracellular Signal Transduction	FGD1
+GO + Intracellular Signal Transduction	FGD2
+GO + Intracellular Signal Transduction	FGD3
+GO + Intracellular Signal Transduction	FGD4
+GO + Intracellular Signal Transduction	FGD5
+GO + Intracellular Signal Transduction	FGF1
+GO + Intracellular Signal Transduction	FGF10
+GO + Intracellular Signal Transduction	FGF18
+GO + Intracellular Signal Transduction	FGF19
+GO + Intracellular Signal Transduction	FGF2
+GO + Intracellular Signal Transduction	FGF20
+GO + Intracellular Signal Transduction	FGF21
+GO + Intracellular Signal Transduction	FGF23
+GO + Intracellular Signal Transduction	FGF4
+GO + Intracellular Signal Transduction	FGF8
+GO + Intracellular Signal Transduction	FGFR1
+GO + Intracellular Signal Transduction	FGFR2
+GO + Intracellular Signal Transduction	FGFR3
+GO + Intracellular Signal Transduction	FGFR4
+GO + Intracellular Signal Transduction	FGG
+GO + Intracellular Signal Transduction	FGR
+GO + Intracellular Signal Transduction	FHL2
+GO + Intracellular Signal Transduction	FIGNL1
+GO + Intracellular Signal Transduction	FIS1
+GO + Intracellular Signal Transduction	FKBP1A
+GO + Intracellular Signal Transduction	FKBP1B
+GO + Intracellular Signal Transduction	FKTN
+GO + Intracellular Signal Transduction	FLCN
+GO + Intracellular Signal Transduction	FLNA
+GO + Intracellular Signal Transduction	FLOT1
+GO + Intracellular Signal Transduction	FLT1
+GO + Intracellular Signal Transduction	FLT3
+GO + Intracellular Signal Transduction	FLT4
+GO + Intracellular Signal Transduction	FN1
+GO + Intracellular Signal Transduction	FNIP1
+GO + Intracellular Signal Transduction	FOXM1
+GO + Intracellular Signal Transduction	FOXO1
+GO + Intracellular Signal Transduction	FPR1
+GO + Intracellular Signal Transduction	FPR2
+GO + Intracellular Signal Transduction	FRMD1
+GO + Intracellular Signal Transduction	FRMD7
+GO + Intracellular Signal Transduction	FRS2
+GO + Intracellular Signal Transduction	FSHR
+GO + Intracellular Signal Transduction	FYN
+GO + Intracellular Signal Transduction	FZD10
+GO + Intracellular Signal Transduction	FZD4
+GO + Intracellular Signal Transduction	FZD5
+GO + Intracellular Signal Transduction	FZD7
+GO + Intracellular Signal Transduction	FZD8
+GO + Intracellular Signal Transduction	GABARAP
+GO + Intracellular Signal Transduction	GADD45A
+GO + Intracellular Signal Transduction	GADD45B
+GO + Intracellular Signal Transduction	GADD45G
+GO + Intracellular Signal Transduction	GAL
+GO + Intracellular Signal Transduction	GAPDH
+GO + Intracellular Signal Transduction	GAREM1
+GO + Intracellular Signal Transduction	GARNL3
+GO + Intracellular Signal Transduction	GAS6
+GO + Intracellular Signal Transduction	GATA3
+GO + Intracellular Signal Transduction	GATA4
+GO + Intracellular Signal Transduction	GBA
+GO + Intracellular Signal Transduction	GBF1
+GO + Intracellular Signal Transduction	GBP1
+GO + Intracellular Signal Transduction	GBP7
+GO + Intracellular Signal Transduction	GCG
+GO + Intracellular Signal Transduction	GCNT2
+GO + Intracellular Signal Transduction	GDF15
+GO + Intracellular Signal Transduction	GDF6
+GO + Intracellular Signal Transduction	GEN1
+GO + Intracellular Signal Transduction	GFRAL
+GO + Intracellular Signal Transduction	GGNBP2
+GO + Intracellular Signal Transduction	GH1
+GO + Intracellular Signal Transduction	GH2
+GO + Intracellular Signal Transduction	GHR
+GO + Intracellular Signal Transduction	GHRHR
+GO + Intracellular Signal Transduction	GHRL
+GO + Intracellular Signal Transduction	GIP
+GO + Intracellular Signal Transduction	GIPR
+GO + Intracellular Signal Transduction	GJA1
+GO + Intracellular Signal Transduction	GLIPR2
+GO + Intracellular Signal Transduction	GLP1R
+GO + Intracellular Signal Transduction	GMIP
+GO + Intracellular Signal Transduction	GNA12
+GO + Intracellular Signal Transduction	GNA13
+GO + Intracellular Signal Transduction	GNAI1
+GO + Intracellular Signal Transduction	GNAI2
+GO + Intracellular Signal Transduction	GOLPH3
+GO + Intracellular Signal Transduction	GOLT1B
+GO + Intracellular Signal Transduction	GPAT3
+GO + Intracellular Signal Transduction	GPATCH3
+GO + Intracellular Signal Transduction	GPBAR1
+GO + Intracellular Signal Transduction	GPD1L
+GO + Intracellular Signal Transduction	GPER1
+GO + Intracellular Signal Transduction	GPNMB
+GO + Intracellular Signal Transduction	GPR137
+GO + Intracellular Signal Transduction	GPR137B
+GO + Intracellular Signal Transduction	GPR137C
+GO + Intracellular Signal Transduction	GPR143
+GO + Intracellular Signal Transduction	GPR17
+GO + Intracellular Signal Transduction	GPR174
+GO + Intracellular Signal Transduction	GPR18
+GO + Intracellular Signal Transduction	GPR183
+GO + Intracellular Signal Transduction	GPR199P
+GO + Intracellular Signal Transduction	GPR20
+GO + Intracellular Signal Transduction	GPR3
+GO + Intracellular Signal Transduction	GPR35
+GO + Intracellular Signal Transduction	GPR37
+GO + Intracellular Signal Transduction	GPR37L1
+GO + Intracellular Signal Transduction	GPR4
+GO + Intracellular Signal Transduction	GPR55
+GO + Intracellular Signal Transduction	GPR61
+GO + Intracellular Signal Transduction	GPR62
+GO + Intracellular Signal Transduction	GPR65
+GO + Intracellular Signal Transduction	GPR89A
+GO + Intracellular Signal Transduction	GPRC5B
+GO + Intracellular Signal Transduction	GPS2
+GO + Intracellular Signal Transduction	GPX1
+GO + Intracellular Signal Transduction	GRB2
+GO + Intracellular Signal Transduction	GREM1
+GO + Intracellular Signal Transduction	GRIK2
+GO + Intracellular Signal Transduction	GRIN1
+GO + Intracellular Signal Transduction	GRIN2A
+GO + Intracellular Signal Transduction	GRIN2B
+GO + Intracellular Signal Transduction	GRIN2C
+GO + Intracellular Signal Transduction	GRIN2D
+GO + Intracellular Signal Transduction	GRINA
+GO + Intracellular Signal Transduction	GRM1
+GO + Intracellular Signal Transduction	GRM2
+GO + Intracellular Signal Transduction	GRM4
+GO + Intracellular Signal Transduction	GRM5
+GO + Intracellular Signal Transduction	GSDME
+GO + Intracellular Signal Transduction	GSK3A
+GO + Intracellular Signal Transduction	GSK3B
+GO + Intracellular Signal Transduction	GSTM2
+GO + Intracellular Signal Transduction	GSTO1
+GO + Intracellular Signal Transduction	GSTP1
+GO + Intracellular Signal Transduction	GUCA1A
+GO + Intracellular Signal Transduction	GUCA2B
+GO + Intracellular Signal Transduction	GUCY1A1
+GO + Intracellular Signal Transduction	GUCY1A2
+GO + Intracellular Signal Transduction	GUCY1B1
+GO + Intracellular Signal Transduction	GUCY2D
+GO + Intracellular Signal Transduction	GUCY2F
+GO + Intracellular Signal Transduction	H19
+GO + Intracellular Signal Transduction	HAMP
+GO + Intracellular Signal Transduction	HAND2
+GO + Intracellular Signal Transduction	HAVCR2
+GO + Intracellular Signal Transduction	HAX1
+GO + Intracellular Signal Transduction	HBEGF
+GO + Intracellular Signal Transduction	HCLS1
+GO + Intracellular Signal Transduction	HCRTR1
+GO + Intracellular Signal Transduction	HCST
+GO + Intracellular Signal Transduction	HDAC1
+GO + Intracellular Signal Transduction	HDAC2
+GO + Intracellular Signal Transduction	HDAC3
+GO + Intracellular Signal Transduction	HDAC7
+GO + Intracellular Signal Transduction	HEG1
+GO + Intracellular Signal Transduction	HELLS
+GO + Intracellular Signal Transduction	HERPUD1
+GO + Intracellular Signal Transduction	HES1
+GO + Intracellular Signal Transduction	HES5
+GO + Intracellular Signal Transduction	HEXIM1
+GO + Intracellular Signal Transduction	HGF
+GO + Intracellular Signal Transduction	HGS
+GO + Intracellular Signal Transduction	HIC1
+GO + Intracellular Signal Transduction	HIF1A
+GO + Intracellular Signal Transduction	HINT1
+GO + Intracellular Signal Transduction	HIP1
+GO + Intracellular Signal Transduction	HIPK2
+GO + Intracellular Signal Transduction	HIPK3
+GO + Intracellular Signal Transduction	HIPK4
+GO + Intracellular Signal Transduction	HLA-DRB1
+GO + Intracellular Signal Transduction	HLA-G
+GO + Intracellular Signal Transduction	HMGB1
+GO + Intracellular Signal Transduction	HMGCR
+GO + Intracellular Signal Transduction	HMOX1
+GO + Intracellular Signal Transduction	HNRNPK
+GO + Intracellular Signal Transduction	HOMER2
+GO + Intracellular Signal Transduction	HOMER3
+GO + Intracellular Signal Transduction	HPCA
+GO + Intracellular Signal Transduction	HPSE
+GO + Intracellular Signal Transduction	HPX
+GO + Intracellular Signal Transduction	HRAS
+GO + Intracellular Signal Transduction	HRC
+GO + Intracellular Signal Transduction	HRH1
+GO + Intracellular Signal Transduction	HRH4
+GO + Intracellular Signal Transduction	HSF1
+GO + Intracellular Signal Transduction	HSP90AA1
+GO + Intracellular Signal Transduction	HSP90AB1
+GO + Intracellular Signal Transduction	HSPA1A
+GO + Intracellular Signal Transduction	HSPA1B
+GO + Intracellular Signal Transduction	HSPB1
+GO + Intracellular Signal Transduction	HTR2A
+GO + Intracellular Signal Transduction	HTR2B
+GO + Intracellular Signal Transduction	HTR2C
+GO + Intracellular Signal Transduction	HTR6
+GO + Intracellular Signal Transduction	HTRA2
+GO + Intracellular Signal Transduction	HTT
+GO + Intracellular Signal Transduction	HYAL2
+GO + Intracellular Signal Transduction	HYOU1
+GO + Intracellular Signal Transduction	IAPP
+GO + Intracellular Signal Transduction	ICAM1
+GO + Intracellular Signal Transduction	IFI35
+GO + Intracellular Signal Transduction	IFIT5
+GO + Intracellular Signal Transduction	IFNA1
+GO + Intracellular Signal Transduction	IFNA10
+GO + Intracellular Signal Transduction	IFNA13
+GO + Intracellular Signal Transduction	IFNA14
+GO + Intracellular Signal Transduction	IFNA16
+GO + Intracellular Signal Transduction	IFNA17
+GO + Intracellular Signal Transduction	IFNA2
+GO + Intracellular Signal Transduction	IFNA21
+GO + Intracellular Signal Transduction	IFNA4
+GO + Intracellular Signal Transduction	IFNA5
+GO + Intracellular Signal Transduction	IFNA6
+GO + Intracellular Signal Transduction	IFNA7
+GO + Intracellular Signal Transduction	IFNA8
+GO + Intracellular Signal Transduction	IFNAR1
+GO + Intracellular Signal Transduction	IFNAR2
+GO + Intracellular Signal Transduction	IFNB1
+GO + Intracellular Signal Transduction	IFNE
+GO + Intracellular Signal Transduction	IFNG
+GO + Intracellular Signal Transduction	IFNK
+GO + Intracellular Signal Transduction	IFNL1
+GO + Intracellular Signal Transduction	IFNL2
+GO + Intracellular Signal Transduction	IFNL3
+GO + Intracellular Signal Transduction	IFNL4
+GO + Intracellular Signal Transduction	IFNW1
+GO + Intracellular Signal Transduction	IGBP1
+GO + Intracellular Signal Transduction	IGF1
+GO + Intracellular Signal Transduction	IGF1R
+GO + Intracellular Signal Transduction	IGF2
+GO + Intracellular Signal Transduction	IGFBP4
+GO + Intracellular Signal Transduction	IGFBP5
+GO + Intracellular Signal Transduction	IGFBP6
+GO + Intracellular Signal Transduction	IKBKB
+GO + Intracellular Signal Transduction	IKBKE
+GO + Intracellular Signal Transduction	IKBKG
+GO + Intracellular Signal Transduction	IL10
+GO + Intracellular Signal Transduction	IL10RA
+GO + Intracellular Signal Transduction	IL10RB
+GO + Intracellular Signal Transduction	IL11
+GO + Intracellular Signal Transduction	IL12A
+GO + Intracellular Signal Transduction	IL12B
+GO + Intracellular Signal Transduction	IL13
+GO + Intracellular Signal Transduction	IL15
+GO + Intracellular Signal Transduction	IL18
+GO + Intracellular Signal Transduction	IL18R1
+GO + Intracellular Signal Transduction	IL19
+GO + Intracellular Signal Transduction	IL1A
+GO + Intracellular Signal Transduction	IL1B
+GO + Intracellular Signal Transduction	IL2
+GO + Intracellular Signal Transduction	IL20
+GO + Intracellular Signal Transduction	IL20RA
+GO + Intracellular Signal Transduction	IL21
+GO + Intracellular Signal Transduction	IL22RA2
+GO + Intracellular Signal Transduction	IL23A
+GO + Intracellular Signal Transduction	IL23R
+GO + Intracellular Signal Transduction	IL24
+GO + Intracellular Signal Transduction	IL26
+GO + Intracellular Signal Transduction	IL3
+GO + Intracellular Signal Transduction	IL31RA
+GO + Intracellular Signal Transduction	IL34
+GO + Intracellular Signal Transduction	IL4
+GO + Intracellular Signal Transduction	IL5
+GO + Intracellular Signal Transduction	IL6
+GO + Intracellular Signal Transduction	IL6R
+GO + Intracellular Signal Transduction	IL6ST
+GO + Intracellular Signal Transduction	IL7R
+GO + Intracellular Signal Transduction	IL9
+GO + Intracellular Signal Transduction	ILK
+GO + Intracellular Signal Transduction	INAVA
+GO + Intracellular Signal Transduction	ING2
+GO + Intracellular Signal Transduction	ING4
+GO + Intracellular Signal Transduction	INPP5A
+GO + Intracellular Signal Transduction	INPP5E
+GO + Intracellular Signal Transduction	INPP5F
+GO + Intracellular Signal Transduction	INPP5K
+GO + Intracellular Signal Transduction	INS
+GO + Intracellular Signal Transduction	INSL3
+GO + Intracellular Signal Transduction	INSR
+GO + Intracellular Signal Transduction	IQCJ-SCHIP1
+GO + Intracellular Signal Transduction	IQGAP1
+GO + Intracellular Signal Transduction	IQGAP3
+GO + Intracellular Signal Transduction	IQSEC1
+GO + Intracellular Signal Transduction	IQSEC2
+GO + Intracellular Signal Transduction	IQSEC3
+GO + Intracellular Signal Transduction	IRAG1
+GO + Intracellular Signal Transduction	IRAK1
+GO + Intracellular Signal Transduction	IRAK3
+GO + Intracellular Signal Transduction	IRAK4
+GO + Intracellular Signal Transduction	IRF3
+GO + Intracellular Signal Transduction	IRGM
+GO + Intracellular Signal Transduction	ISL1
+GO + Intracellular Signal Transduction	ITCH
+GO + Intracellular Signal Transduction	ITFG2
+GO + Intracellular Signal Transduction	ITGA1
+GO + Intracellular Signal Transduction	ITGA3
+GO + Intracellular Signal Transduction	ITGAV
+GO + Intracellular Signal Transduction	ITGB1
+GO + Intracellular Signal Transduction	ITGB1BP1
+GO + Intracellular Signal Transduction	ITPKB
+GO + Intracellular Signal Transduction	ITPR1
+GO + Intracellular Signal Transduction	ITPR2
+GO + Intracellular Signal Transduction	ITPR3
+GO + Intracellular Signal Transduction	ITSN1
+GO + Intracellular Signal Transduction	IVNS1ABP
+GO + Intracellular Signal Transduction	JAK1
+GO + Intracellular Signal Transduction	JAK2
+GO + Intracellular Signal Transduction	JAK3
+GO + Intracellular Signal Transduction	JCAD
+GO + Intracellular Signal Transduction	JMJD8
+GO + Intracellular Signal Transduction	JUN
+GO + Intracellular Signal Transduction	KALRN
+GO + Intracellular Signal Transduction	KANK1
+GO + Intracellular Signal Transduction	KANK2
+GO + Intracellular Signal Transduction	KAT6A
+GO + Intracellular Signal Transduction	KBTBD6
+GO + Intracellular Signal Transduction	KBTBD7
+GO + Intracellular Signal Transduction	KCNC2
+GO + Intracellular Signal Transduction	KCTD10
+GO + Intracellular Signal Transduction	KCTD13
+GO + Intracellular Signal Transduction	KDM1A
+GO + Intracellular Signal Transduction	KDR
+GO + Intracellular Signal Transduction	KICS2
+GO + Intracellular Signal Transduction	KIF14
+GO + Intracellular Signal Transduction	KISS1
+GO + Intracellular Signal Transduction	KIT
+GO + Intracellular Signal Transduction	KITLG
+GO + Intracellular Signal Transduction	KL
+GO + Intracellular Signal Transduction	KLB
+GO + Intracellular Signal Transduction	KLHDC10
+GO + Intracellular Signal Transduction	KLHL22
+GO + Intracellular Signal Transduction	KLHL31
+GO + Intracellular Signal Transduction	KMT5A
+GO + Intracellular Signal Transduction	KPTN
+GO + Intracellular Signal Transduction	KRAS
+GO + Intracellular Signal Transduction	KSR1
+GO + Intracellular Signal Transduction	KSR2
+GO + Intracellular Signal Transduction	LACRT
+GO + Intracellular Signal Transduction	LAMTOR1
+GO + Intracellular Signal Transduction	LAMTOR2
+GO + Intracellular Signal Transduction	LAMTOR3
+GO + Intracellular Signal Transduction	LAMTOR4
+GO + Intracellular Signal Transduction	LAMTOR5
+GO + Intracellular Signal Transduction	LAPTM5
+GO + Intracellular Signal Transduction	LARS1
+GO + Intracellular Signal Transduction	LAT
+GO + Intracellular Signal Transduction	LAT2
+GO + Intracellular Signal Transduction	LAX1
+GO + Intracellular Signal Transduction	LBH
+GO + Intracellular Signal Transduction	LCK
+GO + Intracellular Signal Transduction	LCMT1
+GO + Intracellular Signal Transduction	LEMD2
+GO + Intracellular Signal Transduction	LEMD3
+GO + Intracellular Signal Transduction	LEP
+GO + Intracellular Signal Transduction	LEPROT
+GO + Intracellular Signal Transduction	LGALS1
+GO + Intracellular Signal Transduction	LGALS9
+GO + Intracellular Signal Transduction	LIF
+GO + Intracellular Signal Transduction	LILRA5
+GO + Intracellular Signal Transduction	LILRB4
+GO + Intracellular Signal Transduction	LIMD1
+GO + Intracellular Signal Transduction	LIME1
+GO + Intracellular Signal Transduction	LIMS1
+GO + Intracellular Signal Transduction	LIN28A
+GO + Intracellular Signal Transduction	LITAF
+GO + Intracellular Signal Transduction	LMCD1
+GO + Intracellular Signal Transduction	LMO3
+GO + Intracellular Signal Transduction	LPAR1
+GO + Intracellular Signal Transduction	LPAR3
+GO + Intracellular Signal Transduction	LPAR4
+GO + Intracellular Signal Transduction	LPAR6
+GO + Intracellular Signal Transduction	LRP2
+GO + Intracellular Signal Transduction	LRRC19
+GO + Intracellular Signal Transduction	LRRC59
+GO + Intracellular Signal Transduction	LRRD1
+GO + Intracellular Signal Transduction	LRRK1
+GO + Intracellular Signal Transduction	LRRK2
+GO + Intracellular Signal Transduction	LTBR
+GO + Intracellular Signal Transduction	LTF
+GO + Intracellular Signal Transduction	LURAP1
+GO + Intracellular Signal Transduction	LURAP1L
+GO + Intracellular Signal Transduction	LYN
+GO + Intracellular Signal Transduction	LZTR1
+GO + Intracellular Signal Transduction	MAD1L1
+GO + Intracellular Signal Transduction	MAD2L1
+GO + Intracellular Signal Transduction	MAD2L1BP
+GO + Intracellular Signal Transduction	MADD
+GO + Intracellular Signal Transduction	MAFA
+GO + Intracellular Signal Transduction	MAGEA3
+GO + Intracellular Signal Transduction	MAGED1
+GO + Intracellular Signal Transduction	MAGI2
+GO + Intracellular Signal Transduction	MAGI3
+GO + Intracellular Signal Transduction	MALT1
+GO + Intracellular Signal Transduction	MAP2K1
+GO + Intracellular Signal Transduction	MAP2K2
+GO + Intracellular Signal Transduction	MAP2K3
+GO + Intracellular Signal Transduction	MAP2K5
+GO + Intracellular Signal Transduction	MAP2K6
+GO + Intracellular Signal Transduction	MAP2K7
+GO + Intracellular Signal Transduction	MAP3K10
+GO + Intracellular Signal Transduction	MAP3K11
+GO + Intracellular Signal Transduction	MAP3K12
+GO + Intracellular Signal Transduction	MAP3K13
+GO + Intracellular Signal Transduction	MAP3K14
+GO + Intracellular Signal Transduction	MAP3K20
+GO + Intracellular Signal Transduction	MAP3K3
+GO + Intracellular Signal Transduction	MAP3K4
+GO + Intracellular Signal Transduction	MAP3K5
+GO + Intracellular Signal Transduction	MAP3K7
+GO + Intracellular Signal Transduction	MAP4K1
+GO + Intracellular Signal Transduction	MAP4K2
+GO + Intracellular Signal Transduction	MAP4K4
+GO + Intracellular Signal Transduction	MAPK1
+GO + Intracellular Signal Transduction	MAPK14
+GO + Intracellular Signal Transduction	MAPK3
+GO + Intracellular Signal Transduction	MAPK7
+GO + Intracellular Signal Transduction	MAPK8IP1
+GO + Intracellular Signal Transduction	MAPK8IP2
+GO + Intracellular Signal Transduction	MAPK8IP3
+GO + Intracellular Signal Transduction	MAPKAP1
+GO + Intracellular Signal Transduction	MAPKAPK5
+GO + Intracellular Signal Transduction	MAPKBP1
+GO + Intracellular Signal Transduction	MAPRE2
+GO + Intracellular Signal Transduction	MAPT
+GO + Intracellular Signal Transduction	MARCHF7
+GO + Intracellular Signal Transduction	MARCO
+GO + Intracellular Signal Transduction	MARK3
+GO + Intracellular Signal Transduction	MARVELD3
+GO + Intracellular Signal Transduction	MAVS
+GO + Intracellular Signal Transduction	MAZ
+GO + Intracellular Signal Transduction	MBIP
+GO + Intracellular Signal Transduction	MC1R
+GO + Intracellular Signal Transduction	MCF2
+GO + Intracellular Signal Transduction	MCF2L
+GO + Intracellular Signal Transduction	MCL1
+GO + Intracellular Signal Transduction	MCOLN1
+GO + Intracellular Signal Transduction	MCTP1
+GO + Intracellular Signal Transduction	MCTP2
+GO + Intracellular Signal Transduction	MCU
+GO + Intracellular Signal Transduction	MDFIC
+GO + Intracellular Signal Transduction	MDM2
+GO + Intracellular Signal Transduction	MECOM
+GO + Intracellular Signal Transduction	MEIS3
+GO + Intracellular Signal Transduction	MEN1
+GO + Intracellular Signal Transduction	MET
+GO + Intracellular Signal Transduction	MFHAS1
+GO + Intracellular Signal Transduction	MFN2
+GO + Intracellular Signal Transduction	MGAT5
+GO + Intracellular Signal Transduction	MGRN1
+GO + Intracellular Signal Transduction	MIB2
+GO + Intracellular Signal Transduction	MID1
+GO + Intracellular Signal Transduction	MID2
+GO + Intracellular Signal Transduction	MIER1
+GO + Intracellular Signal Transduction	MIF
+GO + Intracellular Signal Transduction	MINAR1
+GO + Intracellular Signal Transduction	MINK1
+GO + Intracellular Signal Transduction	MIOS
+GO + Intracellular Signal Transduction	MIR1-1
+GO + Intracellular Signal Transduction	MIR125A
+GO + Intracellular Signal Transduction	MIR125B1
+GO + Intracellular Signal Transduction	MIR126
+GO + Intracellular Signal Transduction	MIR132
+GO + Intracellular Signal Transduction	MIR133A1
+GO + Intracellular Signal Transduction	MIR133B
+GO + Intracellular Signal Transduction	MIR137
+GO + Intracellular Signal Transduction	MIR138-1
+GO + Intracellular Signal Transduction	MIR143
+GO + Intracellular Signal Transduction	MIR145
+GO + Intracellular Signal Transduction	MIR146A
+GO + Intracellular Signal Transduction	MIR149
+GO + Intracellular Signal Transduction	MIR15A
+GO + Intracellular Signal Transduction	MIR15B
+GO + Intracellular Signal Transduction	MIR16-1
+GO + Intracellular Signal Transduction	MIR17
+GO + Intracellular Signal Transduction	MIR181A2
+GO + Intracellular Signal Transduction	MIR181B1
+GO + Intracellular Signal Transduction	MIR181D
+GO + Intracellular Signal Transduction	MIR182
+GO + Intracellular Signal Transduction	MIR185
+GO + Intracellular Signal Transduction	MIR186
+GO + Intracellular Signal Transduction	MIR195
+GO + Intracellular Signal Transduction	MIR199A1
+GO + Intracellular Signal Transduction	MIR19A
+GO + Intracellular Signal Transduction	MIR19B1
+GO + Intracellular Signal Transduction	MIR200C
+GO + Intracellular Signal Transduction	MIR204
+GO + Intracellular Signal Transduction	MIR206
+GO + Intracellular Signal Transduction	MIR20A
+GO + Intracellular Signal Transduction	MIR21
+GO + Intracellular Signal Transduction	MIR218-1
+GO + Intracellular Signal Transduction	MIR221
+GO + Intracellular Signal Transduction	MIR222
+GO + Intracellular Signal Transduction	MIR223
+GO + Intracellular Signal Transduction	MIR23A
+GO + Intracellular Signal Transduction	MIR24-1
+GO + Intracellular Signal Transduction	MIR26A1
+GO + Intracellular Signal Transduction	MIR27A
+GO + Intracellular Signal Transduction	MIR27B
+GO + Intracellular Signal Transduction	MIR29A
+GO + Intracellular Signal Transduction	MIR29B1
+GO + Intracellular Signal Transduction	MIR29C
+GO + Intracellular Signal Transduction	MIR30C2
+GO + Intracellular Signal Transduction	MIR342
+GO + Intracellular Signal Transduction	MIR34A
+GO + Intracellular Signal Transduction	MIR34B
+GO + Intracellular Signal Transduction	MIR34C
+GO + Intracellular Signal Transduction	MIR375
+GO + Intracellular Signal Transduction	MIR424
+GO + Intracellular Signal Transduction	MIR449A
+GO + Intracellular Signal Transduction	MIR451A
+GO + Intracellular Signal Transduction	MIR497
+GO + Intracellular Signal Transduction	MIR503
+GO + Intracellular Signal Transduction	MIR508
+GO + Intracellular Signal Transduction	MIR519D
+GO + Intracellular Signal Transduction	MIR675
+GO + Intracellular Signal Transduction	MIR708
+GO + Intracellular Signal Transduction	MIR766
+GO + Intracellular Signal Transduction	MIR9-1
+GO + Intracellular Signal Transduction	MIR92A1
+GO + Intracellular Signal Transduction	MIR92B
+GO + Intracellular Signal Transduction	MIR98
+GO + Intracellular Signal Transduction	MIR99A
+GO + Intracellular Signal Transduction	MIRLET7B
+GO + Intracellular Signal Transduction	MIRLET7C
+GO + Intracellular Signal Transduction	MIRLET7E
+GO + Intracellular Signal Transduction	MIRLET7F1
+GO + Intracellular Signal Transduction	MKRN2
+GO + Intracellular Signal Transduction	MLF1
+GO + Intracellular Signal Transduction	MLST8
+GO + Intracellular Signal Transduction	MMD2
+GO + Intracellular Signal Transduction	MMP8
+GO + Intracellular Signal Transduction	MMP9
+GO + Intracellular Signal Transduction	MOB3B
+GO + Intracellular Signal Transduction	MOS
+GO + Intracellular Signal Transduction	MST1
+GO + Intracellular Signal Transduction	MST1L
+GO + Intracellular Signal Transduction	MST1R
+GO + Intracellular Signal Transduction	MSTN
+GO + Intracellular Signal Transduction	MSX1
+GO + Intracellular Signal Transduction	MT3
+GO + Intracellular Signal Transduction	MTDH
+GO + Intracellular Signal Transduction	MTM1
+GO + Intracellular Signal Transduction	MTNR1B
+GO + Intracellular Signal Transduction	MTOR
+GO + Intracellular Signal Transduction	MTURN
+GO + Intracellular Signal Transduction	MUC1
+GO + Intracellular Signal Transduction	MUL1
+GO + Intracellular Signal Transduction	MYADM
+GO + Intracellular Signal Transduction	MYC
+GO + Intracellular Signal Transduction	MYD88
+GO + Intracellular Signal Transduction	MYDGF
+GO + Intracellular Signal Transduction	MYO9A
+GO + Intracellular Signal Transduction	MYO9B
+GO + Intracellular Signal Transduction	MYOC
+GO + Intracellular Signal Transduction	MYORG
+GO + Intracellular Signal Transduction	MYOZ1
+GO + Intracellular Signal Transduction	MYOZ2
+GO + Intracellular Signal Transduction	NACC2
+GO + Intracellular Signal Transduction	NAIP
+GO + Intracellular Signal Transduction	NBR1
+GO + Intracellular Signal Transduction	NCALD
+GO + Intracellular Signal Transduction	NCF1
+GO + Intracellular Signal Transduction	NCK1
+GO + Intracellular Signal Transduction	NCK2
+GO + Intracellular Signal Transduction	NCKAP1L
+GO + Intracellular Signal Transduction	NCOR1
+GO + Intracellular Signal Transduction	NDC80
+GO + Intracellular Signal Transduction	NDFIP1
+GO + Intracellular Signal Transduction	NDFIP2
+GO + Intracellular Signal Transduction	NDNF
+GO + Intracellular Signal Transduction	NDRG2
+GO + Intracellular Signal Transduction	NDRG4
+GO + Intracellular Signal Transduction	NDST1
+GO + Intracellular Signal Transduction	NDUFA13
+GO + Intracellular Signal Transduction	NDUFS3
+GO + Intracellular Signal Transduction	NECAB2
+GO + Intracellular Signal Transduction	NEDD4
+GO + Intracellular Signal Transduction	NEK10
+GO + Intracellular Signal Transduction	NEK6
+GO + Intracellular Signal Transduction	NEK8
+GO + Intracellular Signal Transduction	NELFE
+GO + Intracellular Signal Transduction	NENF
+GO + Intracellular Signal Transduction	NET1
+GO + Intracellular Signal Transduction	NEUROD1
+GO + Intracellular Signal Transduction	NEUROD2
+GO + Intracellular Signal Transduction	NF1
+GO + Intracellular Signal Transduction	NF2
+GO + Intracellular Signal Transduction	NFAT5
+GO + Intracellular Signal Transduction	NFATC1
+GO + Intracellular Signal Transduction	NFATC2
+GO + Intracellular Signal Transduction	NFATC3
+GO + Intracellular Signal Transduction	NFATC4
+GO + Intracellular Signal Transduction	NFE2L2
+GO + Intracellular Signal Transduction	NFKBIA
+GO + Intracellular Signal Transduction	NFKBIB
+GO + Intracellular Signal Transduction	NGEF
+GO + Intracellular Signal Transduction	NGF
+GO + Intracellular Signal Transduction	NKIRAS2
+GO + Intracellular Signal Transduction	NKX3-1
+GO + Intracellular Signal Transduction	NLGN1
+GO + Intracellular Signal Transduction	NLK
+GO + Intracellular Signal Transduction	NLRC3
+GO + Intracellular Signal Transduction	NLRP12
+GO + Intracellular Signal Transduction	NLRP3
+GO + Intracellular Signal Transduction	NLRP6
+GO + Intracellular Signal Transduction	NLRX1
+GO + Intracellular Signal Transduction	NME5
+GO + Intracellular Signal Transduction	NMI
+GO + Intracellular Signal Transduction	NMUR1
+GO + Intracellular Signal Transduction	NMUR2
+GO + Intracellular Signal Transduction	NOC2L
+GO + Intracellular Signal Transduction	NOD1
+GO + Intracellular Signal Transduction	NOD2
+GO + Intracellular Signal Transduction	NODAL
+GO + Intracellular Signal Transduction	NOL3
+GO + Intracellular Signal Transduction	NONO
+GO + Intracellular Signal Transduction	NOP2
+GO + Intracellular Signal Transduction	NOP53
+GO + Intracellular Signal Transduction	NOS1
+GO + Intracellular Signal Transduction	NOS1AP
+GO + Intracellular Signal Transduction	NOS2
+GO + Intracellular Signal Transduction	NOS3
+GO + Intracellular Signal Transduction	NOTCH1
+GO + Intracellular Signal Transduction	NOTCH2
+GO + Intracellular Signal Transduction	NOX1
+GO + Intracellular Signal Transduction	NOX4
+GO + Intracellular Signal Transduction	NPFFR2
+GO + Intracellular Signal Transduction	NPLOC4
+GO + Intracellular Signal Transduction	NPNT
+GO + Intracellular Signal Transduction	NPPA
+GO + Intracellular Signal Transduction	NPPB
+GO + Intracellular Signal Transduction	NPPC
+GO + Intracellular Signal Transduction	NPR1
+GO + Intracellular Signal Transduction	NPR2
+GO + Intracellular Signal Transduction	NPRL2
+GO + Intracellular Signal Transduction	NPRL3
+GO + Intracellular Signal Transduction	NPSR1
+GO + Intracellular Signal Transduction	NPTN
+GO + Intracellular Signal Transduction	NPY
+GO + Intracellular Signal Transduction	NPY5R
+GO + Intracellular Signal Transduction	NR1D1
+GO + Intracellular Signal Transduction	NR1H4
+GO + Intracellular Signal Transduction	NR3C2
+GO + Intracellular Signal Transduction	NR5A2
+GO + Intracellular Signal Transduction	NRG1
+GO + Intracellular Signal Transduction	NRK
+GO + Intracellular Signal Transduction	NRP1
+GO + Intracellular Signal Transduction	NTF3
+GO + Intracellular Signal Transduction	NTRK1
+GO + Intracellular Signal Transduction	NTRK2
+GO + Intracellular Signal Transduction	NTRK3
+GO + Intracellular Signal Transduction	NTS
+GO + Intracellular Signal Transduction	NUAK1
+GO + Intracellular Signal Transduction	NUDT4
+GO + Intracellular Signal Transduction	NUP62
+GO + Intracellular Signal Transduction	NUPR1
+GO + Intracellular Signal Transduction	OASL
+GO + Intracellular Signal Transduction	OBSCN
+GO + Intracellular Signal Transduction	OCIAD1
+GO + Intracellular Signal Transduction	OCIAD2
+GO + Intracellular Signal Transduction	OGT
+GO + Intracellular Signal Transduction	OPA1
+GO + Intracellular Signal Transduction	OPHN1
+GO + Intracellular Signal Transduction	OPRK1
+GO + Intracellular Signal Transduction	OPRL1
+GO + Intracellular Signal Transduction	OPRM1
+GO + Intracellular Signal Transduction	OPTN
+GO + Intracellular Signal Transduction	OR2AT4
+GO + Intracellular Signal Transduction	OR51E2
+GO + Intracellular Signal Transduction	OSBP
+GO + Intracellular Signal Transduction	OSBPL8
+GO + Intracellular Signal Transduction	OSM
+GO + Intracellular Signal Transduction	OTUD3
+GO + Intracellular Signal Transduction	OTUD5
+GO + Intracellular Signal Transduction	OTUD7A
+GO + Intracellular Signal Transduction	OTUD7B
+GO + Intracellular Signal Transduction	P2RX2
+GO + Intracellular Signal Transduction	P2RX3
+GO + Intracellular Signal Transduction	P2RX4
+GO + Intracellular Signal Transduction	P2RX5
+GO + Intracellular Signal Transduction	P2RX7
+GO + Intracellular Signal Transduction	P2RY1
+GO + Intracellular Signal Transduction	P2RY10
+GO + Intracellular Signal Transduction	P2RY11
+GO + Intracellular Signal Transduction	P2RY12
+GO + Intracellular Signal Transduction	P2RY6
+GO + Intracellular Signal Transduction	P2RY8
+GO + Intracellular Signal Transduction	P4HB
+GO + Intracellular Signal Transduction	PAFAH1B1
+GO + Intracellular Signal Transduction	PAGE4
+GO + Intracellular Signal Transduction	PAK1
+GO + Intracellular Signal Transduction	PAK1IP1
+GO + Intracellular Signal Transduction	PAK2
+GO + Intracellular Signal Transduction	PAK3
+GO + Intracellular Signal Transduction	PAK4
+GO + Intracellular Signal Transduction	PAK5
+GO + Intracellular Signal Transduction	PAK6
+GO + Intracellular Signal Transduction	PAQR3
+GO + Intracellular Signal Transduction	PARK7
+GO + Intracellular Signal Transduction	PARL
+GO + Intracellular Signal Transduction	PARP1
+GO + Intracellular Signal Transduction	PARP14
+GO + Intracellular Signal Transduction	PARP9
+GO + Intracellular Signal Transduction	PBK
+GO + Intracellular Signal Transduction	PCID2
+GO + Intracellular Signal Transduction	PDCD10
+GO + Intracellular Signal Transduction	PDCD4
+GO + Intracellular Signal Transduction	PDCD6
+GO + Intracellular Signal Transduction	PDE10A
+GO + Intracellular Signal Transduction	PDE11A
+GO + Intracellular Signal Transduction	PDE2A
+GO + Intracellular Signal Transduction	PDE3A
+GO + Intracellular Signal Transduction	PDE3B
+GO + Intracellular Signal Transduction	PDE4A
+GO + Intracellular Signal Transduction	PDE4D
+GO + Intracellular Signal Transduction	PDE5A
+GO + Intracellular Signal Transduction	PDE6G
+GO + Intracellular Signal Transduction	PDE6H
+GO + Intracellular Signal Transduction	PDE7A
+GO + Intracellular Signal Transduction	PDE7B
+GO + Intracellular Signal Transduction	PDE8A
+GO + Intracellular Signal Transduction	PDE9A
+GO + Intracellular Signal Transduction	PDGFA
+GO + Intracellular Signal Transduction	PDGFB
+GO + Intracellular Signal Transduction	PDGFC
+GO + Intracellular Signal Transduction	PDGFD
+GO + Intracellular Signal Transduction	PDGFRA
+GO + Intracellular Signal Transduction	PDGFRB
+GO + Intracellular Signal Transduction	PDK2
+GO + Intracellular Signal Transduction	PDPK1
+GO + Intracellular Signal Transduction	PDX1
+GO + Intracellular Signal Transduction	PDZD3
+GO + Intracellular Signal Transduction	PEBP1
+GO + Intracellular Signal Transduction	PELI1
+GO + Intracellular Signal Transduction	PELI2
+GO + Intracellular Signal Transduction	PER1
+GO + Intracellular Signal Transduction	PEX5L
+GO + Intracellular Signal Transduction	PHB
+GO + Intracellular Signal Transduction	PHB2
+GO + Intracellular Signal Transduction	PHLDA3
+GO + Intracellular Signal Transduction	PHLPP1
+GO + Intracellular Signal Transduction	PIAS1
+GO + Intracellular Signal Transduction	PIAS4
+GO + Intracellular Signal Transduction	PIBF1
+GO + Intracellular Signal Transduction	PIDD1
+GO + Intracellular Signal Transduction	PIGU
+GO + Intracellular Signal Transduction	PIH1D1
+GO + Intracellular Signal Transduction	PIK3AP1
+GO + Intracellular Signal Transduction	PIK3CA
+GO + Intracellular Signal Transduction	PIK3CB
+GO + Intracellular Signal Transduction	PIK3CD
+GO + Intracellular Signal Transduction	PIK3CG
+GO + Intracellular Signal Transduction	PIK3IP1
+GO + Intracellular Signal Transduction	PIK3R2
+GO + Intracellular Signal Transduction	PIK3R5
+GO + Intracellular Signal Transduction	PIK3R6
+GO + Intracellular Signal Transduction	PIM2
+GO + Intracellular Signal Transduction	PIN1
+GO + Intracellular Signal Transduction	PINK1
+GO + Intracellular Signal Transduction	PIP4P1
+GO + Intracellular Signal Transduction	PIP5K1A
+GO + Intracellular Signal Transduction	PIP5K1B
+GO + Intracellular Signal Transduction	PIP5K1C
+GO + Intracellular Signal Transduction	PJA2
+GO + Intracellular Signal Transduction	PKD1
+GO + Intracellular Signal Transduction	PKD2
+GO + Intracellular Signal Transduction	PKHD1
+GO + Intracellular Signal Transduction	PLA2G1B
+GO + Intracellular Signal Transduction	PLA2G2A
+GO + Intracellular Signal Transduction	PLA2G4B
+GO + Intracellular Signal Transduction	PLA2G5
+GO + Intracellular Signal Transduction	PLA2G6
+GO + Intracellular Signal Transduction	PLA2R1
+GO + Intracellular Signal Transduction	PLAGL2
+GO + Intracellular Signal Transduction	PLAUR
+GO + Intracellular Signal Transduction	PLCB1
+GO + Intracellular Signal Transduction	PLCE1
+GO + Intracellular Signal Transduction	PLCG1
+GO + Intracellular Signal Transduction	PLCG2
+GO + Intracellular Signal Transduction	PLEK
+GO + Intracellular Signal Transduction	PLEKHA1
+GO + Intracellular Signal Transduction	PLEKHF1
+GO + Intracellular Signal Transduction	PLEKHG1
+GO + Intracellular Signal Transduction	PLEKHG3
+GO + Intracellular Signal Transduction	PLEKHG4
+GO + Intracellular Signal Transduction	PLEKHG4B
+GO + Intracellular Signal Transduction	PLEKHG5
+GO + Intracellular Signal Transduction	PLEKHG6
+GO + Intracellular Signal Transduction	PLGLB1
+GO + Intracellular Signal Transduction	PLGLB2
+GO + Intracellular Signal Transduction	PLK2
+GO + Intracellular Signal Transduction	PLK3
+GO + Intracellular Signal Transduction	PLN
+GO + Intracellular Signal Transduction	PLXNB1
+GO + Intracellular Signal Transduction	PMAIP1
+GO + Intracellular Signal Transduction	PML
+GO + Intracellular Signal Transduction	POMC
+GO + Intracellular Signal Transduction	PPARA
+GO + Intracellular Signal Transduction	PPARD
+GO + Intracellular Signal Transduction	PPARG
+GO + Intracellular Signal Transduction	PPEF2
+GO + Intracellular Signal Transduction	PPIA
+GO + Intracellular Signal Transduction	PPIF
+GO + Intracellular Signal Transduction	PPM1A
+GO + Intracellular Signal Transduction	PPM1B
+GO + Intracellular Signal Transduction	PPM1N
+GO + Intracellular Signal Transduction	PPP1R10
+GO + Intracellular Signal Transduction	PPP1R16B
+GO + Intracellular Signal Transduction	PPP1R9A
+GO + Intracellular Signal Transduction	PPP1R9B
+GO + Intracellular Signal Transduction	PPP2CA
+GO + Intracellular Signal Transduction	PPP2CB
+GO + Intracellular Signal Transduction	PPP2R1A
+GO + Intracellular Signal Transduction	PPP3CA
+GO + Intracellular Signal Transduction	PPP3CB
+GO + Intracellular Signal Transduction	PPP3CC
+GO + Intracellular Signal Transduction	PPP3R1
+GO + Intracellular Signal Transduction	PPP5C
+GO + Intracellular Signal Transduction	PRAG1
+GO + Intracellular Signal Transduction	PRAP1
+GO + Intracellular Signal Transduction	PRDM11
+GO + Intracellular Signal Transduction	PRDM15
+GO + Intracellular Signal Transduction	PRDX1
+GO + Intracellular Signal Transduction	PRDX2
+GO + Intracellular Signal Transduction	PREX1
+GO + Intracellular Signal Transduction	PREX2
+GO + Intracellular Signal Transduction	PRKAA1
+GO + Intracellular Signal Transduction	PRKAA2
+GO + Intracellular Signal Transduction	PRKACA
+GO + Intracellular Signal Transduction	PRKCA
+GO + Intracellular Signal Transduction	PRKCB
+GO + Intracellular Signal Transduction	PRKCD
+GO + Intracellular Signal Transduction	PRKCE
+GO + Intracellular Signal Transduction	PRKCZ
+GO + Intracellular Signal Transduction	PRKD1
+GO + Intracellular Signal Transduction	PRKD2
+GO + Intracellular Signal Transduction	PRKG1
+GO + Intracellular Signal Transduction	PRKN
+GO + Intracellular Signal Transduction	PRKRA
+GO + Intracellular Signal Transduction	PRL
+GO + Intracellular Signal Transduction	PRLR
+GO + Intracellular Signal Transduction	PRMT1
+GO + Intracellular Signal Transduction	PRMT5
+GO + Intracellular Signal Transduction	PRMT6
+GO + Intracellular Signal Transduction	PRNP
+GO + Intracellular Signal Transduction	PROK1
+GO + Intracellular Signal Transduction	PROX1
+GO + Intracellular Signal Transduction	PRR5
+GO + Intracellular Signal Transduction	PRR5L
+GO + Intracellular Signal Transduction	PRXL2C
+GO + Intracellular Signal Transduction	PSCA
+GO + Intracellular Signal Transduction	PSD
+GO + Intracellular Signal Transduction	PSD2
+GO + Intracellular Signal Transduction	PSD3
+GO + Intracellular Signal Transduction	PSD4
+GO + Intracellular Signal Transduction	PSEN1
+GO + Intracellular Signal Transduction	PSMD10
+GO + Intracellular Signal Transduction	PTBP1
+GO + Intracellular Signal Transduction	PTEN
+GO + Intracellular Signal Transduction	PTGDR2
+GO + Intracellular Signal Transduction	PTGFR
+GO + Intracellular Signal Transduction	PTGS2
+GO + Intracellular Signal Transduction	PTK2
+GO + Intracellular Signal Transduction	PTK2B
+GO + Intracellular Signal Transduction	PTK6
+GO + Intracellular Signal Transduction	PTP4A3
+GO + Intracellular Signal Transduction	PTPMT1
+GO + Intracellular Signal Transduction	PTPN1
+GO + Intracellular Signal Transduction	PTPN11
+GO + Intracellular Signal Transduction	PTPN13
+GO + Intracellular Signal Transduction	PTPN2
+GO + Intracellular Signal Transduction	PTPN22
+GO + Intracellular Signal Transduction	PTPN6
+GO + Intracellular Signal Transduction	PTPRC
+GO + Intracellular Signal Transduction	PTPRD
+GO + Intracellular Signal Transduction	PTPRJ
+GO + Intracellular Signal Transduction	PTPRR
+GO + Intracellular Signal Transduction	PTPRT
+GO + Intracellular Signal Transduction	PTTG1IP
+GO + Intracellular Signal Transduction	PUM1
+GO + Intracellular Signal Transduction	PUM2
+GO + Intracellular Signal Transduction	PWP1
+GO + Intracellular Signal Transduction	PYCARD
+GO + Intracellular Signal Transduction	PYDC2
+GO + Intracellular Signal Transduction	PYHIN1
+GO + Intracellular Signal Transduction	QARS1
+GO + Intracellular Signal Transduction	RABGEF1
+GO + Intracellular Signal Transduction	RABL3
+GO + Intracellular Signal Transduction	RAC1
+GO + Intracellular Signal Transduction	RACGAP1
+GO + Intracellular Signal Transduction	RACK1
+GO + Intracellular Signal Transduction	RAD9A
+GO + Intracellular Signal Transduction	RAF1
+GO + Intracellular Signal Transduction	RALBP1
+GO + Intracellular Signal Transduction	RALGAPA1
+GO + Intracellular Signal Transduction	RALGAPA2
+GO + Intracellular Signal Transduction	RALGAPB
+GO + Intracellular Signal Transduction	RALGPS1
+GO + Intracellular Signal Transduction	RALGPS2
+GO + Intracellular Signal Transduction	RAMP3
+GO + Intracellular Signal Transduction	RANBP9
+GO + Intracellular Signal Transduction	RAP1A
+GO + Intracellular Signal Transduction	RAP1B
+GO + Intracellular Signal Transduction	RAP1GAP
+GO + Intracellular Signal Transduction	RAP1GAP2
+GO + Intracellular Signal Transduction	RAP2A
+GO + Intracellular Signal Transduction	RAPGEF2
+GO + Intracellular Signal Transduction	RAPGEF3
+GO + Intracellular Signal Transduction	RASA1
+GO + Intracellular Signal Transduction	RASA2
+GO + Intracellular Signal Transduction	RASA3
+GO + Intracellular Signal Transduction	RASA4
+GO + Intracellular Signal Transduction	RASA4B
+GO + Intracellular Signal Transduction	RASAL1
+GO + Intracellular Signal Transduction	RASAL3
+GO + Intracellular Signal Transduction	RASD1
+GO + Intracellular Signal Transduction	RASD2
+GO + Intracellular Signal Transduction	RASGEF1A
+GO + Intracellular Signal Transduction	RASGRF1
+GO + Intracellular Signal Transduction	RASGRF2
+GO + Intracellular Signal Transduction	RASGRP1
+GO + Intracellular Signal Transduction	RASGRP4
+GO + Intracellular Signal Transduction	RASIP1
+GO + Intracellular Signal Transduction	RASSF2
+GO + Intracellular Signal Transduction	RB1CC1
+GO + Intracellular Signal Transduction	RBCK1
+GO + Intracellular Signal Transduction	RC3H1
+GO + Intracellular Signal Transduction	RC3H2
+GO + Intracellular Signal Transduction	RCAN1
+GO + Intracellular Signal Transduction	RCAN2
+GO + Intracellular Signal Transduction	RCAN3
+GO + Intracellular Signal Transduction	RCN3
+GO + Intracellular Signal Transduction	RDX
+GO + Intracellular Signal Transduction	REL
+GO + Intracellular Signal Transduction	RELA
+GO + Intracellular Signal Transduction	RELL1
+GO + Intracellular Signal Transduction	RELL2
+GO + Intracellular Signal Transduction	RELN
+GO + Intracellular Signal Transduction	REN
+GO + Intracellular Signal Transduction	RET
+GO + Intracellular Signal Transduction	RFFL
+GO + Intracellular Signal Transduction	RFWD3
+GO + Intracellular Signal Transduction	RGL2
+GO + Intracellular Signal Transduction	RGN
+GO + Intracellular Signal Transduction	RGS14
+GO + Intracellular Signal Transduction	RGS2
+GO + Intracellular Signal Transduction	RHEB
+GO + Intracellular Signal Transduction	RHOA
+GO + Intracellular Signal Transduction	RHOC
+GO + Intracellular Signal Transduction	RHOD
+GO + Intracellular Signal Transduction	RHOF
+GO + Intracellular Signal Transduction	RHOH
+GO + Intracellular Signal Transduction	RHOU
+GO + Intracellular Signal Transduction	RICTOR
+GO + Intracellular Signal Transduction	RIOK3
+GO + Intracellular Signal Transduction	RIPK1
+GO + Intracellular Signal Transduction	RIPK2
+GO + Intracellular Signal Transduction	RIPK3
+GO + Intracellular Signal Transduction	RIPOR2
+GO + Intracellular Signal Transduction	RIT2
+GO + Intracellular Signal Transduction	RNASEH2B
+GO + Intracellular Signal Transduction	RNF125
+GO + Intracellular Signal Transduction	RNF13
+GO + Intracellular Signal Transduction	RNF149
+GO + Intracellular Signal Transduction	RNF152
+GO + Intracellular Signal Transduction	RNF157
+GO + Intracellular Signal Transduction	RNF183
+GO + Intracellular Signal Transduction	RNF31
+GO + Intracellular Signal Transduction	RNF34
+GO + Intracellular Signal Transduction	RNF41
+GO + Intracellular Signal Transduction	ROBO1
+GO + Intracellular Signal Transduction	ROCK1
+GO + Intracellular Signal Transduction	ROCK2
+GO + Intracellular Signal Transduction	ROR1
+GO + Intracellular Signal Transduction	ROR2
+GO + Intracellular Signal Transduction	RORA
+GO + Intracellular Signal Transduction	ROS1
+GO + Intracellular Signal Transduction	RPA2
+GO + Intracellular Signal Transduction	RPF2
+GO + Intracellular Signal Transduction	RPL11
+GO + Intracellular Signal Transduction	RPL23
+GO + Intracellular Signal Transduction	RPL26
+GO + Intracellular Signal Transduction	RPL37
+GO + Intracellular Signal Transduction	RPL5
+GO + Intracellular Signal Transduction	RPS15
+GO + Intracellular Signal Transduction	RPS20
+GO + Intracellular Signal Transduction	RPS3
+GO + Intracellular Signal Transduction	RPS6KA6
+GO + Intracellular Signal Transduction	RPS7
+GO + Intracellular Signal Transduction	RPTOR
+GO + Intracellular Signal Transduction	RRAGA
+GO + Intracellular Signal Transduction	RRAGB
+GO + Intracellular Signal Transduction	RRAGC
+GO + Intracellular Signal Transduction	RRAGD
+GO + Intracellular Signal Transduction	RRAS
+GO + Intracellular Signal Transduction	RRM2B
+GO + Intracellular Signal Transduction	RRN3
+GO + Intracellular Signal Transduction	RRS1
+GO + Intracellular Signal Transduction	RTKN2
+GO + Intracellular Signal Transduction	RTN4
+GO + Intracellular Signal Transduction	RTN4R
+GO + Intracellular Signal Transduction	RUNDC3A
+GO + Intracellular Signal Transduction	RYK
+GO + Intracellular Signal Transduction	RYR2
+GO + Intracellular Signal Transduction	S100A12
+GO + Intracellular Signal Transduction	S100A13
+GO + Intracellular Signal Transduction	S100A4
+GO + Intracellular Signal Transduction	S100A7
+GO + Intracellular Signal Transduction	S100A8
+GO + Intracellular Signal Transduction	S100A9
+GO + Intracellular Signal Transduction	S100B
+GO + Intracellular Signal Transduction	SAMD14
+GO + Intracellular Signal Transduction	SASH1
+GO + Intracellular Signal Transduction	SCAI
+GO + Intracellular Signal Transduction	SCHIP1
+GO + Intracellular Signal Transduction	SCIMP
+GO + Intracellular Signal Transduction	SCT
+GO + Intracellular Signal Transduction	SCTR
+GO + Intracellular Signal Transduction	SDCBP
+GO + Intracellular Signal Transduction	SEC13
+GO + Intracellular Signal Transduction	SEC14L1
+GO + Intracellular Signal Transduction	SECTM1
+GO + Intracellular Signal Transduction	SEH1L
+GO + Intracellular Signal Transduction	SELE
+GO + Intracellular Signal Transduction	SELENOK
+GO + Intracellular Signal Transduction	SELENOS
+GO + Intracellular Signal Transduction	SELP
+GO + Intracellular Signal Transduction	SEMA3A
+GO + Intracellular Signal Transduction	SEMA4C
+GO + Intracellular Signal Transduction	SEMA4D
+GO + Intracellular Signal Transduction	SEMA5A
+GO + Intracellular Signal Transduction	SEMA6A
+GO + Intracellular Signal Transduction	SEMA7A
+GO + Intracellular Signal Transduction	SEPTIN4
+GO + Intracellular Signal Transduction	SERINC3
+GO + Intracellular Signal Transduction	SERPINA12
+GO + Intracellular Signal Transduction	SERPINB3
+GO + Intracellular Signal Transduction	SERPINE2
+GO + Intracellular Signal Transduction	SERPINF2
+GO + Intracellular Signal Transduction	SESN1
+GO + Intracellular Signal Transduction	SESN2
+GO + Intracellular Signal Transduction	SESN3
+GO + Intracellular Signal Transduction	SETD9
+GO + Intracellular Signal Transduction	SEZ6
+GO + Intracellular Signal Transduction	SFPQ
+GO + Intracellular Signal Transduction	SFRP1
+GO + Intracellular Signal Transduction	SFRP2
+GO + Intracellular Signal Transduction	SFRP5
+GO + Intracellular Signal Transduction	SGCD
+GO + Intracellular Signal Transduction	SGK1
+GO + Intracellular Signal Transduction	SGMS1
+GO + Intracellular Signal Transduction	SGSM3
+GO + Intracellular Signal Transduction	SH2B3
+GO + Intracellular Signal Transduction	SH3BP1
+GO + Intracellular Signal Transduction	SH3BP4
+GO + Intracellular Signal Transduction	SH3RF1
+GO + Intracellular Signal Transduction	SH3RF2
+GO + Intracellular Signal Transduction	SH3RF3
+GO + Intracellular Signal Transduction	SHANK2
+GO + Intracellular Signal Transduction	SHARPIN
+GO + Intracellular Signal Transduction	SHC1
+GO + Intracellular Signal Transduction	SHC2
+GO + Intracellular Signal Transduction	SHISA5
+GO + Intracellular Signal Transduction	SHOC2
+GO + Intracellular Signal Transduction	SIAH1
+GO + Intracellular Signal Transduction	SIK3
+GO + Intracellular Signal Transduction	SIPA1
+GO + Intracellular Signal Transduction	SIPA1L1
+GO + Intracellular Signal Transduction	SIPA1L2
+GO + Intracellular Signal Transduction	SIPA1L3
+GO + Intracellular Signal Transduction	SIRPA
+GO + Intracellular Signal Transduction	SIRT1
+GO + Intracellular Signal Transduction	SKIL
+GO + Intracellular Signal Transduction	SLA2
+GO + Intracellular Signal Transduction	SLAMF1
+GO + Intracellular Signal Transduction	SLC15A2
+GO + Intracellular Signal Transduction	SLC15A3
+GO + Intracellular Signal Transduction	SLC15A4
+GO + Intracellular Signal Transduction	SLC20A1
+GO + Intracellular Signal Transduction	SLC24A4
+GO + Intracellular Signal Transduction	SLC30A10
+GO + Intracellular Signal Transduction	SLC35B2
+GO + Intracellular Signal Transduction	SLC38A9
+GO + Intracellular Signal Transduction	SLC44A2
+GO + Intracellular Signal Transduction	SLC46A2
+GO + Intracellular Signal Transduction	SLC8A1
+GO + Intracellular Signal Transduction	SLC8A2
+GO + Intracellular Signal Transduction	SLC9A1
+GO + Intracellular Signal Transduction	SLC9A3R1
+GO + Intracellular Signal Transduction	SLIT2
+GO + Intracellular Signal Transduction	SMAD4
+GO + Intracellular Signal Transduction	SMCR8
+GO + Intracellular Signal Transduction	SMPD1
+GO + Intracellular Signal Transduction	SMYD2
+GO + Intracellular Signal Transduction	SNAI1
+GO + Intracellular Signal Transduction	SNAI2
+GO + Intracellular Signal Transduction	SOCS1
+GO + Intracellular Signal Transduction	SOCS2
+GO + Intracellular Signal Transduction	SOCS3
+GO + Intracellular Signal Transduction	SOCS5
+GO + Intracellular Signal Transduction	SOCS6
+GO + Intracellular Signal Transduction	SOD1
+GO + Intracellular Signal Transduction	SOD2
+GO + Intracellular Signal Transduction	SORBS3
+GO + Intracellular Signal Transduction	SORL1
+GO + Intracellular Signal Transduction	SOS1
+GO + Intracellular Signal Transduction	SOS2
+GO + Intracellular Signal Transduction	SOX11
+GO + Intracellular Signal Transduction	SOX2
+GO + Intracellular Signal Transduction	SOX4
+GO + Intracellular Signal Transduction	SOX9
+GO + Intracellular Signal Transduction	SPAAR
+GO + Intracellular Signal Transduction	SPAG9
+GO + Intracellular Signal Transduction	SPATA13
+GO + Intracellular Signal Transduction	SPATC1L
+GO + Intracellular Signal Transduction	SPHK1
+GO + Intracellular Signal Transduction	SPHK2
+GO + Intracellular Signal Transduction	SPI1
+GO + Intracellular Signal Transduction	SPINK1
+GO + Intracellular Signal Transduction	SPPL3
+GO + Intracellular Signal Transduction	SPRED1
+GO + Intracellular Signal Transduction	SPRED2
+GO + Intracellular Signal Transduction	SPRED3
+GO + Intracellular Signal Transduction	SPRY1
+GO + Intracellular Signal Transduction	SPRY2
+GO + Intracellular Signal Transduction	SPRY3
+GO + Intracellular Signal Transduction	SPRY4
+GO + Intracellular Signal Transduction	SQSTM1
+GO + Intracellular Signal Transduction	SRC
+GO + Intracellular Signal Transduction	SRGAP2
+GO + Intracellular Signal Transduction	SRGAP3
+GO + Intracellular Signal Transduction	SSTR4
+GO + Intracellular Signal Transduction	SSX2IP
+GO + Intracellular Signal Transduction	STAMBP
+GO + Intracellular Signal Transduction	STARD13
+GO + Intracellular Signal Transduction	STARD8
+GO + Intracellular Signal Transduction	STAT1
+GO + Intracellular Signal Transduction	STAT2
+GO + Intracellular Signal Transduction	STAT3
+GO + Intracellular Signal Transduction	STAT4
+GO + Intracellular Signal Transduction	STAT5A
+GO + Intracellular Signal Transduction	STAT5B
+GO + Intracellular Signal Transduction	STAT6
+GO + Intracellular Signal Transduction	STIMATE
+GO + Intracellular Signal Transduction	STK11
+GO + Intracellular Signal Transduction	STK19
+GO + Intracellular Signal Transduction	STK25
+GO + Intracellular Signal Transduction	STK3
+GO + Intracellular Signal Transduction	STK38
+GO + Intracellular Signal Transduction	STK39
+GO + Intracellular Signal Transduction	STK4
+GO + Intracellular Signal Transduction	STK40
+GO + Intracellular Signal Transduction	STMN1
+GO + Intracellular Signal Transduction	STMN3
+GO + Intracellular Signal Transduction	STOX1
+GO + Intracellular Signal Transduction	STYX
+GO + Intracellular Signal Transduction	STYXL1
+GO + Intracellular Signal Transduction	STYXL2
+GO + Intracellular Signal Transduction	SULT1A3
+GO + Intracellular Signal Transduction	SULT1A4
+GO + Intracellular Signal Transduction	SUMO4
+GO + Intracellular Signal Transduction	SWAP70
+GO + Intracellular Signal Transduction	SYDE2
+GO + Intracellular Signal Transduction	SYK
+GO + Intracellular Signal Transduction	SYNGAP1
+GO + Intracellular Signal Transduction	SYNJ2BP
+GO + Intracellular Signal Transduction	SYNPO2L
+GO + Intracellular Signal Transduction	SYT14P1
+GO + Intracellular Signal Transduction	SYVN1
+GO + Intracellular Signal Transduction	SZT2
+GO + Intracellular Signal Transduction	TAB1
+GO + Intracellular Signal Transduction	TAB2
+GO + Intracellular Signal Transduction	TAB3
+GO + Intracellular Signal Transduction	TAF1
+GO + Intracellular Signal Transduction	TAF9
+GO + Intracellular Signal Transduction	TAF9B
+GO + Intracellular Signal Transduction	TAGAP
+GO + Intracellular Signal Transduction	TANK
+GO + Intracellular Signal Transduction	TAOK1
+GO + Intracellular Signal Transduction	TAOK2
+GO + Intracellular Signal Transduction	TAOK3
+GO + Intracellular Signal Transduction	TBC1D10C
+GO + Intracellular Signal Transduction	TBC1D7
+GO + Intracellular Signal Transduction	TBCK
+GO + Intracellular Signal Transduction	TBK1
+GO + Intracellular Signal Transduction	TBX1
+GO + Intracellular Signal Transduction	TBXA2R
+GO + Intracellular Signal Transduction	TCF7L2
+GO + Intracellular Signal Transduction	TCIM
+GO + Intracellular Signal Transduction	TDGF1
+GO + Intracellular Signal Transduction	TEK
+GO + Intracellular Signal Transduction	TELO2
+GO + Intracellular Signal Transduction	TENM1
+GO + Intracellular Signal Transduction	TERF2IP
+GO + Intracellular Signal Transduction	TFG
+GO + Intracellular Signal Transduction	TFRC
+GO + Intracellular Signal Transduction	TGFA
+GO + Intracellular Signal Transduction	TGFB1
+GO + Intracellular Signal Transduction	TGFB2
+GO + Intracellular Signal Transduction	TGFB3
+GO + Intracellular Signal Transduction	TGFBR1
+GO + Intracellular Signal Transduction	TGFBR3
+GO + Intracellular Signal Transduction	TGM2
+GO + Intracellular Signal Transduction	THBS1
+GO + Intracellular Signal Transduction	THOC1
+GO + Intracellular Signal Transduction	THOC5
+GO + Intracellular Signal Transduction	THPO
+GO + Intracellular Signal Transduction	TIAL1
+GO + Intracellular Signal Transduction	TIAM1
+GO + Intracellular Signal Transduction	TIAM2
+GO + Intracellular Signal Transduction	TICAM1
+GO + Intracellular Signal Transduction	TICAM2
+GO + Intracellular Signal Transduction	TIFA
+GO + Intracellular Signal Transduction	TIMP3
+GO + Intracellular Signal Transduction	TIRAP
+GO + Intracellular Signal Transduction	TKFC
+GO + Intracellular Signal Transduction	TLE1
+GO + Intracellular Signal Transduction	TLR2
+GO + Intracellular Signal Transduction	TLR3
+GO + Intracellular Signal Transduction	TLR4
+GO + Intracellular Signal Transduction	TLR6
+GO + Intracellular Signal Transduction	TLR7
+GO + Intracellular Signal Transduction	TLR9
+GO + Intracellular Signal Transduction	TMBIM4
+GO + Intracellular Signal Transduction	TMBIM6
+GO + Intracellular Signal Transduction	TMED4
+GO + Intracellular Signal Transduction	TMEM100
+GO + Intracellular Signal Transduction	TMEM101
+GO + Intracellular Signal Transduction	TMEM106A
+GO + Intracellular Signal Transduction	TMEM127
+GO + Intracellular Signal Transduction	TMEM161A
+GO + Intracellular Signal Transduction	TMEM38A
+GO + Intracellular Signal Transduction	TMEM38B
+GO + Intracellular Signal Transduction	TMEM9B
+GO + Intracellular Signal Transduction	TMSB4X
+GO + Intracellular Signal Transduction	TNF
+GO + Intracellular Signal Transduction	TNFAIP1
+GO + Intracellular Signal Transduction	TNFAIP3
+GO + Intracellular Signal Transduction	TNFAIP8L1
+GO + Intracellular Signal Transduction	TNFAIP8L3
+GO + Intracellular Signal Transduction	TNFRSF10B
+GO + Intracellular Signal Transduction	TNFRSF11A
+GO + Intracellular Signal Transduction	TNFRSF18
+GO + Intracellular Signal Transduction	TNFRSF19
+GO + Intracellular Signal Transduction	TNFRSF1A
+GO + Intracellular Signal Transduction	TNFSF10
+GO + Intracellular Signal Transduction	TNFSF11
+GO + Intracellular Signal Transduction	TNFSF14
+GO + Intracellular Signal Transduction	TNFSF18
+GO + Intracellular Signal Transduction	TNIK
+GO + Intracellular Signal Transduction	TNIP1
+GO + Intracellular Signal Transduction	TNIP2
+GO + Intracellular Signal Transduction	TNIP3
+GO + Intracellular Signal Transduction	TNNI3
+GO + Intracellular Signal Transduction	TP53
+GO + Intracellular Signal Transduction	TP53RK
+GO + Intracellular Signal Transduction	TP73
+GO + Intracellular Signal Transduction	TPBG
+GO + Intracellular Signal Transduction	TPCN2
+GO + Intracellular Signal Transduction	TPD52L1
+GO + Intracellular Signal Transduction	TPR
+GO + Intracellular Signal Transduction	TPT1
+GO + Intracellular Signal Transduction	TPTE
+GO + Intracellular Signal Transduction	TPTE2
+GO + Intracellular Signal Transduction	TRADD
+GO + Intracellular Signal Transduction	TRAF1
+GO + Intracellular Signal Transduction	TRAF2
+GO + Intracellular Signal Transduction	TRAF3
+GO + Intracellular Signal Transduction	TRAF3IP2
+GO + Intracellular Signal Transduction	TRAF4
+GO + Intracellular Signal Transduction	TRAF5
+GO + Intracellular Signal Transduction	TRAF6
+GO + Intracellular Signal Transduction	TRAF7
+GO + Intracellular Signal Transduction	TRAP1
+GO + Intracellular Signal Transduction	TRAT1
+GO + Intracellular Signal Transduction	TREM2
+GO + Intracellular Signal Transduction	TRIAP1
+GO + Intracellular Signal Transduction	TRIM13
+GO + Intracellular Signal Transduction	TRIM14
+GO + Intracellular Signal Transduction	TRIM15
+GO + Intracellular Signal Transduction	TRIM21
+GO + Intracellular Signal Transduction	TRIM22
+GO + Intracellular Signal Transduction	TRIM24
+GO + Intracellular Signal Transduction	TRIM25
+GO + Intracellular Signal Transduction	TRIM27
+GO + Intracellular Signal Transduction	TRIM32
+GO + Intracellular Signal Transduction	TRIM34
+GO + Intracellular Signal Transduction	TRIM38
+GO + Intracellular Signal Transduction	TRIM39
+GO + Intracellular Signal Transduction	TRIM40
+GO + Intracellular Signal Transduction	TRIM44
+GO + Intracellular Signal Transduction	TRIM5
+GO + Intracellular Signal Transduction	TRIM52
+GO + Intracellular Signal Transduction	TRIM59
+GO + Intracellular Signal Transduction	TRIM6
+GO + Intracellular Signal Transduction	TRIM62
+GO + Intracellular Signal Transduction	TRIM67
+GO + Intracellular Signal Transduction	TRIM68
+GO + Intracellular Signal Transduction	TRIM8
+GO + Intracellular Signal Transduction	TRIML1
+GO + Intracellular Signal Transduction	TRIML2
+GO + Intracellular Signal Transduction	TRIO
+GO + Intracellular Signal Transduction	TRIP6
+GO + Intracellular Signal Transduction	TRPM2
+GO + Intracellular Signal Transduction	TRPM4
+GO + Intracellular Signal Transduction	TRPM5
+GO + Intracellular Signal Transduction	TRPM8
+GO + Intracellular Signal Transduction	TRPV4
+GO + Intracellular Signal Transduction	TSC1
+GO + Intracellular Signal Transduction	TSC2
+GO + Intracellular Signal Transduction	TSLP
+GO + Intracellular Signal Transduction	TSPAN6
+GO + Intracellular Signal Transduction	TSPYL5
+GO + Intracellular Signal Transduction	TTI1
+GO + Intracellular Signal Transduction	TWIST1
+GO + Intracellular Signal Transduction	TXN
+GO + Intracellular Signal Transduction	TXNDC12
+GO + Intracellular Signal Transduction	TYK2
+GO + Intracellular Signal Transduction	UACA
+GO + Intracellular Signal Transduction	UBB
+GO + Intracellular Signal Transduction	UBD
+GO + Intracellular Signal Transduction	UBE2B
+GO + Intracellular Signal Transduction	UBE2I
+GO + Intracellular Signal Transduction	UBE2N
+GO + Intracellular Signal Transduction	UBE2V1
+GO + Intracellular Signal Transduction	UBE3A
+GO + Intracellular Signal Transduction	UBQLN1
+GO + Intracellular Signal Transduction	UBR1
+GO + Intracellular Signal Transduction	UBR2
+GO + Intracellular Signal Transduction	UCHL1
+GO + Intracellular Signal Transduction	UCN
+GO + Intracellular Signal Transduction	UFD1
+GO + Intracellular Signal Transduction	UFL1
+GO + Intracellular Signal Transduction	ULK4
+GO + Intracellular Signal Transduction	UNC5B
+GO + Intracellular Signal Transduction	UNC5CL
+GO + Intracellular Signal Transduction	URB2
+GO + Intracellular Signal Transduction	URI1
+GO + Intracellular Signal Transduction	USP10
+GO + Intracellular Signal Transduction	USP15
+GO + Intracellular Signal Transduction	USP17L2
+GO + Intracellular Signal Transduction	USP2
+GO + Intracellular Signal Transduction	USP44
+GO + Intracellular Signal Transduction	USP47
+GO + Intracellular Signal Transduction	USP7
+GO + Intracellular Signal Transduction	VAPA
+GO + Intracellular Signal Transduction	VAV1
+GO + Intracellular Signal Transduction	VAV2
+GO + Intracellular Signal Transduction	VAV3
+GO + Intracellular Signal Transduction	VCAM1
+GO + Intracellular Signal Transduction	VDAC2
+GO + Intracellular Signal Transduction	VEGFA
+GO + Intracellular Signal Transduction	VGLL4
+GO + Intracellular Signal Transduction	VHL
+GO + Intracellular Signal Transduction	VNN1
+GO + Intracellular Signal Transduction	VRK2
+GO + Intracellular Signal Transduction	VRK3
+GO + Intracellular Signal Transduction	VWF
+GO + Intracellular Signal Transduction	WAC
+GO + Intracellular Signal Transduction	WDR24
+GO + Intracellular Signal Transduction	WDR54
+GO + Intracellular Signal Transduction	WDR59
+GO + Intracellular Signal Transduction	WDR76
+GO + Intracellular Signal Transduction	WDR83
+GO + Intracellular Signal Transduction	WFS1
+GO + Intracellular Signal Transduction	WLS
+GO + Intracellular Signal Transduction	WNK2
+GO + Intracellular Signal Transduction	WNT11
+GO + Intracellular Signal Transduction	WNT16
+GO + Intracellular Signal Transduction	WNT5A
+GO + Intracellular Signal Transduction	WNT7A
+GO + Intracellular Signal Transduction	WNT7B
+GO + Intracellular Signal Transduction	WTIP
+GO + Intracellular Signal Transduction	WWC1
+GO + Intracellular Signal Transduction	WWC2
+GO + Intracellular Signal Transduction	WWC3
+GO + Intracellular Signal Transduction	XBP1
+GO + Intracellular Signal Transduction	XCL1
+GO + Intracellular Signal Transduction	XCL2
+GO + Intracellular Signal Transduction	XCR1
+GO + Intracellular Signal Transduction	XDH
+GO + Intracellular Signal Transduction	XIAP
+GO + Intracellular Signal Transduction	XRCC3
+GO + Intracellular Signal Transduction	YBX3
+GO + Intracellular Signal Transduction	YJU2
+GO + Intracellular Signal Transduction	YWHAZ
+GO + Intracellular Signal Transduction	ZAP70
+GO + Intracellular Signal Transduction	ZC3H12A
+GO + Intracellular Signal Transduction	ZCCHC3
+GO + Intracellular Signal Transduction	ZDHHC13
+GO + Intracellular Signal Transduction	ZDHHC17
+GO + Intracellular Signal Transduction	ZFAND6
+GO + Intracellular Signal Transduction	ZMPSTE24
+GO + Intracellular Signal Transduction	ZMYND11
+GO + Intracellular Signal Transduction	ZNF385A
+GO + Intracellular Signal Transduction	ZNF622
+GO + Intracellular Signal Transduction	ZNF675
