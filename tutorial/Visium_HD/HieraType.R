@@ -16,7 +16,7 @@ if (use_fastreseg_output) {
   coordinates <- as.data.frame(resegmented$updated_perCellDT)
   rownames(coordinates) <- coordinates$updated_cellID
   shared <- intersect(colnames(counts), rownames(coordinates))
-  stopifnot(length(shared) > 0, all(c("x", "y") %in% colnames(coordinates)))
+  stopifnot(length(shared) > 0, all(c("x", "y", "updated_celltype") %in% colnames(coordinates)))
   counts <- counts[, shared, drop = FALSE]
   coordinates <- coordinates[shared, , drop = FALSE]
 } else {
@@ -24,7 +24,15 @@ if (use_fastreseg_output) {
   rownames(counts) <- make.unique(readLines(genes_path))
   colnames(counts) <- readLines(barcodes_path)
 }
-spatial <- CreateSeuratObject(counts = counts)
+all_barcodes <- colnames(counts)
+cancer_barcodes <- character()
+if (use_fastreseg_output) {
+  original_type <- trimws(tolower(as.character(coordinates$updated_celltype)))
+  cancer_barcodes <- rownames(coordinates)[!is.na(original_type) & original_type %in% c("cancer", "cancer cells")]
+}
+noncancer_barcodes <- setdiff(all_barcodes, cancer_barcodes)
+if (!length(noncancer_barcodes)) stop("No non-cancer cells remain for HieraType.")
+spatial <- CreateSeuratObject(counts = counts[, noncancer_barcodes, drop = FALSE])
 spatial <- NormalizeData(spatial, verbose = FALSE)
 spatial <- FindVariableFeatures(spatial, nfeatures = 2000, verbose = FALSE)
 spatial <- ScaleData(spatial, verbose = FALSE)
@@ -59,9 +67,10 @@ result <- HieraType::run_pipeline(pipeline = pipeline, counts_matrix = cell_coun
                                  adjacency_matrix = as(spatial[["neighbors"]], "dgCMatrix"),
                                  totalcounts = spatial$nCount_RNA)
 labels <- result$post_probs$l1
-annotations <- data.frame(barcode = colnames(spatial), cluster = as.character(Idents(spatial)),
-                          hieratype = NA_character_)
+annotations <- data.frame(barcode = all_barcodes, cluster = NA_character_, hieratype = NA_character_)
+annotations$cluster[match(colnames(spatial), annotations$barcode)] <- as.character(Idents(spatial))
 annotations$hieratype[match(labels$cell_ID, annotations$barcode)] <- labels$celltype_granular
+annotations$hieratype[match(cancer_barcodes, annotations$barcode)] <- "Cancer"
 if (use_fastreseg_output) {
   annotations$x <- coordinates[annotations$barcode, "x"]
   annotations$y <- coordinates[annotations$barcode, "y"]
